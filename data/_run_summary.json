@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-28T21:32:06Z",
+ "ran_at": "2026-11-28T22:02:43Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -94,7 +94,7 @@
   {
    "handle": "TJ_Research",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 101,
    "cn": 92,
@@ -157,7 +157,7 @@
   {
    "handle": "RichTerry123",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 64,
    "cn": 48,
