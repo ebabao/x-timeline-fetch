@@ -1,5 +1,22 @@
 [
  {
+  "id": "2126657804962603385",
+  "time": "Sat Nov 28 12:41:46 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "现在输了10万票，沈伯洋已经承认败选",
+  "reply": 2,
+  "like": 5,
+  "rt": 0,
+  "view": 1540,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYNkNC1bwAEzT9C.jpg?name=orig"
+  ],
+  "url": "https://x.com/bboczeng/status/2126657804962603385",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2126654829556859120",
   "time": "Sat Nov 28 12:29:57 +0000 2026",
   "user": "bboczeng",
@@ -7622,21 +7639,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2123541558930882874",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123534262091895009",
-  "time": "Thu Nov 19 21:49:56 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "这群利用“缺货涨价”绑架了全球利益的半导体华人裙带集团\n\n迟早要遭到美国政府的清算\n\n半导体再跌20%并不冤枉\n\n就看你现在到底是想清仓\n\n还是打算“创越牛熊”，拿住10年了",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 813,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2123534262091895009",
   "src": "fxtwitter-v2"
  }
 ]
