@@ -1,5 +1,22 @@
 [
  {
+  "id": "2126677456589582547",
+  "time": "Sat Nov 28 13:59:52 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1216,
+  "lang": null,
+  "media": [
+   "https://video.twimg.com/amplify_video/2126677389971439617/vid/avc1/1280x720/t5iRv4mGVszxYM9Y.mp4?tag=29"
+  ],
+  "url": "https://x.com/cnfinancewatch/status/2126677456589582547",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2126617752660259121",
   "time": "Sat Nov 28 10:02:37 +0000 2026",
   "user": "cnfinancewatch",
@@ -7686,21 +7703,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2121154920401568152",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121153258681229432",
-  "time": "Fri Nov 13 08:08:40 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "如果孩子被车子卡了，切切不要发动车子移开，一定要先作防护。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 962,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/cnfinancewatch/status/2121153258681229432",
   "src": "fxtwitter-v2"
  }
 ]
