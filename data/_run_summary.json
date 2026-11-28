@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-28T20:33:21Z",
+ "ran_at": "2026-11-28T21:04:17Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -112,7 +112,7 @@
   {
    "handle": "tychozzz",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 76,
    "cn": 75,
@@ -139,7 +139,7 @@
   {
    "handle": "maojietrading",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 88,
    "cn": 87,
