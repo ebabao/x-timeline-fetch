@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T20:35:58Z",
+ "ran_at": "2026-11-29T21:07:27Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -203,10 +203,10 @@
    "handle": "tig88411109",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 93,
-   "cn": 93,
-   "cn_new": 0
+   "new": 1,
+   "total": 94,
+   "cn": 94,
+   "cn_new": 1
   },
   {
    "handle": "bboczeng",
@@ -221,10 +221,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 129,
-   "cn": 120,
-   "cn_new": 0
+   "new": 1,
+   "total": 130,
+   "cn": 121,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
@@ -274,7 +274,7 @@
   {
    "handle": "SupFin",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 88,
    "cn": 80,
@@ -292,7 +292,7 @@
   {
    "handle": "AntonLaVay",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 121,
    "cn": 118,
