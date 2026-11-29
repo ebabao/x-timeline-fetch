@@ -1,5 +1,22 @@
 [
  {
+  "id": "2126922413120315885",
+  "time": "Sun Nov 29 06:13:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普：美国证券交易委员会（SEC）主席阿特金斯很快就会把超级智能（SI）术语定为强制性使用。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 1508,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYRYOjna0AAYTPB.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2126922413120315885",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2126853809364431124",
   "time": "Sun Nov 29 01:40:37 +0000 2026",
   "user": "fxtrader",
@@ -8056,20 +8073,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1880162784165654986",
-  "src": "guest-gql"
- },
- {
-  "id": "1877642761308127289",
-  "time": "Fri Jan 10 09:04:53 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#A股 https://t.co/rD0JKDbPFX",
-  "reply": 140,
-  "like": 1788,
-  "rt": 157,
-  "view": null,
-  "lang": "qme",
-  "url": "https://x.com/fxtrader/status/1877642761308127289",
   "src": "guest-gql"
  }
 ]
