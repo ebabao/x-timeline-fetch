@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T16:09:33Z",
+ "ran_at": "2026-11-29T16:39:13Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -50,7 +50,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 355,
    "cn": 0,
    "cn_new": 0
