@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T03:02:10Z",
+ "ran_at": "2026-11-29T03:29:55Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -212,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
+   "new": 6,
    "total": 500,
    "cn": 485,
-   "cn_new": 3
+   "cn_new": 6
   },
   {
    "handle": "darrencao2024",
@@ -266,19 +266,19 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 119,
    "cn": 116,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 85,
    "cn": 77,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LeoYuen13",
