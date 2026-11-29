@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-11-29T13:44:48Z",
+ "ran_at": "2026-11-29T14:12:45Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -49,7 +49,7 @@
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 354,
    "cn": 0,
@@ -58,7 +58,7 @@
   {
    "handle": "nytchinese",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 207,
    "cn": 207,
@@ -167,10 +167,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 151,
    "cn": 135,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -221,10 +221,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 124,
-   "cn": 116,
-   "cn_new": 2
+   "new": 1,
+   "total": 125,
+   "cn": 117,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
@@ -248,10 +248,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 114,
-   "cn": 104,
-   "cn_new": 1
+   "new": 3,
+   "total": 117,
+   "cn": 107,
+   "cn_new": 3
   },
   {
    "handle": "octopusycc",
