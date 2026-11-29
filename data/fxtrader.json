@@ -1,5 +1,20 @@
 [
  {
+  "id": "2126990594375557503",
+  "time": "Sun Nov 29 10:44:09 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "韩联社：韩国金融界29日达成共识，将向此前已承诺的10.76万亿韩元规模的证券市场稳定基金缴纳出资款。",
+  "reply": 4,
+  "like": 6,
+  "rt": 0,
+  "view": 4476,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2126990594375557503",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2126963444633211250",
   "time": "Sun Nov 29 08:56:16 +0000 2026",
   "user": "fxtrader",
@@ -8060,20 +8075,6 @@
   "view": null,
   "lang": "zxx",
   "url": "https://x.com/fxtrader/status/1881531599369674780",
-  "src": "guest-gql"
- },
- {
-  "id": "1881275071471513974",
-  "time": "Mon Jan 20 09:38:24 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "黄仁勋上手华为Mate XT三折叠屏手机。 https://t.co/1AXF8hjHlk",
-  "reply": 243,
-  "like": 1119,
-  "rt": 72,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1881275071471513974",
   "src": "guest-gql"
  }
 ]
