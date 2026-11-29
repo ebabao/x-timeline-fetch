@@ -1,5 +1,20 @@
 [
  {
+  "id": "2126962453900902667",
+  "time": "Sun Nov 29 08:52:20 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "彭博社：“与黄仁勋不同，Dario Amodei 认为\"开放权重\"AI 模型是一种威胁。\n\n这位英伟达掌门人出人意料的回归，意味着 Anthropic 可能会输掉这场较量。”",
+  "reply": 4,
+  "like": 9,
+  "rt": 0,
+  "view": 1229,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2126962453900902667",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2126953928969626037",
   "time": "Sun Nov 29 08:18:28 +0000 2026",
   "user": "bboczeng",
@@ -7624,23 +7639,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2123637089858371604",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123636078511071653",
-  "time": "Fri Nov 20 04:34:31 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "软银今天日内意外大跌15%，已跌破26年4月的起点，\n\n但最终目标估计是25年的长期趋势线，也就是2000点左右",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 284,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXirk4MaIAA_a2e.jpg?name=orig"
-  ],
-  "url": "https://x.com/bboczeng/status/2123636078511071653",
   "src": "fxtwitter-v2"
  }
 ]
