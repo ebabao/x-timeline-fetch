@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127297491125391781",
+  "time": "Mon Nov 30 07:03:39 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "希拉里·克林顿斥太空数据中心为\"疯话\"\n\n在 11 月 18 日与 Kara Swisher 的一期节目中，克林顿称天基计算是\"疯话\"，甚至开玩笑说这种想法可能来自喝了酒或抽了大麻的人。\n\n她的言论迅速传开，而就在 11 月 25 日，美国联邦通信委员会（FCC）批准了 SpaceX 的 Starmind 星座，允许发射多达 100 万颗卫星，用于由持续太阳能供电的轨道数据中心。\n\nStarcloud 的 Philip Johnston 等专家反驳批评者，表示现代设计可以更轻、更高效，而埃隆·马斯克则驳斥了 AI 研究员杨立昆（Yann LeCun）对成本的担忧。\n\n这场来回交锋凸显出怀疑态度与有望缓解地球电网压力的技术进步之间的张力。",
+  "reply": 2,
+  "like": 7,
+  "rt": 0,
+  "view": 1268,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2127297491125391781",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127283880491372722",
   "time": "Mon Nov 30 06:09:34 +0000 2026",
   "user": "bboczeng",
@@ -7633,21 +7648,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2123864795506196681",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123863686037291171",
-  "time": "Fri Nov 20 19:38:56 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "$NVDA 据知情人士透露，美国证券交易委员会（SEC）正在对英伟达展开调查，重点审查其是否存在潜在的会计问题。\n\n受此消息影响，英伟达股价今日大跌超11%",
-  "reply": 2,
-  "like": 1,
-  "rt": 0,
-  "view": 836,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2123863686037291171",
   "src": "fxtwitter-v2"
  }
 ]
