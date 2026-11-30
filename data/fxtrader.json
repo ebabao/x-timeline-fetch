@@ -1,5 +1,56 @@
 [
  {
+  "id": "2127214072500523274",
+  "time": "Mon Nov 30 01:32:11 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "中国11月官方制造业PMI为49.4，预期49.4，前值49.3；\n（连续两个月处于荣枯线下方）\n非制造业PMI为49.7，前值49.7；\n综合PMI为50.0，前值49.7。",
+  "reply": 2,
+  "like": 1,
+  "rt": 0,
+  "view": 847,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYVhqhSaAAAocti.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYVhs0ZaAAE8aT4.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYVhzlfaUAAyt-x.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127214072500523274",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127213236928082413",
+  "time": "Mon Nov 30 01:28:52 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 A股开盘，上证综指跌0.16%，深证成指涨0.36%，创业板指跌0.06%。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 1427,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127213236928082413",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127209820990443549",
+  "time": "Mon Nov 30 01:15:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Adobe Analytics数据显示，美国黑色星期五网络消费额同比增11%至131亿美元，超出129亿美元的预测。尽管通胀挤压假日购物预算，但消费者仍抢购热门玩具和搭载AI技术术的电子产品，并囤积生活必需品。\n\nAdobe预计，美国消费者在网络星期一的消费额将同比增加6.2%，达151亿美元，带动感恩节购物季五天期间的整体销售额达到约475亿美元。\n\nAdobe Analytics表示，先买后付的付款方式预计将为网络星期一贡献10.9亿美元线上消费额，较去年同期增加5.3%。消费者也愈来愈常使用AI驱动的比价工具，而来自聊天机器人及整合AI功能浏览器的流量，转化为实际购买的效率较一年前高出68%。",
+  "reply": 5,
+  "like": 1,
+  "rt": 0,
+  "view": 3295,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYVds4RbEAAGXpO.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127209820990443549",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127206269455147047",
   "time": "Mon Nov 30 01:01:10 +0000 2026",
   "user": "fxtrader",
@@ -8037,48 +8088,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1908191596665098418",
-  "src": "guest-gql"
- },
- {
-  "id": "1899114363640074350",
-  "time": "Mon Mar 10 15:05:22 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "王志安，节目是节目，私生活是私生活。喜欢看你的节目，对你的私生活毫无兴趣。对那些试图干预你私生活的人相当不齿，望赶快回来继续做好《王局拍案》。 @wangzhian8848",
-  "reply": 188,
-  "like": 850,
-  "rt": 14,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1899114363640074350",
-  "src": "guest-gql"
- },
- {
-  "id": "1897859766342623684",
-  "time": "Fri Mar 07 04:00:03 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "回头看，“中国制造2025”好像已经基本达成了。",
-  "reply": 108,
-  "like": 866,
-  "rt": 41,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1897859766342623684",
-  "src": "guest-gql"
- },
- {
-  "id": "1894398282979578232",
-  "time": "Tue Feb 25 14:45:21 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "1938年9月，二战前夕，希特勒要求捷克斯洛伐克苏台德地区独立自治（意图吞并，而此时捷克斯洛伐克是世界第六工业强国，有100万军队），英国首相张伯伦和法国总理达拉第飞去德国慕尼黑和希特勒还有墨索里尼开会解决该问题，捷克斯洛伐克代表也来到了慕尼黑，但是不让参会，在外边等着。然后这四人就开始",
-  "reply": 96,
-  "like": 1144,
-  "rt": 149,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1894398282979578232",
   "src": "guest-gql"
  }
 ]
