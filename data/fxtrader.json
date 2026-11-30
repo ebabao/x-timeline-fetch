@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127274044152250707",
+  "time": "Mon Nov 30 05:30:29 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "泰国旅游部：泰国今年迄今外国游客入境人数同比下降4.48%。",
+  "reply": 1,
+  "like": 1,
+  "rt": 1,
+  "view": 862,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127274044152250707",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127240317384671309",
   "time": "Mon Nov 30 03:16:28 +0000 2026",
   "user": "fxtrader",
@@ -8084,20 +8099,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1910623484658802732",
-  "src": "guest-gql"
- },
- {
-  "id": "1910583307215016019",
-  "time": "Fri Apr 11 06:38:52 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "西班牙首相桑切斯：与中国在科技、教育、电影等领域签署了4项合作协议，还签署了卫生用品、药品和化妆品的协议，以及2项新的农业出口协议，包括猪肉和樱桃。",
-  "reply": 125,
-  "like": 1518,
-  "rt": 62,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1910583307215016019",
   "src": "guest-gql"
  }
 ]
