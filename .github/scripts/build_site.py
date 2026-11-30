@@ -148,7 +148,16 @@ def main():
             r["zh"] = trans.get(r["id"])
 
     items = site_build.build_items(rows, days=args.days, max_items=args.max_items)
-    payload = site_build.build_payload(items, last_sync=int(time.time()), total_all=len(rows))
+    # 历史总库：从 SQLite 归档库统计读取（fetch 阶段由 history_db.py 写入）
+    hist_total = len(rows)
+    hp = os.path.join(args.datadir, "_history_stats.json")
+    if os.path.exists(hp):
+        try:
+            hist_total = json.load(open(hp, encoding="utf-8")).get("total", hist_total)
+        except Exception:
+            pass
+    payload = site_build.build_payload(items, last_sync=int(time.time()),
+                                       total_all=len(rows), history_total=hist_total)
     html = site_build.render(payload)
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     open(args.out, "w", encoding="utf-8").write(html)
