@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127399106507358320",
+  "time": "Mon Nov 30 13:47:26 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Anthropic CEO Dario Amodei表示，下一代模型的训练至少推迟六周，从原定的11月延至1月，争取更多时间来加强模型权重的安全保护，并提高模型对齐的质量。",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 2537,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127399106507358320",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127335678442926359",
   "time": "Mon Nov 30 09:35:24 +0000 2026",
   "user": "fxtrader",
@@ -8087,20 +8102,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1919213344071852507",
-  "src": "guest-gql"
- },
- {
-  "id": "1914118902549975373",
-  "time": "Mon Apr 21 00:48:03 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "京东：自今日起，所有超时20分钟以上的外卖订单，京东全部免单；\n所有被竞对平台封杀的骑手，京东保证给予足够单量，确保收入不降；\n未来三个月将骑手招聘名额由五万名提高到十万名；\n优先为骑手的对象安排工作；\n永不强迫兼职骑手“二选一”。 https://t.co/sr3jc2xFLh",
-  "reply": 190,
-  "like": 2409,
-  "rt": 126,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1914118902549975373",
   "src": "guest-gql"
  }
 ]
