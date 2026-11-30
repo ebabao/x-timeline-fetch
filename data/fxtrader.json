@@ -1,5 +1,22 @@
 [
  {
+  "id": "2127240317384671309",
+  "time": "Mon Nov 30 03:16:28 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "韩国金融投资协会、韩国交易所接连遭遇黑客攻击。韩国交易所今日在官网发布的《个人信息泄露告知》，称11月27日前后发现上市信息披露系统被植入恶意代码，系统中登记的138人（主要是各上市公司的信息披露负责人）姓名和联系电话被泄露。\n\n韩国金融协会今日确认，27日起至周末期间遭遇外部黑客攻击尝试，此次攻击被怀疑利用AI技术实施，具体损失规模尚未披露。\nhttps://x.com/fxtrader/status/2124514351965188187?a=wZwxxwoPZqNtUYCVnhw&s=20",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 3212,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYV5B3GbYAA-RuM.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127240317384671309",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127220592759996750",
   "time": "Mon Nov 30 01:58:05 +0000 2026",
   "user": "fxtrader",
@@ -8081,20 +8098,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1910583307215016019",
-  "src": "guest-gql"
- },
- {
-  "id": "1909954262601474145",
-  "time": "Wed Apr 09 12:59:16 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国财长贝森特：中国是唯一一个让贸易战升级的国家。我们也许可以与我们的盟友达成协议......然后我们可以作为一个群体接近中国。",
-  "reply": 357,
-  "like": 896,
-  "rt": 43,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1909954262601474145",
   "src": "guest-gql"
  }
 ]
