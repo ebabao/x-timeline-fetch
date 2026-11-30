@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127285702371213393",
+  "time": "Mon Nov 30 06:16:49 +0000 2026",
+  "user": "ShanghaoJin",
+  "name": "Herman Jin",
+  "text": "SKHY凭啥排在top tier做“夯”？\n\n据我所知大厂全在优化使用dram（HBM封rack大家含泪忍了）\n\n而且HBM是在柜内需求，把NV排在“拉完了”跟SKHY不矛盾吗？\n\nLeopold 没有物理层理解，不是复刻了cuda，设计下，TSMC就给线程的。半导体最终是EUV机器",
+  "reply": 2,
+  "like": 10,
+  "rt": 0,
+  "view": 2757,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/ShanghaoJin/status/2127285702371213393",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127257198866960729",
   "time": "Mon Nov 30 04:23:33 +0000 2026",
   "user": "ShanghaoJin",
