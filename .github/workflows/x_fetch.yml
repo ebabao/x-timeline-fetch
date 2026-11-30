@@ -61,6 +61,10 @@ jobs:
             --limit "${INPUT_LIMIT:-40}" \
             --outdir data
 
+      - name: Sync history DB
+        run: |
+          python3 .github/scripts/history_db.py --datadir data --db data/history.db
+
       - name: Build site
         env:
           PYTHONUNBUFFERED: "1"
@@ -93,7 +97,7 @@ jobs:
           git config user.name "x-fetch-bot"
           git config user.email "bot@noreply"
           git pull --rebase --autostash origin ${{ github.ref_name }} || true
-          # data/（资讯源）、site/translations.json（译文缓存）、docs/index.html（页面）
+          # data/（资讯源 + history.db 历史库）、site/translations.json（译文缓存）、docs/index.html（页面）
           # 必须同一批提交 —— 页面和数据永远同源，Pages 也跟着这一次 push 自动部署。
           if [ -n "$(git status --porcelain data site docs)" ]; then
             git add data site/translations.json docs
@@ -109,6 +113,7 @@ jobs:
           name: x-timelines-${{ github.run_number }}
           path: |
             data/*.json
+            data/history.db
             docs/index.html
           retention-days: 30
 
