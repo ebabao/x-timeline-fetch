@@ -1,5 +1,54 @@
 [
  {
+  "id": "2127220592759996750",
+  "time": "Mon Nov 30 01:58:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "朝鲜方面的通稿也没有给出金正恩具体的访华日期，用词是“即将”。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 798,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYVnusubsAAym37.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127220592759996750",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127220097790218457",
+  "time": "Mon Nov 30 01:56:07 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "路透社：金正恩这次访华凸显了中国与朝下为加强经济联系而做出的又一努力，与此同时，人们也在质疑朝鲜与俄罗斯日益加深的军事关系是否使其对中国的依赖程度有所降低。\n此次访问也正值12月中旬在美国迈阿密举行的G20峰会之前，习近平可能会在峰会上与特朗普讨论朝鲜半岛相关问题。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 640,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127220097790218457",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127215991319142750",
+  "time": "Mon Nov 30 01:39:48 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 中国11月制造业PMI原材料库存指数为3月以来新低；从业人员指数、进口指数、采购量指数、在手订单指数、生产经营活动预期指数为2月以来新低，出厂价格指数创一年多以来新低。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1909,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYVjp4PaQAAyxjT.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127215991319142750",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127214072500523274",
   "time": "Mon Nov 30 01:32:11 +0000 2026",
   "user": "fxtrader",
@@ -8046,48 +8095,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1909954262601474145",
-  "src": "guest-gql"
- },
- {
-  "id": "1909451396875010198",
-  "time": "Tue Apr 08 03:41:03 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "桥水达利欧最新文章《不要错误地认为现在发生的事情主要与关税有关》 https://t.co/yTsik7tf7T",
-  "reply": 64,
-  "like": 1438,
-  "rt": 403,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1909451396875010198",
-  "src": "guest-gql"
- },
- {
-  "id": "1909265743847600600",
-  "time": "Mon Apr 07 15:23:20 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#新闻 特朗普：如果中国在明天（4月8日）之前不撤回加征的34%对美关税，将从4月9日起对中国加征50%的关税。而且与中国的关税谈判将终止，与其他国家的谈判将马上开始。 https://t.co/S0R4kkuoqP",
-  "reply": 648,
-  "like": 2340,
-  "rt": 295,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1909265743847600600",
-  "src": "guest-gql"
- },
- {
-  "id": "1908191596665098418",
-  "time": "Fri Apr 04 16:15:03 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "越共中央总书记苏林表示，越南准备将关税降至零，并要求美国也这样做。双方将讨论并签署双边协议，以落实零关税承诺。",
-  "reply": 279,
-  "like": 1357,
-  "rt": 71,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1908191596665098418",
   "src": "guest-gql"
  }
 ]
