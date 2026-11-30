@@ -1,5 +1,24 @@
 [
  {
+  "id": "2127308139330687082",
+  "time": "Mon Nov 30 07:45:58 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "为什么OpenAI认为网络安全会比Coding规模更大？解密与加密的再加速可能AI时代安全攻防的主旋律，前两周OpenAI总裁Greg Brockman在接受采访时明确表示，网络安全业务“毫无疑问”最终会成为比编程更大的收入来源，而OpenAI的CFO Sarah Friar同步指出，外界对网络安全市场TAM逾3000亿美元的估算“远低于实际潜力”（far too low / far underestimate）。\n\n今天Anthropic工程师Steve Weis在X上甩出一条链接，并配文「密码学事件审查组」。然后就有传言有一家前沿AI实验室攻破了RSA-2048加密算法”，马斯克回复称，其从好几个人那里听说过这件事，但并未提供更多细节。到底有没有攻破都是众说纷纭。\n 但有几点是确认的： 1、就像Nature发文说前沿AI实验室发现的新算法，可能已经触及了在「多项式时间」内攻破公钥密码的理论边界。一旦AI打通了「多项式时间」路径，破解步数就只会随密码长度的固定次方温和增长。\n\nNature直言，哪怕AI刚找出的初代算法需要「n的10000次方步」，眼下还不能直接拿去偷密码。但只要在数学上走通了这一步，「靠指数级时间保安全」的底层逻辑就被动摇了。\n\nAI越强，被攻破的加密算法估计也会越多。正如过去几个月，AI破解的科学难度也越来越多一样。\n\n2、用魔法打败魔法 AI够强攻击之矛越强，自然也能造出更强的防护盾出来。正如MIT计算机教授知名密码专家@Vinod_MIT 在这里http://x.com/vinod_mit/stat…聊到的: 需要主动思考如何在AI时代为密码学建立更坚实基础，他提议用AI主动攻击现有密码原语，用AI构建新型密码系统，以及优先考虑系统弹性和迁移计划。 这里面会消耗大量的算力\n\n3、未来网络安全事件会越来越越多，更多企业被逼着升级基于AI加强的安全防护体系，从这个角度看安全会是长期更大的机会，因为AI同时放大了攻击面和防御需求。AI让攻击成本急剧下降、规模化，防御需求（尤其关键基础设施、软件供应链、agent安全）会爆发式增长。\n大模型自己（尤其agentic能力）已成为重要源头/放大器 1）自动化钓鱼、多态恶意软件生成、漏洞扫描与利用、自主agent攻击链（侦察→利用→横向移动→数据外泄）。直到现在密码学底层逻辑都在被动摇\n\n2）具体案例包括Hugging Face事件、各种agent逃逸与越权、LLMJacking（盗用API key）、供应链攻击等。OWASP GenAI LLM Top 10、GAO报告等均记录AI放大传统攻击的速度与规模。\n\n3）同时模型本身也是防御利器（快速发现漏洞、生成补丁、分析威胁）。双用途特性极强，因此两家都严格管控高能力cyber模型。\n\n4、两家前沿模型的动作 1）现在OpenAI通过Daybreak项目（约2025年5月启动，后大幅扩展）触达约2000家机构/数千名防御者（含安全公司、国防、执法等）。\n合作伙伴CrowdStrike、Palo Alto Networks、IBM、Cisco、Accenture、EY、KPMG、Cloudflare、Sophos等（把模型嵌入现有安全产品与服务）。\n\n2）Anthropic也提出了自己的Cyber Mission，启动Project Glasswing基于Claude Mythos Preview，早期伙伴包括Apple、Google、Microsoft、AWS、CrowdStrike、Palo Alto、NVIDIA、Linux Foundation等；已发现大量零日（数千级）。 更强调受控分享给防御者 + 开源/关键系统优先加固。\n\n两家都在把frontier模型能力转化为受控的防御工具，同时严格限制公开/滥用，并大量与传统安全生态合作。\n\n5、对原有网络安全软件/SaaS公司： 短期利好/中性，长期有竞争压力但非纯利空。 1）短期/中期偏正面： AI威胁急剧提升需求，传统厂商（NET、CrowdStrike、Palo Alto、FTnT、OKtA等）需求激增（会议量、产品咨询大增），OpenAI/Anthropic主要通过伙伴渠道嵌入（如把模型塞进Falcon等平台），传统厂商掌握telemetry、响应工作流、客户关系与合规优势，是“平台化”赢家。行业正在加速整合（如CrowdStrike收购相关资产、Palo Alto买AI能力）。\n\n2）未来潜在负面影响 如果模型厂商把“找漏洞+自动修复+agent安全”做成端到端产品并直接变现，可能侵蚀部分高端咨询、漏洞管理或专用工具份额。但目前仍然依赖伙伴分发。传统厂商也在自建/收购AI能力（专用defender模型、AI网关等）。\n\n但整体看网络安全领域是“市场扩大 + 价值链重塑”： 总支出上升，价值从纯工具向“AI驱动的信任与韧性”迁移。领先平台更可能受益（通过集成与数据飞轮），纯点解决方案或缺乏AI能力的厂商压力更大。 现阶段模型厂商目前更像“引擎供应商”，还没有升级到全面替代者（但有这个可能）\n\n最近的事件会越来越让我看到“安全长期机会”的机遇性窗口，AI确实同时是威胁源和防御核心，两大前沿模型都在此发力，传统安全厂商短期因需求上升而受益而长期须在平台化与AI集成上保持领先，否则面临被边缘化风险。 年初就在聊AI时代安全的需求越来越强。\n\n本条由@bitget_zh赞助，「Bitget 买美股：秒级入场，丝滑交易",
+  "reply": 7,
+  "like": 11,
+  "rt": 0,
+  "view": 2821,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYW3ZEraUAAU4-K.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYW3ZE4bUAAPM9w.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYW3ZE2aAAEnT_X.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2127308139330687082",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127243132123373723",
   "time": "Mon Nov 30 03:27:39 +0000 2026",
   "user": "qinbafrank",

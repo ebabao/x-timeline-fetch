@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127310986596192291",
+  "time": "Mon Nov 30 07:57:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "外交部发言人郭嘉昆：此次国事访问期间，习近平总书记将为金正恩总书记举行欢迎仪式、会谈和欢迎宴会，就中朝关系及共同关心的问题交换意见。具体情况中方将及时发布消息。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 909,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127310986596192291",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127274044152250707",
   "time": "Mon Nov 30 05:30:29 +0000 2026",
   "user": "fxtrader",
@@ -8085,20 +8100,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1911578183176228871",
-  "src": "guest-gql"
- },
- {
-  "id": "1910623484658802732",
-  "time": "Fri Apr 11 09:18:31 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "京东宣布，未来一年内将大规模采购不低于2000亿出口转内销商品，帮助外贸企业快速开拓国内市场。 https://t.co/es7c0oDUIP",
-  "reply": 397,
-  "like": 1943,
-  "rt": 115,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1910623484658802732",
   "src": "guest-gql"
  }
 ]
