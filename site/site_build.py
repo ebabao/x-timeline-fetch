@@ -114,7 +114,7 @@ def build_items(rows, days=0, max_items=1000):
     return items
 
 
-def build_payload(items, last_sync=None, total_all=None):
+def build_payload(items, last_sync=None, total_all=None, history_total=None):
     now = int(datetime.datetime.now().timestamp())
     acc_rows = {}
     for i in items:
@@ -135,6 +135,7 @@ def build_payload(items, last_sync=None, total_all=None):
     return {
         "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
         "stats": {
+            "history_total": history_total if history_total is not None else (total_all or len(items)),
             "total": total_all or len(items),
             "today": len([i for i in items if i["ts"] >= now - 86400]),
             "week": len([i for i in items if i["ts"] >= now - 7 * 86400]),
