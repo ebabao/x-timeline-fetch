@@ -74,6 +74,13 @@ jobs:
             --out docs/index.html \
             --limit 800
 
+      - name: Build history search
+        run: |
+          python3 .github/scripts/build_history_search.py \
+            --db data/history.db \
+            --template site/history_template.html \
+            --out docs/history.html
+
       - name: Show summary
         if: always()
         run: |
