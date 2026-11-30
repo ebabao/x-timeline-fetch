@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127335678442926359",
+  "time": "Mon Nov 30 09:35:24 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "伊朗外交部发言人巴加埃今日回应有关伊朗将星链设备用于军事用途的报道时表示，伊方缴获的相关设备属于“合法战利品”，缴获方有权决定如何使用这些设备。\n\n巴加埃说，敌对势力原本企图通过向伊朗运送“星链”设备制造骚乱，但这些设备最终成为伊朗的“合法战利品”。",
+  "reply": 2,
+  "like": 3,
+  "rt": 0,
+  "view": 3780,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127335678442926359",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127310986596192291",
   "time": "Mon Nov 30 07:57:17 +0000 2026",
   "user": "fxtrader",
@@ -8086,20 +8101,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1914118902549975373",
-  "src": "guest-gql"
- },
- {
-  "id": "1911578183176228871",
-  "time": "Mon Apr 14 00:32:08 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "日本首相石破茂：不能在与美国的谈判中不断妥协。",
-  "reply": 101,
-  "like": 957,
-  "rt": 39,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1911578183176228871",
   "src": "guest-gql"
  }
 ]
