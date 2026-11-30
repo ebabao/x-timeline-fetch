@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127417484592705602",
+  "time": "Mon Nov 30 15:00:28 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "消息：Anthropic计划就后量子加密技术的安全性发布公告。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 789,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127417484592705602",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127399106507358320",
   "time": "Mon Nov 30 13:47:26 +0000 2026",
   "user": "fxtrader",
@@ -8088,20 +8103,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1921740926684102853",
-  "src": "guest-gql"
- },
- {
-  "id": "1919213344071852507",
-  "time": "Mon May 05 02:11:33 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：过去我们与中国做生意损失了1万亿美元。现在我们不做生意了，也就不损失1万亿美元了。 https://t.co/8QQe4C8Seo",
-  "reply": 376,
-  "like": 1424,
-  "rt": 109,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1919213344071852507",
   "src": "guest-gql"
  }
 ]
