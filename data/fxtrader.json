@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127206269455147047",
+  "time": "Mon Nov 30 01:01:10 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "金正恩将访华。\n中共中央对外联络部发言人宣布，应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。",
+  "reply": 0,
+  "like": 4,
+  "rt": 2,
+  "view": 1231,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127206269455147047",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127198924192813403",
   "time": "Mon Nov 30 00:31:59 +0000 2026",
   "user": "fxtrader",
@@ -8064,20 +8079,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1894398282979578232",
-  "src": "guest-gql"
- },
- {
-  "id": "1892835104193728640",
-  "time": "Fri Feb 21 07:13:50 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://t.co/cCdawmnY05",
-  "reply": 57,
-  "like": 906,
-  "rt": 204,
-  "view": null,
-  "lang": "zxx",
-  "url": "https://x.com/fxtrader/status/1892835104193728640",
   "src": "guest-gql"
  }
 ]
