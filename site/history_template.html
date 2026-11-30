@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>历史检索 · 财经资讯工作台</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23d4a24c'/><text x='16' y='23' font-size='19' font-family='system-ui' text-anchor='middle' fill='%230a0d13'>史</text></svg>">
+<style>
+:root{
+  --bg:#0a0d13; --bg2:#0d1119; --panel:#10151f; --panel2:#151b28; --hover:#1a2130;
+  --line:#1d2534; --line2:#28323f;
+  --txt:#e7ebf3; --dim:#8b95a7; --dim2:#5d6779;
+  --gold:#f0b429; --up:#ff4d4f; --down:#2fbf71; --blue:#4ea1ff; --purple:#8b7cf6;
+  --r:10px;
+  --hdr:rgba(10,13,19,.88);
+  --kpi:#0e131c;
+  --hover-bg:#111722;
+  --quote:#151c28;
+  --toast:#1b2333;
+  --body-txt:#dfe5ef; --body-zh:#eef2f8; --meta:#7f93ad;
+  --shadow:rgba(0,0,0,.4);
+}
+html[data-theme="light"]{
+  --bg:#f4f6fa; --bg2:#eef1f7; --panel:#ffffff; --panel2:#f0f3f9; --hover:#e8edf5;
+  --line:#dde3ed; --line2:#c8d1e0;
+  --txt:#1a2130; --dim:#5d6779; --dim2:#8893a5;
+  --gold:#b8860b; --up:#e03131; --down:#1a9e56; --blue:#1c6fd4; --purple:#6d5bd0;
+  --hdr:rgba(255,255,255,.9);
+  --kpi:#ffffff; --hover-bg:#f5f8fd;
+  --quote:#f0f3f9; --toast:#ffffff;
+  --body-txt:#3a4354; --body-zh:#2b3342; --meta:#6d7889;
+  --shadow:rgba(20,30,50,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--txt);font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--line2);border-radius:6px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb:hover{background:var(--line)}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+header{position:sticky;top:0;z-index:50;background:var(--hdr);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;padding:11px 22px;max-width:1200px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:linear-gradient(145deg,#f0b429,#c98a12);color:#151008;font-weight:800;font-size:15px;box-shadow:0 0 0 1px rgba(240,180,41,.28),0 6px 18px -8px rgba(240,180,41,.7)}
+.brand h1{font-size:15px;font-weight:650;letter-spacing:.2px}
+.brand .sub{font-size:11px;color:var(--dim2);letter-spacing:.5px;margin-top:1px}
+.hd-right{display:flex;align-items:center;gap:9px;margin-left:auto;flex-shrink:0}
+.theme-btn{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--dim);transition:.14s}
+.theme-btn:hover{background:var(--hover);color:var(--txt);border-color:var(--line2)}
+.theme-btn svg{width:17px;height:17px}
+.back{display:flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-size:12.5px;color:var(--dim);transition:.14s}
+.back:hover{color:var(--txt);border-color:var(--line2)}
+
+.wrap{max-width:1200px;margin:0 auto;padding:18px 22px 60px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.stat{background:linear-gradient(170deg,var(--panel),var(--kpi));border:1px solid var(--line);border-radius:var(--r);padding:9px 15px}
+.stat b{font-size:19px;color:var(--gold);font-weight:660}
+.stat span{font-size:11.5px;color:var(--dim);margin-left:5px}
+
+.searchbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin-bottom:12px}
+.qbox{flex:1;min-width:220px;position:relative}
+.qbox input{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:9px 12px 9px 34px;color:var(--txt);font-size:13.5px;outline:none;transition:.15s}
+.qbox input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(78,161,255,.1)}
+.qbox input::placeholder{color:var(--dim2)}
+.qbox svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.45}
+select{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:9px 10px;color:var(--txt);font-size:13px;outline:none;max-width:180px}
+.seg{display:flex;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:2px}
+.seg button{padding:6px 11px;font-size:12.5px;color:var(--dim);border-radius:6px;transition:.15s;white-space:nowrap}
+.seg button:hover{color:var(--txt)}
+.seg button.on{background:var(--panel2);color:var(--txt);box-shadow:0 1px 3px var(--shadow);font-weight:600}
+
+.resultbar{display:flex;align-items:center;justify-content:space-between;margin:4px 2px 10px;font-size:12.5px;color:var(--dim)}
+.resultbar b{color:var(--gold)}
+
+.list{display:flex;flex-direction:column;gap:9px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 15px;transition:.14s}
+.item:hover{border-color:var(--line2);background:var(--hover-bg)}
+.meta{display:flex;align-items:center;gap:9px;margin-bottom:6px;font-size:12px;color:var(--dim);flex-wrap:wrap}
+.who{color:var(--blue);font-weight:600}
+.nm{color:var(--dim)}
+.dotsep{color:var(--dim2)}
+.body{font-size:13.5px;color:var(--body-zh);line-height:1.72;word-break:break-word;white-space:pre-wrap}
+.body mark{background:rgba(240,180,41,.28);color:var(--gold);border-radius:2px;padding:0 2px}
+.tail{display:flex;align-items:center;gap:14px;margin-top:7px;font-size:11.5px;color:var(--dim2)}
+.tail a{color:var(--blue);opacity:.85}
+.tail a:hover{opacity:1;text-decoration:underline}
+
+.more{display:block;width:100%;margin-top:16px;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--dim);font-size:13px;transition:.14s}
+.more:hover{color:var(--txt);border-color:var(--line2)}
+.empty{text-align:center;padding:60px 20px;color:var(--dim);font-size:14px}
+.empty .big{font-size:34px;opacity:.4;margin-bottom:10px}
+footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
+
+@media(max-width:720px){
+  .hd{padding:10px 14px;gap:9px}
+  .brand .sub{display:none}
+  .brand h1{font-size:13.5px}
+  .back span{display:none}
+  .wrap{padding:14px 14px 50px}
+  .qbox{min-width:100%}
+  select{max-width:100%;flex:1}
+  .body{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <div class="brand">
+      <div class="logo">史</div>
+      <div><h1>历史检索</h1><div class="sub">FULL ARCHIVE · __TOTAL__ 条 · __ACCOUNTS__ 信源</div></div>
+    </div>
+    <div class="hd-right">
+      <a class="back" href="./"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg><span>返回工作台</span></a>
+      <button class="theme-btn" id="themeBtn" title="切换深色/浅色主题" aria-label="切换主题">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b class="num">__TOTAL__</b><span>历史总库</span></div>
+    <div class="stat"><b class="num">__ACCOUNTS__</b><span>信源账号</span></div>
+    <div class="stat"><b class="num">__CN__</b><span>中文推文</span></div>
+    <div class="stat"><b class="num">__SPAN__</b><span>时间跨度</span></div>
+  </div>
+
+  <div class="searchbar">
+    <div class="qbox">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" placeholder="搜索关键词 / 公司 / 品种（支持空格分隔多个词）" autocomplete="off">
+    </div>
+    <select id="userSel"><option value="">全部账号</option></select>
+    <div class="seg" id="rangeSeg">
+      <button data-range="0" class="on">全部</button>
+      <button data-range="7">近7天</button>
+      <button data-range="30">近30天</button>
+      <button data-range="365">近1年</button>
+    </div>
+  </div>
+
+  <div class="resultbar">
+    <div>找到 <b id="hitCount">0</b> 条 · 已显示 <b id="showCount">0</b> 条</div>
+    <div id="genAt"></div>
+  </div>
+
+  <div class="list" id="list"></div>
+  <button class="more" id="more" style="display:none">加载更多</button>
+  <div class="empty" id="empty" style="display:none"><div class="big">⌕</div>没有找到匹配的推文，换个关键词试试</div>
+
+  <footer>数据来源：X 公开时间线 · 每 25 分钟自动更新 · 关键词匹配正文与账号名</footer>
+</div>
+
+<script>
+/* 数据：[id, ts, user, name, text, url] */
+const HISTORY = __DATA__;
+
+/* ── 主题（与主页面共享偏好） ── */
+const THEME_KEY='finance-hub-theme';
+(function(){
+  let t=localStorage.getItem(THEME_KEY);
+  if(t!=='light'&&t!=='dark') t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+  document.documentElement.setAttribute('data-theme',t);
+})();
+function applyThemeIcon(){
+  const light=document.documentElement.getAttribute('data-theme')==='light';
+  const icon=document.getElementById('themeIcon');
+  if(icon) icon.innerHTML=light
+    ?'<circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
+    :'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+}
+document.addEventListener('DOMContentLoaded',function(){
+  applyThemeIcon();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    const cur=document.documentElement.getAttribute('data-theme');
+    const next=cur==='light'?'dark':'light';
+    document.documentElement.setAttribute('data-theme',next);
+    localStorage.setItem(THEME_KEY,next);
+    applyThemeIcon();
+  });
+});
+
+/* ── 账号下拉 ── */
+const users={};
+HISTORY.forEach(r=>{users[r[2]]=(users[r[2]]||0)+1});
+const userSel=document.getElementById('userSel');
+Object.keys(users).sort((a,b)=>users[b]-users[a]).forEach(u=>{
+  const o=document.createElement('option');o.value=u;o.textContent=u+' ('+users[u]+')';userSel.appendChild(o);
+});
+
+/* ── 状态 ── */
+let state={q:'',user:'',range:0,results:[],shown:0};
+const PAGE=40;
+const $=(s)=>document.querySelector(s);
+const esc=(s)=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(ts)=>new Date(ts*1000).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});
+
+function highlight(text,terms){
+  let out=esc(text);
+  terms.forEach(t=>{
+    if(!t)return;
+    const re=new RegExp('('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+    out=out.replace(re,'<mark>$1</mark>');
+  });
+  return out;
+}
+
+function search(){
+  const terms=state.q.trim().split(/\s+/).filter(Boolean);
+  const sel=state.user;
+  const since=state.range?Math.floor(Date.now()/1000)-state.range*86400:0;
+  state.results=HISTORY.filter(r=>{
+    if(sel&&r[2]!==sel)return false;
+    if(since&&r[1]<since)return false;
+    if(terms.length){
+      const hay=(r[4]||'')+' '+(r[2]||'')+' '+(r[3]||'');
+      const low=hay.toLowerCase();
+      if(!terms.every(t=>low.indexOf(t.toLowerCase())>=0))return false;
+    }
+    return true;
+  });
+  state.results.sort((a,b)=>b[1]-a[1]);
+  state.shown=0;
+  $('#hitCount').textContent=state.results.length;
+  $('#showCount').textContent=0;
+  const list=$('#list');list.innerHTML='';
+  $('#empty').style.display=state.results.length?'none':'block';
+  renderPage();
+}
+
+function renderPage(){
+  const list=$('#list');
+  const next=state.results.slice(state.shown,state.shown+PAGE);
+  const terms=state.q.trim().split(/\s+/).filter(Boolean);
+  const frag=document.createDocumentFragment();
+  next.forEach(r=>{
+    const d=document.createElement('div');d.className='item';
+    d.innerHTML='<div class="meta"><span class="who">@'+esc(r[2])+'</span>'+
+      (r[3]?'<span class="nm">'+esc(r[3])+'</span>':'')+
+      '<span class="dotsep">·</span><span>'+fmt(r[1])+'</span></div>'+
+      '<div class="body">'+highlight(r[4]||'',terms)+'</div>'+
+      '<div class="tail"><a href="'+esc(r[5])+'" target="_blank" rel="noopener">查看原文 ↗</a><span>ID '+esc(r[0]).slice(-10)+'</span></div>';
+    frag.appendChild(d);
+  });
+  list.appendChild(frag);
+  state.shown+=next.length;
+  $('#showCount').textContent=state.shown;
+  $('#more').style.display=state.shown<state.results.length?'block':'none';
+}
+
+let timer;
+$('#q').addEventListener('input',e=>{clearTimeout(timer);timer=setTimeout(()=>{state.q=e.target.value;search()},180)});
+userSel.addEventListener('change',e=>{state.user=e.target.value;search()});
+$('#rangeSeg').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#rangeSeg button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');state.range=+b.dataset.range;search();
+});
+$('#more').addEventListener('click',renderPage);
+
+/* 支持首页搜索框带参数跳转：history.html?q=关键词 */
+const params=new URLSearchParams(location.search);
+if(params.get('q')){$('#q').value=params.get('q');state.q=params.get('q')}
+$('#genAt').textContent='库更新于 __GEN__';
+search();
+</script>
+</body>
+</html>
