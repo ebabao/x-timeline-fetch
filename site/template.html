@@ -102,7 +102,7 @@ header{
 /* ───────────── 指标条 ───────────── */
 .kpis{
   max-width:1560px;margin:0 auto;padding:16px 22px 0;
-  display:grid;grid-template-columns:repeat(5,1fr);gap:12px;
+  display:grid;grid-template-columns:repeat(6,1fr);gap:12px;
 }
 .kpi{
   background:linear-gradient(170deg,var(--panel),var(--kpi));
@@ -247,7 +247,7 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
   .search{order:9;max-width:none;width:100%;flex-basis:100%}
   .hd-right .pill{display:none}
   .kpis{grid-template-columns:repeat(2,1fr);padding:12px 14px 0;gap:8px}
-  .kpi:nth-child(5){display:none}
+  .kpi:nth-child(n+5){display:none}
   .kpi .v{font-size:18px}
   .main{padding:12px 14px 50px}
   aside{display:none}
@@ -384,6 +384,7 @@ function fullTime(ts){
 function renderKpis(){
   const st = DATA.stats;
   const k = [
+    ['历史总库', st.history_total ?? st.total, '条'],
     ['库内总量', st.total, '条'],
     ['24h 新增', st.today, '条'],
     ['中文可读', st.cn, '条'],
