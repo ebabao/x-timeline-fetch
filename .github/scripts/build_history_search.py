@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""从 SQLite 历史库生成独立的历史全文检索页 docs/history.html。
+
+为什么独立成页
+--------------
+全量 5977 条约 3.5 MB，若塞进主页会拖慢首屏。独立页按需加载，
+主页顶栏只放一个入口链接，两边互不干扰。
+
+用法：
+    python3 build_history_search.py --db data/history.db \
+        --template site/history_template.html --out docs/history.html
+"""
+import os
+import re
+import json
+import time
+import sqlite3
+import argparse
+import datetime
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--db", default="data/history.db")
+    ap.add_argument("--template", default=None)
+    ap.add_argument("--out", default=None)
+    args = ap.parse_args()
+
+    here = os.path.dirname(os.path.abspath(__file__))
+    root = os.path.dirname(os.path.dirname(here))
+    template = args.template or os.path.join(root, "site", "history_template.html")
+    out = args.out or os.path.join(root, "docs", "history.html")
+
+    conn = sqlite3.connect(args.db)
+    rows = [[str(r[0]), int(r[1] or 0), r[2] or "", r[3] or "",
+             r[4] or "", r[5] or ""]
+            for r in conn.execute(
+                "SELECT id, ts, user, name, text, url FROM tweets ORDER BY ts DESC")]
+    total = len(rows)
+    accounts = conn.execute("SELECT COUNT(DISTINCT user) FROM tweets").fetchone()[0]
+    cn = conn.execute("SELECT COUNT(*) FROM tweets WHERE text LIKE '%[一-龥]%'").fetchone()[0]
+    # 用 Python 精确统计中文
+    cjk = re.compile(r"[\u4e00-\u9fff]")
+    cn = sum(1 for r in rows if cjk.search(r[4]))
+    oldest = min((r[1] for r in rows if r[1]), default=0)
+    newest = max((r[1] for r in rows if r[1]), default=0)
+    conn.close()
+
+    tz = datetime.timezone(datetime.timedelta(hours=8))
+    def ym(ts):
+        return datetime.datetime.fromtimestamp(ts, tz).strftime("%Y-%m") if ts else "-"
+    span = ym(oldest) + " ~ " + ym(newest)
+    gen = datetime.datetime.now(tz).strftime("%m-%d %H:%M")
+
+    tpl = open(template, encoding="utf-8").read()
+    payload = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
+    html = (tpl.replace("__DATA__", payload)
+               .replace("__TOTAL__", str(total))
+               .replace("__ACCOUNTS__", str(accounts))
+               .replace("__CN__", str(cn))
+               .replace("__SPAN__", span)
+               .replace("__GEN__", gen))
+
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w", encoding="utf-8").write(html)
+    print("检索页生成 %s（%.0f KB · %d 条 · %d 账号 · 中文 %d）"
+          % (out, os.path.getsize(out) / 1024, total, accounts, cn))
+
+
+if __name__ == "__main__":
+    main()
