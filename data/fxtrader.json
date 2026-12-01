@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127773931138662859",
+  "time": "Tue Dec 01 14:36:51 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "瑞银：将2026年末黄金目标价从4500美元/盎司下调至4250美元/盎司，将2027年黄金年度均价预测从4800美元/盎司下调至4600美元/盎司。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1313,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127773931138662859",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127757626259984760",
   "time": "Tue Dec 01 13:32:04 +0000 2026",
   "user": "fxtrader",
@@ -8105,23 +8120,6 @@
    "https://pbs.twimg.com/media/HV64QdqbUAA513O.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2116331488581218553",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116329427093295601",
-  "time": "Sat Oct 31 00:40:29 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "苹果周五收盘市值为5.03万亿美元，市值再度反超英伟达（4.94万亿美元），重回全球市值最高。",
-  "reply": 3,
-  "like": 35,
-  "rt": 2,
-  "view": 13991,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HV61ddCa4AAlEof.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2116329427093295601",
   "src": "fxtwitter-v2"
  }
 ]
