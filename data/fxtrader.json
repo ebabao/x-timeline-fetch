@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127757626259984760",
+  "time": "Tue Dec 01 13:32:04 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达CEO黄仁勋抵达美国国会山，准备接受问询。",
+  "reply": 1,
+  "like": 11,
+  "rt": 0,
+  "view": 2837,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127757626259984760",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127738850760102196",
   "time": "Tue Dec 01 12:17:28 +0000 2026",
   "user": "fxtrader",
@@ -8107,21 +8122,6 @@
    "https://pbs.twimg.com/media/HV61ddCa4AAlEof.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2116329427093295601",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116181039546773790",
-  "time": "Fri Oct 30 14:50:51 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "俄罗斯副总理诺瓦克：（乌克兰）对炼油厂的袭击将对全球市场柴油供应产生负面影响。",
-  "reply": 3,
-  "like": 11,
-  "rt": 0,
-  "view": 15071,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116181039546773790",
   "src": "fxtwitter-v2"
  }
 ]
