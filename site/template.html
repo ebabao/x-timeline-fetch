@@ -102,7 +102,7 @@ header{
 /* ───────────── 指标条 ───────────── */
 .kpis{
   max-width:1560px;margin:0 auto;padding:16px 22px 0;
-  display:grid;grid-template-columns:repeat(6,1fr);gap:12px;
+  display:grid;grid-template-columns:repeat(5,1fr);gap:12px;
 }
 .kpi{
   background:linear-gradient(170deg,var(--panel),var(--kpi));
@@ -207,6 +207,22 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
   width:92px;height:92px;object-fit:cover;border-radius:7px;border:1px solid var(--line);
   background:var(--panel2);
 }
+.media img{cursor:zoom-in;transition:.15s}
+.media img:hover{border-color:var(--gold);transform:translateY(-1px)}
+/* 图片放大查看 */
+#lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.9);display:none;
+  align-items:center;justify-content:center;padding:32px;backdrop-filter:blur(6px)}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lightbox .lb-close{position:absolute;top:20px;right:24px;width:38px;height:38px;border-radius:50%;
+  background:rgba(255,255,255,.12);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer}
+#lightbox .lb-close:hover{background:rgba(255,255,255,.22)}
+#lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;
+  background:rgba(255,255,255,.12);color:#fff;font-size:24px;display:grid;place-items:center;cursor:pointer}
+#lightbox .lb-nav:hover{background:rgba(255,255,255,.22)}
+#lightbox .lb-prev{left:24px} #lightbox .lb-next{right:24px}
+#lightbox .lb-cnt{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);
+  color:rgba(255,255,255,.7);font-size:13px}
 .i-ft{display:flex;align-items:center;gap:12px;margin-top:10px;font-size:11.5px;color:var(--dim2);flex-wrap:wrap;row-gap:6px}
 .i-ft .m{display:flex;align-items:center;gap:4px}
 .i-ft .m b{color:var(--dim);font-weight:550}
@@ -247,7 +263,7 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
   .search{order:9;max-width:none;width:100%;flex-basis:100%}
   .hd-right .pill{display:none}
   .kpis{grid-template-columns:repeat(2,1fr);padding:12px 14px 0;gap:8px}
-  .kpi:nth-child(n+5){display:none}
+  .kpi:nth-child(5){display:none}
   .kpi .v{font-size:18px}
   .main{padding:12px 14px 50px}
   aside{display:none}
@@ -276,9 +292,6 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
       <input id="q" placeholder="搜索关键词 / 公司名 / 品种（如 美联储、NVDA、降息）">
     </div>
     <div class="hd-right">
-      <a class="theme-btn" href="./history.html" title="历史全文检索" aria-label="历史检索">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      </a>
       <button class="theme-btn" id="themeBtn" title="切换深色/浅色主题" aria-label="切换主题">
         <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
@@ -336,6 +349,41 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
 <script>
 const DATA = __DATA__;
 
+/* ── 图片代理：pbs.twimg.com 在部分网络被墙，走 weserv 代理 ── */
+function proxied(u){
+  if(!u) return '';
+  if(/^https?:\/\/(pbs|video)\.twimg\.com\//.test(u)){
+    return 'https://images.weserv.nl/?url='+encodeURIComponent(u.replace(/^https?:\/\//,''))+'&w=1200&output=jpg&q=85';
+  }
+  return u;
+}
+let LB={list:[],idx:0};
+function lbOpen(list,idx){
+  LB.list=list;LB.idx=idx;
+  const box=document.getElementById('lightbox');
+  box.classList.add('on');lbShow();
+}
+function lbShow(){
+  const box=document.getElementById('lightbox');
+  const im=document.getElementById('lbImg');
+  im.src=proxied(LB.list[LB.idx]);
+  document.getElementById('lbCnt').textContent=(LB.idx+1)+' / '+LB.list.length;
+}
+function lbClose(){document.getElementById('lightbox').classList.remove('on');document.getElementById('lbImg').src='';}
+function lbStep(d){LB.idx=(LB.idx+d+LB.list.length)%LB.list.length;lbShow();}
+document.addEventListener('DOMContentLoaded',function(){
+  const box=document.getElementById('lightbox');
+  if(box){
+    box.addEventListener('click',e=>{if(e.target===box)lbClose()});
+    document.addEventListener('keydown',e=>{
+      if(!box.classList.contains('on'))return;
+      if(e.key==='Escape')lbClose();
+      if(e.key==='ArrowLeft')lbStep(-1);
+      if(e.key==='ArrowRight')lbStep(1);
+    });
+  }
+});
+
 /* ── 主题切换（深色/浅色，记忆到 localStorage） ── */
 const THEME_KEY = 'finance-hub-theme';
 (function(){
@@ -352,6 +400,20 @@ function applyThemeIcon(){
     ? '<circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
     : '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
 }
+document.addEventListener('click',function(e){
+  const im=e.target.closest && e.target.closest('.media img');
+  if(!im)return;
+  const cardEl=im.closest('.item');
+  if(!cardEl)return;
+  const imgs=Array.from(cardEl.querySelectorAll('.media img'));
+  const idx=imgs.indexOf(im);
+  // 从当前 item 的数据里取完整图片列表（通过 data-id 匹配）
+  const id=cardEl.getAttribute('data-id');
+  const item=(DATA.items||[]).find(x=>x.id===id);
+  const full=(item&&item.m)||imgs.map(x=>x.src);
+  const li=Math.min(idx,full.length-1);
+  lbOpen(full.map(proxied),li);
+});
 document.addEventListener('DOMContentLoaded', function(){
   applyThemeIcon();
   const btn = document.getElementById('themeBtn');
@@ -387,7 +449,6 @@ function fullTime(ts){
 function renderKpis(){
   const st = DATA.stats;
   const k = [
-    ['历史总库', st.history_total ?? st.total, '条'],
     ['库内总量', st.total, '条'],
     ['24h 新增', st.today, '条'],
     ['中文可读', st.cn, '条'],
@@ -493,12 +554,13 @@ function card(i){
   const tag = !i.en ? '<span class="tag en">无正文</span>'
             : hasZh ? (i.zh_src==='native' ? '<span class="tag cn">中文</span>' : '<span class="tag cn">已译</span>')
                     : '<span class="tag un">待译</span>';
-  const media = (i.m||[]).slice(0,3).map(u=>`<img src="${esc(u)}" loading="lazy" onerror="this.style.display='none'">`).join('');
+  const medias = (i.m||[]);
+  const media = medias.slice(0,3).map((u,idx)=>`<img src="${esc(proxied(u))}" loading="lazy" data-lb="${idx}" onerror="this.style.display='none'">`).join('');
   const links = (i.ln||[]).slice(0,2).map(x=>`<a class="lnk" href="${esc(x.u)}" target="_blank" rel="noopener" title="${esc(x.u)}">${esc(x.d)}</a>`).join('');
   const tbtn = (!hasZh && i.en && S.lang!=='en')
     ? `<button class="trans-btn" data-trans="${i.id}">译</button>`
     : (hasZh && i.en && S.lang!=='en' ? `<button class="trans-btn done" data-toggle="${i.id}">原文</button>` : '');
-  return `<article class="item" style="--ac:${a.accent}">
+  return `<article class="item" data-id="${i.id}" style="--ac:${a.accent}">
     <div class="i-hd">
       <div class="i-av" style="background:${a.accent}">${(a.name||i.h).slice(0,1)}</div>
       <span class="i-nm">${esc(a.name)}</span>
@@ -632,5 +694,12 @@ function toast(msg){
 
 renderKpis(); renderSources(); render();
 </script>
+<div id="lightbox">
+  <div class="lb-close" onclick="lbClose()">×</div>
+  <div class="lb-nav lb-prev" onclick="lbStep(-1)">‹</div>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-nav lb-next" onclick="lbStep(1)">›</div>
+  <div class="lb-cnt" id="lbCnt"></div>
+</div>
 </body>
 </html>
