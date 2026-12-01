@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127722699938255323",
+  "time": "Tue Dec 01 11:13:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "伊朗法尔斯通讯社：伊朗伊斯兰革命卫队政治顾问表示，德黑兰已制定应对美国封锁的行动计划，并将很快付诸实施。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 4156,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127722699938255323",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127677750110777707",
   "time": "Tue Dec 01 08:14:40 +0000 2026",
   "user": "fxtrader",
@@ -8107,21 +8122,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2116149039632937361",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116109054120747383",
-  "time": "Fri Oct 30 10:04:48 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "日本财务省：9月29日至10月28日期间，日本没有干预外汇市场。",
-  "reply": 1,
-  "like": 13,
-  "rt": 0,
-  "view": 17232,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116109054120747383",
   "src": "fxtwitter-v2"
  }
 ]
