@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-01T12:16:47Z",
+ "ran_at": "2026-12-01T12:46:56Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 487,
-   "cn_new": 1
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
@@ -23,10 +23,10 @@
    "handle": "baoshu88",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 54,
-   "total": 240,
-   "cn": 239,
-   "cn_new": 53
+   "new": 95,
+   "total": 335,
+   "cn": 334,
+   "cn_new": 95
   },
   {
    "handle": "fxtrader",
@@ -69,8 +69,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 399,
-   "cn": 397,
+   "total": 400,
+   "cn": 398,
    "cn_new": 1
   },
   {
@@ -104,10 +104,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 127,
    "cn": 125,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
@@ -167,7 +167,7 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 171,
    "cn": 150,
    "cn_new": 0
@@ -212,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 500,
    "cn": 486,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "darrencao2024",
@@ -266,10 +266,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 139,
-   "cn": 136,
-   "cn_new": 0
+   "new": 1,
+   "total": 140,
+   "cn": 137,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
@@ -293,10 +293,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 133,
    "cn": 126,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xingpt",

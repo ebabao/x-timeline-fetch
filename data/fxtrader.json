@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127738850760102196",
+  "time": "Tue Dec 01 12:17:28 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "据Semafor报道，特朗普正在考虑让美国政府持有人工智能芯片巨头英伟达的股份。\n\n匿名白宫官员透露，特朗普已在私下提出这一设想，但尚未直接与英伟达讨论。",
+  "reply": 2,
+  "like": 6,
+  "rt": 1,
+  "view": 4972,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127738850760102196",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127731517992677449",
   "time": "Tue Dec 01 11:48:19 +0000 2026",
   "user": "fxtrader",
@@ -8107,21 +8122,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2116181039546773790",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116167188965200372",
-  "time": "Fri Oct 30 13:55:48 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "英特尔跌幅扩大至30%，或将创下有记录以来最大单日跌幅。",
-  "reply": 53,
-  "like": 440,
-  "rt": 8,
-  "view": 157294,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116167188965200372",
   "src": "fxtwitter-v2"
  }
 ]
