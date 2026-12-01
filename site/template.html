@@ -356,7 +356,7 @@ const DATA = __DATA__;
 function proxied(u){
   if(!u) return '';
   if(/^https?:\/\/(pbs|video)\.twimg\.com\//.test(u)){
-    return 'https://images.weserv.nl/?url='+encodeURIComponent(u.replace(/^https?:\/\//,''))+'&w=1200&output=jpg&q=85';
+    return 'https://images.weserv.nl/?url='+encodeURIComponent(u)+'&w=1200&output=jpg&q=85';
   }
   return u;
 }
