@@ -1,5 +1,39 @@
 [
  {
+  "id": "2127584862207164734",
+  "time": "Tue Dec 01 02:05:34 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 中国11月RatingDog服务业PMI录得51.6，前值52.0，预期51.5。（连续12个月保持在荣枯线上）\n新订单总量和海外新订单量均出现增速放缓，新订单增速为3个月来最弱，新出口订单表现为4个月来最低。人民币走强，外需相对疲减弱，出口销售总体增幅轻微。\n产出价格降速2025年7月后最快。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1577,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYazJshaUAAmrKz.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127584862207164734",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127581676998189462",
+  "time": "Tue Dec 01 01:52:55 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Politico消息称，众议院情报委员会将不会参与周二对黄仁勋的闭门问询，调整为另外的两个外交事务和中国问题特别委员会主导。\n\n🗒️从报道标题看，容易以为情报委员会退出整个调查。实际上退出的只是这次非机密问询，更像是调查程序重新分工，调查范围并没有缩小。不过对黄仁勋而言算是短暂有利，至少减少了一位对相关指控高度关注、且掌握情报资源的议员（情报委员会民主党首席成员Jim Himes）当面追问。",
+  "reply": 1,
+  "like": 5,
+  "rt": 0,
+  "view": 3275,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYauFQ3agAAEBIu.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127581676998189462",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127575131497370105",
   "time": "Tue Dec 01 01:26:54 +0000 2026",
   "user": "fxtrader",
@@ -8086,34 +8120,5 @@
   "media": [],
   "url": "https://x.com/fxtrader/status/2116055032105992447",
   "src": "fxtwitter-v2"
- },
- {
-  "id": "2116033856570818876",
-  "time": "Fri Oct 30 05:06:00 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 A股三大股指午后快速拉升，沪指、深证成指均已转涨，创业板指跌幅收窄至0.22%，科创50指数跌幅收窄至0.86%。",
-  "reply": 12,
-  "like": 34,
-  "rt": 1,
-  "view": 34526,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116033856570818876",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "1985309573767729593",
-  "time": "Mon Nov 03 11:34:22 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 打了这么多年的贸易战，有一个结果是显而易见的：中国从世界广泛认为的普通大国，现在几乎变为了被公认的世界强国。",
-  "reply": 359,
-  "like": 1028,
-  "rt": 42,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1985309573767729593",
-  "src": "guest-gql"
  }
 ]
