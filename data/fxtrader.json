@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127784237424390515",
+  "time": "Tue Dec 01 15:17:49 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国劳工统计局周二公布的数据显示，10月职位空缺数量增至774万个，创下自2024年5月以来的最高纪录。数据超过了彭博社调查中所有经济学家的预期。",
+  "reply": 2,
+  "like": 9,
+  "rt": 0,
+  "view": 5107,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127784237424390515",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127773931138662859",
   "time": "Tue Dec 01 14:36:51 +0000 2026",
   "user": "fxtrader",
@@ -8103,23 +8118,6 @@
    "https://pbs.twimg.com/media/HV66pafaAAAfKhq.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2116335523929444398",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116331488581218553",
-  "time": "Sat Oct 31 00:48:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "苹果CEO特努斯接受《Wired》采访时反复强调，自己是“产品型CEO”，热爱产品、重视硬件与细节，并希望苹果继续靠让人真正喜欢的产品取胜，而不是靠战略口号或管理哲学。\n\n在AI方面，面对“苹果Siri是否落后”“苹果是不是在AI上保守”的质疑，特努斯回应，苹果会用AI，但不会“为了AI而 AI”，如果AI做得好，用户甚至不必意识到背后是AI还是传统软件。\n\n特努斯强调苹果不会突然变成一家AI模型公司；AI会像芯片、屏幕和电池一样，成为让iPhone、Mac、AirPods更好用的底层能力。",
-  "reply": 7,
-  "like": 24,
-  "rt": 0,
-  "view": 18833,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HV64QdqbUAA513O.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2116331488581218553",
   "src": "fxtwitter-v2"
  }
 ]
