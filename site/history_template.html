@@ -89,6 +89,20 @@ select{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padd
 .tail{display:flex;align-items:center;gap:14px;margin-top:7px;font-size:11.5px;color:var(--dim2)}
 .tail a{color:var(--blue);opacity:.85}
 .tail a:hover{opacity:1;text-decoration:underline}
+.shots{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.shots img{width:92px;height:92px;object-fit:cover;border-radius:7px;border:1px solid var(--line);
+  background:var(--panel2);cursor:zoom-in;transition:.15s}
+.shots img:hover{border-color:var(--gold);transform:translateY(-1px)}
+#lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.9);display:none;
+  align-items:center;justify-content:center;padding:32px;backdrop-filter:blur(6px)}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lightbox .lb-close{position:absolute;top:20px;right:24px;width:38px;height:38px;border-radius:50%;
+  background:rgba(255,255,255,.12);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer}
+#lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;
+  background:rgba(255,255,255,.12);color:#fff;font-size:24px;display:grid;place-items:center;cursor:pointer}
+#lightbox .lb-prev{left:24px} #lightbox .lb-next{right:24px}
+#lightbox .lb-cnt{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,.7);font-size:13px}
 
 .more{display:block;width:100%;margin-top:16px;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--dim);font-size:13px;transition:.14s}
 .more:hover{color:var(--txt);border-color:var(--line2)}
@@ -161,6 +175,38 @@ footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
 <script>
 /* 数据：[id, ts, user, name, text, url] */
 const HISTORY = __DATA__;
+
+function proxied(u){
+  if(!u) return '';
+  if(/^https?:\/\/(pbs|video)\.twimg\.com\//.test(u)){
+    return 'https://images.weserv.nl/?url='+encodeURIComponent(u.replace(/^https?:\/\//,''))+'&w=1200&output=jpg&q=85';
+  }
+  return u;
+}
+let LB={list:[],idx:0};
+function lbOpen(list,idx){LB.list=list;LB.idx=idx;document.getElementById('lightbox').classList.add('on');lbShow();}
+function lbShow(){
+  document.getElementById('lbImg').src=proxied(LB.list[LB.idx]);
+  document.getElementById('lbCnt').textContent=(LB.idx+1)+' / '+LB.list.length;
+}
+function lbClose(){document.getElementById('lightbox').classList.remove('on');document.getElementById('lbImg').src='';}
+function lbStep(d){LB.idx=(LB.idx+d+LB.list.length)%LB.list.length;lbShow();}
+document.addEventListener('click',function(e){
+  if(e.target.closest && e.target.closest('#lightbox'))return;
+  const im=e.target.closest && e.target.closest('.shots img');
+  if(!im)return;
+  const shots=Array.from(im.closest('.item').querySelectorAll('.shots img'));
+  let urls=[];
+  try{urls=JSON.parse(im.closest('.item').getAttribute('data-media')||'[]')}catch(e){}
+  lbOpen(urls.length?urls:shots.map(x=>x.getAttribute('data-src')),shots.indexOf(im));
+});
+document.addEventListener('keydown',function(e){
+  const box=document.getElementById('lightbox');
+  if(!box.classList.contains('on'))return;
+  if(e.key==='Escape')lbClose();
+  if(e.key==='ArrowLeft')lbStep(-1);
+  if(e.key==='ArrowRight')lbStep(1);
+});
 
 /* ── 主题（与主页面共享偏好） ── */
 const THEME_KEY='finance-hub-theme';
@@ -235,6 +281,13 @@ function search(){
   renderPage();
 }
 
+function shotsHtml(raw){
+  let urls=[];try{urls=JSON.parse(raw||'[]')}catch(e){}
+  if(!urls.length)return '';
+  return '<div class="shots">'+urls.slice(0,3).map(u=>
+    '<img src="'+esc(proxied(u))+'" data-src="'+esc(u)+'" loading="lazy" onerror="this.style.display=\'none\'">').join('')+'</div>';
+}
+
 function renderPage(){
   const list=$('#list');
   const next=state.results.slice(state.shown,state.shown+PAGE);
@@ -245,8 +298,9 @@ function renderPage(){
     d.innerHTML='<div class="meta"><span class="who">@'+esc(r[2])+'</span>'+
       (r[3]?'<span class="nm">'+esc(r[3])+'</span>':'')+
       '<span class="dotsep">·</span><span>'+fmt(r[1])+'</span></div>'+
-      '<div class="body">'+highlight(r[4]||'',terms)+'</div>'+
+      '<div class="body">'+highlight(r[4]||'',terms)+'</div>'+shotsHtml(r[6])+
       '<div class="tail"><a href="'+esc(r[5])+'" target="_blank" rel="noopener">查看原文 ↗</a><span>ID '+esc(r[0]).slice(-10)+'</span></div>';
+    d.setAttribute('data-media',esc(r[6]||'[]'));
     frag.appendChild(d);
   });
   list.appendChild(frag);
@@ -271,5 +325,12 @@ if(params.get('q')){$('#q').value=params.get('q');state.q=params.get('q')}
 $('#genAt').textContent='库更新于 __GEN__';
 search();
 </script>
+<div id="lightbox">
+  <div class="lb-close" onclick="lbClose()">×</div>
+  <div class="lb-nav lb-prev" onclick="lbStep(-1)">‹</div>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-nav lb-next" onclick="lbStep(1)">›</div>
+  <div class="lb-cnt" id="lbCnt"></div>
+</div>
 </body>
 </html>
