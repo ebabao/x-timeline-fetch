@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-01T06:15:13Z",
+ "ran_at": "2026-12-01T06:47:06Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 2,
    "total": 500,
    "cn": 487,
-   "cn_new": 1
+   "cn_new": 2
   },
   {
    "handle": "dmjk001",
@@ -68,15 +68,15 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 393,
    "cn": 391,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 95,
    "cn": 94,
@@ -168,18 +168,18 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 166,
-   "cn": 146,
-   "cn_new": 0
+   "total": 167,
+   "cn": 147,
+   "cn_new": 1
   },
   {
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 201,
-   "cn": 196,
-   "cn_new": 0
+   "new": 1,
+   "total": 202,
+   "cn": 197,
+   "cn_new": 1
   },
   {
    "handle": "peng_hellen",
@@ -192,12 +192,11 @@
   },
   {
    "handle": "ArtofSpecuycky",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 27,
-   "cn": 26,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "tig88411109",
@@ -211,11 +210,11 @@
   {
    "handle": "bboczeng",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 0,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 486,
-   "cn_new": 0
+   "cn_new": 37
   },
   {
    "handle": "darrencao2024",
@@ -248,10 +247,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 131,
-   "cn": 120,
-   "cn_new": 0
+   "new": 1,
+   "total": 132,
+   "cn": 121,
+   "cn_new": 1
   },
   {
    "handle": "octopusycc",
