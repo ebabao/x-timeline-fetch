@@ -4,7 +4,7 @@
 
 为什么独立成页
 --------------
-全量 5977 条约 3.5 MB，若塞进主页会拖慢首屏。独立页按需加载，
+全量数据约 4 MB，若塞进主页会拖慢首屏。独立页按需加载，
 主页顶栏只放一个入口链接，两边互不干扰。
 
 用法：
@@ -34,9 +34,9 @@ def main():
 
     conn = sqlite3.connect(args.db)
     rows = [[str(r[0]), int(r[1] or 0), r[2] or "", r[3] or "",
-             r[4] or "", r[5] or ""]
+             r[4] or "", r[5] or "", r[6] or "[]"]
             for r in conn.execute(
-                "SELECT id, ts, user, name, text, url FROM tweets ORDER BY ts DESC")]
+                "SELECT id, ts, user, name, text, url, media FROM tweets ORDER BY ts DESC")]
     total = len(rows)
     accounts = conn.execute("SELECT COUNT(DISTINCT user) FROM tweets").fetchone()[0]
     cn = conn.execute("SELECT COUNT(*) FROM tweets WHERE text LIKE '%[一-龥]%'").fetchone()[0]
