@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-01T07:46:17Z",
+ "ran_at": "2026-12-01T08:17:34Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -41,15 +41,15 @@
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 216,
-   "cn": 188,
-   "cn_new": 0
+   "new": 1,
+   "total": 217,
+   "cn": 189,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 372,
    "cn": 0,
@@ -68,19 +68,19 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 394,
-   "cn": 392,
-   "cn_new": 0
+   "new": 1,
+   "total": 395,
+   "cn": 393,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 95,
-   "cn": 94,
-   "cn_new": 0
+   "new": 1,
+   "total": 96,
+   "cn": 95,
+   "cn_new": 1
   },
   {
    "handle": "artinmemes",
@@ -104,10 +104,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 125,
    "cn": 123,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
@@ -157,7 +157,7 @@
   {
    "handle": "RichTerry123",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 65,
    "cn": 49,
@@ -175,11 +175,11 @@
   {
    "handle": "Balder13946731",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 202,
-   "cn": 197,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 2,
+   "total": 204,
+   "cn": 199,
+   "cn_new": 2
   },
   {
    "handle": "peng_hellen",
@@ -256,11 +256,11 @@
   {
    "handle": "octopusycc",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
+   "src": "guest-gql",
+   "new": 0,
    "total": 158,
    "cn": 154,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "hanking66",
@@ -311,10 +311,10 @@
    "handle": "brantchinesefn",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 83,
    "cn": 82,
-   "cn_new": 1
+   "cn_new": 0
   }
  ]
 }
