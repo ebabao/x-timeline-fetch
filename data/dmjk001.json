@@ -1,5 +1,22 @@
 [
  {
+  "id": "2127550655099490703",
+  "time": "Mon Nov 30 23:49:38 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "The Information：英伟达芯片需求面临未售出服务器、租赁费率下降的考验\n美国对中国云访问的限制以及融资困境，导致 GPU 服务器和算力出现待售。据一些 AI 初创公司称，租赁价格在数周内已下跌 20%或更多。\n供应过剩之下，服务器卖家提供折扣和更快交付。\n美国新出口管制出台后，多年期 GPU 租赁费率降幅高达 40%。",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 1223,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYaUCh0a8AEr3er.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2127550655099490703",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127544346174239182",
   "time": "Mon Nov 30 23:24:34 +0000 2026",
   "user": "dmjk001",
