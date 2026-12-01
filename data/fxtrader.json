@@ -1,5 +1,38 @@
 [
  {
+  "id": "2127590347589161322",
+  "time": "Tue Dec 01 02:27:22 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#后续 根据Anthropic的声明，发现了一个值得密码学界重视的理论进展，但没有攻破目前互联网使用的主流加密标准。\nAnthropic研究涉及后量子密码学中的格密码算法，但 CIRG判断，目前的研究结果远不足以攻破现行NIST标准，也不构成当前系统的即时安全威胁。\nhttps://x.com/AnthropicAI/status/2127538548119339339",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1427,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127590347589161322",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127588845822865914",
+  "time": "Tue Dec 01 02:21:24 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "官宣访华当晚，金正恩已乘坐专列离开平壤，出发前往中国。据朝中社消息，随行人员包括朝鲜外务相崔善姬以及其他朝鲜劳动党和政府高级官员。",
+  "reply": 2,
+  "like": 10,
+  "rt": 0,
+  "view": 5057,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYa2g6Ea4AA-JNG.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYa2hpdacAArZGG.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127588845822865914",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127584862207164734",
   "time": "Tue Dec 01 02:05:34 +0000 2026",
   "user": "fxtrader",
@@ -8089,36 +8122,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2116059761414373723",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116058437503336890",
-  "time": "Fri Oct 30 06:43:40 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国区块链分析公司TRM Labs称，此次币安攻击的幕后黑手来自朝鲜。声明表示，攻击者锁定了分布在10条区块链上的币安钱包，并在约20分钟内转移了大部分资金。此次攻击的若干特征与此前与朝鲜有关的盗窃案相吻合，包括2025年加密货币交易所Bybit遭黑客攻击一案（美国联邦调查局曾将该案归咎于朝鲜）。\n\n币安表示，初步调查显示，此次安全事件可能始于一名工程师的笔记本电脑遭黑客入侵，这使得攻击者得以进入其系统之一并进行未经授权的提现。\n“此次事件源于多种因素。我们的安全团队正在通过这台遭入侵的电脑追踪完整的攻击路径，该电脑可能是此次事件的入侵入口。”币安表示。",
-  "reply": 4,
-  "like": 48,
-  "rt": 3,
-  "view": 22393,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116058437503336890",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116055032105992447",
-  "time": "Fri Oct 30 06:30:08 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "中国外交部领事司：为持续便利亚太区域商务人员往来，中方决定将APEC商务旅行卡持卡人在华最长停留期由60天延长至90天，自2026年11月1日起实施。",
-  "reply": 2,
-  "like": 60,
-  "rt": 2,
-  "view": 23926,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116055032105992447",
   "src": "fxtwitter-v2"
  }
 ]
