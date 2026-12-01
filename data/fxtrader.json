@@ -1,5 +1,35 @@
 [
  {
+  "id": "2127575131497370105",
+  "time": "Tue Dec 01 01:26:54 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "据Politico报道，一名知悉会议筹备情况的人士透露，美国财长贝森特将于下周召集金融监管机构高层，讨论网络安全、AI和危机应对准备。\n这是美国金融稳定监督委员会（FSOC）的季度例会，会议安排尚未公布。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 2328,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127575131497370105",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127573066847039509",
+  "time": "Tue Dec 01 01:18:42 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达在以色列20万块GPU的规模，从国家级AI基建中仅次于沙特，属于第一梯队。去年英伟达宣布的，向美国与英国等项目提供12万块GPU，只能排第三。",
+  "reply": 1,
+  "like": 4,
+  "rt": 1,
+  "view": 2054,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127573066847039509",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127561687670866067",
   "time": "Tue Dec 01 00:33:29 +0000 2026",
   "user": "fxtrader",
@@ -8084,34 +8114,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1985309573767729593",
-  "src": "guest-gql"
- },
- {
-  "id": "1963050804585410628",
-  "time": "Wed Sep 03 01:25:58 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普发帖抱怨习近平在重要讲话中未提及美国在抗战时期提供的“大量支持”。特朗普对纪念中国人民抗日战争暨世界反法西斯战争胜利80周年大会表示祝贺，但同时称普京和金正恩密谋反对美国。 https://t.co/FMhrUKG7jc",
-  "reply": 270,
-  "like": 1806,
-  "rt": 108,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1963050804585410628",
-  "src": "guest-gql"
- },
- {
-  "id": "1962843278526877822",
-  "time": "Tue Sep 02 11:41:20 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 来X久了，就会觉得不少的海外反贼从行为和人品上看，都是些什么人类的边角料？怪不得在国内混不下去。😂",
-  "reply": 267,
-  "like": 1634,
-  "rt": 40,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1962843278526877822",
   "src": "guest-gql"
  }
 ]
