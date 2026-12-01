@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127731517992677449",
+  "time": "Tue Dec 01 11:48:19 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达将在本周于华盛顿举行的GTC技术大会上展示一系列人工智能技术进展，包括针对太空环境重新设计的旗舰AI服务器、美国本土计算系统生产计划，以及旨在增强人工智能安全性的软件和硬件解决方案。（彭博）\n\n#行情 英伟达盘前涨5%。 $NVDA",
+  "reply": 3,
+  "like": 11,
+  "rt": 0,
+  "view": 4592,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127731517992677449",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127722699938255323",
   "time": "Tue Dec 01 11:13:17 +0000 2026",
   "user": "fxtrader",
@@ -8107,21 +8122,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2116167188965200372",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116149039632937361",
-  "time": "Fri Oct 30 12:43:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "俄罗斯计划将柴油出口禁令延长至1月底，部分情况例外。",
-  "reply": 1,
-  "like": 11,
-  "rt": 0,
-  "view": 26976,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116149039632937361",
   "src": "fxtwitter-v2"
  }
 ]
