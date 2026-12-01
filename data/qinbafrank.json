@@ -1,5 +1,22 @@
 [
  {
+  "id": "2127562889796128987",
+  "time": "Tue Dec 01 00:38:15 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "看Anthropic最新表态使用量子计算机理论上可更快解决部分格密码（lattice cryptography）背后的数学问题，但仅限于远超实际使用的超大密钥尺寸，这对当前网络安全无实际影响很小，暂时对比特币也没直接安全威胁，暂时都能松一口气",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 1716,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYaeYwuaIAEVI8w.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2127562889796128987",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127435225731068323",
   "time": "Mon Nov 30 16:10:58 +0000 2026",
   "user": "qinbafrank",

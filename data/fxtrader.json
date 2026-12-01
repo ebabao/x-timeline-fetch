@@ -1,5 +1,42 @@
 [
  {
+  "id": "2127561687670866067",
+  "time": "Tue Dec 01 00:33:29 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达宣布，将在以色列大规模建设人工智能基础设施，并与Crusoe、Highrise AI、Nebius 及SDS AI等本地和全球合作伙伴展开合作。AI工厂部署超过20万块英伟达Blackwell和Rubin GPU，相关设施将于2030年前陆续投入运营。\n\n英伟达目前在以色列已拥有相当可观的业务布局。在第三季度，得益于以色列分公司的营收贡献，英伟达甚至占据了以色列全国经济增长总额的一半。\n\n英伟达在2020年收购了以色列公司Mellanox，目前在以色列拥有约6000名员工。\n\n以色列在建设数据中心集群方面的进展相对缓慢，而此次新建的基础设施将有助于该国将人工智能技术应用于其传统优势领域，包括网络安全、生命科学和机器人技术。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 2020,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYacz1ma0AEEOyu.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYadsitasAAUUZ1.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127561687670866067",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127559686568419553",
+  "time": "Tue Dec 01 00:25:32 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "密码学专家小组CIRG发布声明称，Anthropic近期发现了一种针对特定结构化格问题的量子准多项式时间攻击算法，涉及部分Ring-LWE和Module-LWE问题。相关问题是NIST后量子密码标准ML-KEM和ML-DSA的数学基础。不过，该算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标准，也未发现针对主流格密码体系的经典攻击或针对非结构化格密码体系的量子攻击取得进展。\n\n此次发现主要影响的是对结构化格密码长期安全性的理论评估，未来攻击算法仍可能进一步优化。\n\nCIRG建议继续推进后量子密码迁移，提高密码安全等级，并推动采用不同数学基础的混合加密方案。CIRG同时呼吁AI实验室加强与密码学界的合作披露。",
+  "reply": 7,
+  "like": 6,
+  "rt": 0,
+  "view": 3445,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYab_fRakAA-890.png?name=orig",
+   "https://pbs.twimg.com/media/HYacCQKbAAAPwy-.png?name=orig",
+   "https://pbs.twimg.com/media/HYacP7QbYAANhtS.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127559686568419553",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127417484592705602",
   "time": "Mon Nov 30 15:00:28 +0000 2026",
   "user": "fxtrader",
@@ -8075,34 +8112,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/fxtrader/status/1962843278526877822",
-  "src": "guest-gql"
- },
- {
-  "id": "1921950467434672569",
-  "time": "Mon May 12 15:27:54 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：欧盟“在很多方面比中国更恶劣”。",
-  "reply": 120,
-  "like": 842,
-  "rt": 23,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1921950467434672569",
-  "src": "guest-gql"
- },
- {
-  "id": "1921740926684102853",
-  "time": "Mon May 12 01:35:15 +0000 2025",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 CCTV-6电影频道今晚将播放《纽约我爱你》。 https://t.co/0nVs4HN0Bl",
-  "reply": 117,
-  "like": 1021,
-  "rt": 63,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/fxtrader/status/1921740926684102853",
   "src": "guest-gql"
  }
 ]
