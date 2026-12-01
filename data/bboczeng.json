@@ -1,5 +1,20 @@
 [
  {
+  "id": "2127713761343811791",
+  "time": "Tue Dec 01 10:37:46 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "Semafor 报道特朗普曾提出让美国政府入股该公司、且英伟达与 SpaceX 联合发布太空计算平台之后，\n\n英伟达股价大涨3%",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 523,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2127713761343811791",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127704074326056965",
   "time": "Tue Dec 01 09:59:16 +0000 2026",
   "user": "bboczeng",
@@ -7625,21 +7640,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2124048541752656052",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124048220603199576",
-  "time": "Sat Nov 21 07:52:13 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "妈的，华尔街不会开始要砸SPCX了吧\n\n我还定投了呢\n\n你们去砸AMD啊\n\nAMD的下跌空间，难道不是更大？\n\n😥😥😥",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 200,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124048220603199576",
   "src": "fxtwitter-v2"
  }
 ]
