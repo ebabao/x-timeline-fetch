@@ -39,6 +39,12 @@ KEEP_LIMIT = {"baoshu88": 2000}
 # 需要多页翻页的账号：每页约20条，页数×20 ≈ 单轮可抓条数
 PAGED_ACCOUNTS = {"baoshu88": 7}
 
+# 需要逐轮回抓历史的账号：每轮从持久化的 cursor 继续往更早翻 pages 页。
+# 游标存 data/_cursors.json，跨轮推进，直到 FxTwitter 返回到底（标记 DONE）。
+# 这样避免每轮都从 None 重翻同样的最近几页（表现为"新增0条"）。
+HISTORY_CURSOR_ACCOUNTS = {"baoshu88": 5}
+CURSOR_FILE = "_cursors.json"
+
 # 已剔除账号：若旧 checkout 残留其数据文件，主动删除，防止被 git add 推回
 REMOVED_ACCOUNTS = {"RFI_Cn", "SCMPNews", "business", "SCMPChinese"}
 
@@ -366,6 +372,64 @@ def channel_fx2(handle, limit=40, pages=1):
         time.sleep(0.5)
     return (out[:limit] if pages == 1 else out), None
 
+
+def channel_fx2_hist(handle, cursor, pages=5):
+    """从给定 cursor 往更早翻页抓历史，返回 (items, next_cursor, err)。
+
+    cursor 为 None 时从最新时间线开始（用于首次建立游标）。
+    next_cursor 为 None 表示到底或失败；err 为具体失败原因。
+    """
+    url = "https://api.fxtwitter.com/2/profile/{}/statuses".format(handle)
+    out, seen = [], set()
+    cur = cursor
+    final = None
+    page_done = 0
+    for page in range(pages):
+        last = ""
+        got = False
+        for attempt in range(5):
+            try:
+                params = {"cursor": cur} if cur else None
+                r = requests.get(url, headers={"User-Agent": UA}, params=params, timeout=35)
+                j = r.json()
+                if r.status_code == 200 and j.get("code") == 200 and j.get("results"):
+                    for t in j["results"]:
+                        if t.get("id") in seen or t.get("type") not in (None, "status"):
+                            continue
+                        seen.add(t.get("id"))
+                        raw_media = (t.get("media") or {}).get("all", []) if isinstance(t.get("media"), dict) else []
+                        out.append({
+                            "id": t.get("id"),
+                            "time": t.get("created_at"),
+                            "user": (t.get("author") or {}).get("screen_name") or handle,
+                            "name": (t.get("author") or {}).get("name"),
+                            "text": t.get("text") or "",
+                            "reply": t.get("replies"),
+                            "like": t.get("likes"),
+                            "rt": t.get("reposts"),
+                            "view": t.get("views"),
+                            "lang": t.get("lang"),
+                            "media": [m.get("url") for m in raw_media if isinstance(m, dict) and m.get("url")][:4],
+                            "url": t.get("url") or "https://x.com/{}/status/{}".format(handle, t.get("id")),
+                            "src": "fxtwitter-v2-hist",
+                        })
+                    got = True
+                    final = (j.get("cursor") or {}).get("bottom")
+                    break
+                last = "HTTP {} / code {}".format(r.status_code, j.get("code"))
+            except Exception as e:
+                last = "{}: {}".format(type(e).__name__, str(e)[:70])
+            time.sleep(2 + attempt * 2)
+        if not got:
+            return (out, final, last) if out else (None, None, last)
+        page_done += 1
+        if not final or final == cur:
+            break  # 已翻到时间线尽头
+        cur = final
+        time.sleep(0.5)
+    log("   历史回抓通道: 翻 {} 页, 抓 {} 条".format(page_done, len(out)))
+    return out, final, None
+
 # ------------------------------------------------------------------ 编排
 def fetch(handle, limit=40, pages=1):
     """先 FxTwitter v2 最新时间线，失败再试 guest GraphQL / syndication"""
@@ -417,6 +481,15 @@ def main():
         return
     os.makedirs(args.outdir, exist_ok=True)
 
+    # 读取历史回抓游标（跨轮持久化，逐轮往更早推进）
+    cursors = {}
+    cursor_fp = os.path.join(args.outdir, CURSOR_FILE)
+    if os.path.exists(cursor_fp):
+        try:
+            cursors = json.load(open(cursor_fp, encoding="utf-8"))
+        except Exception:
+            cursors = {}
+
     summary = []
     # 启动即清理已剔除账号的残留数据文件（防止旧 checkout 把它们推回仓库）
     for rem in REMOVED_ACCOUNTS:
@@ -428,12 +501,26 @@ def main():
     for h in accs:
         try:
             log("=== @{}".format(h))
-            items, src = fetch(h, args.limit, PAGED_ACCOUNTS.get(h, 1))
+            items, src = fetch(h, args.limit, 1 if h in HISTORY_CURSOR_ACCOUNTS else PAGED_ACCOUNTS.get(h, 1))
             if not items:
                 log("   失败: {}".format(src))
                 summary.append({"handle": h, "ok": False, "src": src,
                                 "new": 0, "total": 0, "cn": 0})
                 continue
+            # 历史回抓：从持久化的 cursor 继续往更早翻，逐轮推进
+            if h in HISTORY_CURSOR_ACCOUNTS and cursors.get(h) != "DONE":
+                hist, ncur, herr = channel_fx2_hist(h, cursors.get(h), HISTORY_CURSOR_ACCOUNTS[h])
+                if hist:
+                    have = {t["id"] for t in items}
+                    fresh = [t for t in hist if t["id"] not in have]
+                    items = items + fresh
+                    log("   历史回抓: +{} 条（本轮候选 {}）".format(len(fresh), len(items)))
+                if ncur and ncur != cursors.get(h):
+                    cursors[h] = ncur
+                    log("   游标已推进保存")
+                else:
+                    cursors[h] = "DONE"
+                    log("   历史回抓: 已到时间线尽头，停止回抓")
             fp = os.path.join(args.outdir, "{}.json".format(h))
             old = json.load(open(fp, encoding="utf-8")) if os.path.exists(fp) else []
             have = {t["id"] for t in old}
@@ -456,6 +543,10 @@ def main():
             summary.append({"handle": h, "ok": False, "src": msg,
                             "new": 0, "total": 0, "cn": 0})
         time.sleep(random.uniform(1.5, 3.0))
+
+    # 写回历史回抓游标（与数据同批提交）
+    json.dump(cursors, open(cursor_fp, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
 
     json.dump({"ran_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                "summary": summary},
