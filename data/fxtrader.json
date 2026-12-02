@@ -1,5 +1,41 @@
 [
  {
+  "id": "2127946639394722194",
+  "time": "Wed Dec 02 02:03:08 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "黄仁勋在美国国会的闭门听证会结束。\n听证会于北京时间12月1日晚22:00左右开始，共持续约12小时。",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 528,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYf8JyWbEAAwNBa.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127946639394722194",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127944428690272392",
+  "time": "Wed Dec 02 01:54:21 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "巴菲特在人生最后一封感恩节信件中，奉劝大家要怀有善意，尽量去成为别人的恩人。\n\n“善意会产生复利，而且回报率比我和芒格买过的任何东西都要高。”\n\n“我的好运，很大一部分来自那些善待我、却从不求回报的人。”\n\n巴菲特最后继续履行将股份捐给四家家族基金会的承诺，而这些基金会以远超5%的最低慈善支出比例，关注健康、教育、农业等公共领域。",
+  "reply": 1,
+  "like": 12,
+  "rt": 0,
+  "view": 2222,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYf3uOjboAAZdgG.png?name=orig",
+   "https://pbs.twimg.com/media/HYf3u5lbAAAxfa1.png?name=orig",
+   "https://pbs.twimg.com/media/HYf3vtQbsAA-lMQ.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127944428690272392",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127912759597936783",
   "time": "Tue Dec 01 23:48:31 +0000 2026",
   "user": "fxtrader",
@@ -8089,38 +8125,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2116809001258434880",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116346498371948635",
-  "time": "Sat Oct 31 01:48:19 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "国家统计局：10月制造业供需两端均有放缓。制造业生产指数和新订单指数分别为49.8%和49.4%，比上月下降1.9个和1.1个百分点。\n纺织、非金属矿物制品、有色金属冶炼及压延加工等行业生产指数和新订单指数均低于临界点，产需两端偏弱。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 6400,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116346498371948635",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116345995177115957",
-  "time": "Sat Oct 31 01:46:19 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 中国10月制造业新出口订单指数为48.7，为今年5月以来新低；\n进口指数47.0，为2月以来新低；\n在手订单指数44.1，为2月以来新低。",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 2221,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HV7E0oXa8AAkd0B.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2116345995177115957",
   "src": "fxtwitter-v2"
  }
 ]
