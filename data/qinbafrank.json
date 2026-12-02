@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128011180891615254",
+  "time": "Wed Dec 02 06:19:36 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "开源模型也不缺玩家，亚马逊的Ergo也来了。反蒸馏和限制算力远程访问，中国开源模型被压制，但还是有新玩家进场。\n\n看亚马逊Ergo性能还是可以的，1.1万亿参数MoE模型（每token激活55B），在美国开源模型中基准排名第1或第2，尤其擅长编码和agentic工作流；在Trainium3上输出可达2200 tokens/s，Bedrock上超400 tokens/s，速度快且成本低，适合企业开发和商业使用。\n\n美国科技公司开源模型，目前主力就是Nvidia Nemotron系列（4 Super等）、Meta Muse Spark Open、Google Gemma 4、IBM Granite、现在再加一个\n亚马逊Ergo。\n\n以后Anthropic和Openai面对美国本土开源模型在部分场景上的争夺会越来越强。\n\n还是之前聊到的：\n对芯片厂商来说、用开源模型推理也需要硬件；\n对于云厂商来说，给企业客户模型选择越多，毛利越高；\n对于部署层（如pltr）或者应用型公司来说，更是天然有选择高性价比token的动力。\n所以巨头推开源模型，其实有着极强的商业诉求和巨大的商业价值。\n\n本条由@bitget_zh赞助，「Bitget 买美股：秒级入场，丝滑交易 」",
+  "reply": 1,
+  "like": 3,
+  "rt": 0,
+  "view": 1974,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYg1-WQaQAAMEnW.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2128011180891615254",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127906291142340612",
   "time": "Tue Dec 01 23:22:49 +0000 2026",
   "user": "qinbafrank",
