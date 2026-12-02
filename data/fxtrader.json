@@ -1,5 +1,22 @@
 [
  {
+  "id": "2127993693844213831",
+  "time": "Wed Dec 02 05:10:07 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Counterpoint Research报告指，长江存储第三季度NAND出货量市场占比位列第三（16%），正追赶SK海力士和三星。\n\n受价格上涨的提振，NAND闪存营收环比飙升约23%，同比增长400%，创下季度历史新高。几乎所有营收增长都来自价格上涨而非出货量，行业出货量仅增长了6%，但每比特的收益却增长了约16%。",
+  "reply": 5,
+  "like": 7,
+  "rt": 0,
+  "view": 2596,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYglG18agAApNBW.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127993693844213831",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127978816543006967",
   "time": "Wed Dec 02 04:11:00 +0000 2026",
   "user": "fxtrader",
@@ -8122,21 +8139,6 @@
    "https://pbs.twimg.com/media/HWFGLQqaUAAt_dk.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117050900967788775",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116899917478412646",
-  "time": "Sun Nov 01 14:27:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 𝕏自动翻译为使用者语言是一个创举。使Timeline热闹了很多。",
-  "reply": 2,
-  "like": 2,
-  "rt": 0,
-  "view": 1754,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116899917478412646",
   "src": "fxtwitter-v2"
  }
 ]
