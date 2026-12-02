@@ -1,5 +1,37 @@
 [
  {
+  "id": "2128005002966769687",
+  "time": "Wed Dec 02 05:55:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国亿万富翁、商业巨头与慈善家华伦·巴菲特（Warren Buffett）去世，享寿96岁。这位被誉为“奥马哈圣贤”的美国慈善家敦促其他亿万富翁捐出他们的大部分财富。https://bbc.in/3VY7NV6",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 915,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2128005002966769687",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128004806635847889",
+  "time": "Wed Dec 02 05:54:16 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英伟达CEO黄仁勋在一份预先准备的声明中表示，他不认为自己曾向一名被怀疑是中国间谍、且与他有婚外情的女子泄露任何有关公司的资讯。\n\n黄仁勋周二赴国会参加了闭门听证会。他目前正面临来自两个国会委员会的质询，焦点在于英伟达的先进电脑晶片是否可能流入中国手中。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 984,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2127965604816809984/vid/avc1/720x1280/qk67b3UGam8TlC_2.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2128004806635847889",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127991176804388924",
   "time": "Wed Dec 02 05:00:07 +0000 2026",
   "user": "bbcchinese",

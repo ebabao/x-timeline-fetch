@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-02T05:32:07Z",
+ "ran_at": "2026-12-02T06:00:02Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -32,26 +32,26 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 489,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 221,
-   "cn": 193,
+   "total": 222,
+   "cn": 194,
    "cn_new": 1
   },
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 384,
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 385,
    "cn": 0,
    "cn_new": 0
   },
@@ -59,19 +59,19 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 229,
-   "cn": 229,
-   "cn_new": 0
+   "new": 1,
+   "total": 230,
+   "cn": 230,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 405,
-   "cn": 403,
-   "cn_new": 1
+   "new": 2,
+   "total": 407,
+   "cn": 405,
+   "cn_new": 2
   },
   {
    "handle": "xiaomustock",
@@ -167,10 +167,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 177,
    "cn": 156,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -239,10 +239,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 163,
-   "cn": 163,
-   "cn_new": 0
+   "new": 1,
+   "total": 164,
+   "cn": 164,
+   "cn_new": 1
   },
   {
    "handle": "yijiangren",
@@ -266,10 +266,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 151,
-   "cn": 148,
-   "cn_new": 0
+   "new": 2,
+   "total": 153,
+   "cn": 150,
+   "cn_new": 2
   },
   {
    "handle": "SupFin",
@@ -302,10 +302,10 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 105,
    "cn": 102,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "brantchinesefn",
