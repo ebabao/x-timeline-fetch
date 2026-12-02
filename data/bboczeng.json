@@ -1,5 +1,35 @@
 [
  {
+  "id": "2128231094642422055",
+  "time": "Wed Dec 02 20:53:28 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "据 Axios 报道，参议员伯尼·桑德斯（Bernie Sanders）将于周三在参议院发言，宣布人工智能构成国家紧急状态。\n\n他将呼吁立即暂停发展先进 AI，永久禁止超级智能，并设立内阁级别的人工智能部（Department of AI）。",
+  "reply": 1,
+  "like": 3,
+  "rt": 0,
+  "view": 462,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2128231094642422055",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128230907412897971",
+  "time": "Wed Dec 02 20:52:43 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "继亚马逊之后，各大公司都开始推出自己的芯片了\n\n这意味着，缺乏芯片设计经验的中国，未来可能会成为英伟达GPU的最大买家\n\n我也理解黄仁勋为何如此焦虑了",
+  "reply": 3,
+  "like": 3,
+  "rt": 0,
+  "view": 643,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2128230907412897971",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128221868742303950",
   "time": "Wed Dec 02 20:16:48 +0000 2026",
   "user": "bboczeng",
@@ -7603,36 +7633,6 @@
    "https://pbs.twimg.com/media/HXtpkeTaEAAyyvu.jpg?name=orig"
   ],
   "url": "https://x.com/bboczeng/status/2124407726663148029",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124406169053937966",
-  "time": "Sun Nov 22 07:34:34 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "他是值得我们所有人终身学习的目标\n\n情绪按摩+读新闻+闲聊+晒账户就能养活一家人\n\n我明年也公开一个账户，每天直播\n\n欢迎大家捧场，看看我的情绪发挥和分析能力\n\n和洛杉矶吴彦祖相比到底有何区别\n\n大家其实可以两边都看一看，用来对冲\n\n😅😅😅",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 516,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124406169053937966",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124397285555814644",
-  "time": "Sun Nov 22 06:59:16 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "他是我们所有人的目标\n\n情绪按摩+扯淡+晒账户能养活一家人\n\n我明年也公开账户，不就30万吗？\n\n谁还没几十个？\n\n😅😅😅",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 694,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124397285555814644",
   "src": "fxtwitter-v2"
  }
 ]
