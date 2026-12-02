@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-02T03:34:05Z",
+ "ran_at": "2026-12-02T04:03:21Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 4,
    "total": 500,
    "cn": 484,
-   "cn_new": 1
+   "cn_new": 4
   },
   {
    "handle": "dmjk001",
@@ -41,17 +41,17 @@
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 220,
    "cn": 192,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 381,
+   "new": 1,
+   "total": 382,
    "cn": 0,
    "cn_new": 0
   },
@@ -60,8 +60,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 227,
-   "cn": 227,
+   "total": 228,
+   "cn": 228,
    "cn_new": 1
   },
   {
@@ -129,20 +129,21 @@
   },
   {
    "handle": "Kay2289123",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
-   "new": 0,
-   "total": 0,
-   "cn": 0
+   "ok": true,
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 38,
+   "cn": 38,
+   "cn_new": 1
   },
   {
    "handle": "maojietrading",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 91,
-   "cn": 90,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 2,
+   "total": 93,
+   "cn": 92,
+   "cn_new": 2
   },
   {
    "handle": "wufantouzi",
@@ -157,19 +158,19 @@
    "handle": "RichTerry123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 66,
-   "cn": 50,
-   "cn_new": 0
+   "new": 1,
+   "total": 67,
+   "cn": 51,
+   "cn_new": 1
   },
   {
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 174,
-   "cn": 153,
-   "cn_new": 2
+   "new": 1,
+   "total": 175,
+   "cn": 154,
+   "cn_new": 1
   },
   {
    "handle": "Balder13946731",
@@ -220,10 +221,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 148,
    "cn": 137,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LucyBuilding",
