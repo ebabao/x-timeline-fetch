@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128145781404340293",
+  "time": "Wed Dec 02 15:14:27 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Semafor：黄仁勋预计将出席英伟达GTC大会。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": null,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128145781404340293",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128125330154209413",
   "time": "Wed Dec 02 13:53:12 +0000 2026",
   "user": "fxtrader",
@@ -8124,21 +8139,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117164157401530859",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117141110997107165",
-  "time": "Mon Nov 02 06:25:50 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "文件显示，Anthropic将在美国上市过程中，向日本投资者出售价值最高达5529亿日元（约合35亿美元）的股份。文件称，向日本投资者发行新股所募集的资金将用于补充营运资金，以及支付运营费用和资本支出。",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 3639,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117141110997107165",
   "src": "fxtwitter-v2"
  }
 ]
