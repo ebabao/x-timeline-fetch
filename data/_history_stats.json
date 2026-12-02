@@ -1,10 +1,10 @@
 {
- "total": 6876,
- "accounts": 87,
- "cn": 6254,
+ "total": 6885,
+ "accounts": 89,
+ "cn": 6261,
  "oldest": 1505138401,
- "newest": 1796168095,
- "added": 10,
- "ran_at": "2026-12-01T23:39:12Z",
+ "newest": 1796169667,
+ "added": 9,
+ "ran_at": "2026-12-02T00:10:55Z",
  "changed": true
 }
