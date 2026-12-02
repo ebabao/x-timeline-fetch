@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128057945313468521",
+  "time": "Wed Dec 02 09:25:26 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "赛力斯今日公布产销快报显示，11月销售汽车27017辆，同比下降53.51%。此前10月销量为27037辆，同比下降50.29%。\n\n10月和11月合计卖出5.41万辆车，不及去年11月一个月的5.81万辆。",
+  "reply": 1,
+  "like": 7,
+  "rt": 1,
+  "view": 3454,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYhgO_obEAAYNWy.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128057945313468521",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128056221941076116",
   "time": "Wed Dec 02 09:18:35 +0000 2026",
   "user": "fxtrader",
@@ -8120,23 +8137,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117110457454760241",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117071884403794288",
-  "time": "Mon Nov 02 01:50:45 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 中国10月RatingDog服务业PMI录得52.0，前值52.1，预期51.6。（连续11个月保持在荣枯线上，创2021年中期后最长景气改善周期）\n\n新接业务量继续稳健增长，扩张率为6个月来最快。企业采购活动增加，采购增速超过9月份，为8个月以来最强劲。供应商交货期自2月份后首次有所缩短。\n\n10月制造业界经营信心度降至9个月来最低，部分企业对投入品涨价和竞争加剧表示忧虑。\nhttps://x.com/fxtrader/status/2116344627183993322?a=P-D-r7uDAAdQ2TemPJQ&s=20",
-  "reply": 0,
-  "like": 4,
-  "rt": 0,
-  "view": 2281,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWFZBZfaYAAk16f.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117071884403794288",
   "src": "fxtwitter-v2"
  }
 ]
