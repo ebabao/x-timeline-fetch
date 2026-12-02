@@ -1,5 +1,22 @@
 [
  {
+  "id": "2127919925721211019",
+  "time": "Wed Dec 02 00:16:59 +0000 2026",
+  "user": "AsiaFinance",
+  "name": "亚洲金融 Asia Finance",
+  "text": "股神巴菲特去世，一个时代结束了。遗憾的是，直到巴菲特去世，和比尔盖茨也没恢复友好关系。就在去年，巴菲特宣布与盖茨断交！而盖茨刚说，“沃伦的离世让我悲痛欲绝。他是我生命中最重要的人，一位父亲般的存在”。巴菲特说，要想成为超级富豪，做出4到5次正确的决定就足够了。",
+  "reply": 1,
+  "like": 13,
+  "rt": 1,
+  "view": 2379,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2020143760785412096/vid/avc1/1144x580/n7ELD00UTyn7X-yp.mp4?tag=21"
+  ],
+  "url": "https://x.com/AsiaFinance/status/2127919925721211019",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127913263136424029",
   "time": "Tue Dec 01 23:50:31 +0000 2026",
   "user": "SupFin",
@@ -31,6 +48,23 @@
    "https://video.twimg.com/amplify_video/2106605273351921664/vid/avc1/1320x658/cpbVT0oLAQwSFS7p.mp4?tag=29"
   ],
   "url": "https://x.com/GlobalMoney/status/2127911767305314474",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127890162927472754",
+  "time": "Tue Dec 01 22:18:43 +0000 2026",
+  "user": "CEOBriefing",
+  "name": "总裁简报 CEO Briefing",
+  "text": "世界华人首富黄仁勋，今天身家约1377亿美元，位居全球第13，比昨天增加46亿美元。大家在抱怨老黄，说他今天开着那辆价值30万美元的迈巴赫来到国会山，这实在太荒唐了。他该开什么，福特嘉年华吗？如果有钱人不买顶级品牌，又怎么能带动消费呢？黄仁勋不是白手起家的成功典范？",
+  "reply": 3,
+  "like": 13,
+  "rt": 2,
+  "view": 5852,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2127889124719820800/vid/avc1/1320x660/zkxdSOw62Qu47FUj.mp4?tag=29"
+  ],
+  "url": "https://x.com/CEOBriefing/status/2127890162927472754",
   "src": "fxtwitter-v2"
  },
  {

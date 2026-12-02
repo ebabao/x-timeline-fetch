@@ -1,5 +1,25 @@
 [
  {
+  "id": "2127912759597936783",
+  "time": "Tue Dec 01 23:48:31 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "传奇落幕。“股神”沃伦·巴菲特于今日安详辞世，享年96岁。\n\n巴菲特有很多名言，其中一句是：“只有当潮水退去时，你才会知道谁一直在裸泳”和“别人恐惧时贪婪，别人贪婪时恐惧。”\n\n巴菲特在去年11月感恩节的公开信中表示，自己将“逐渐淡出公众视野”，不再在股东大会上发言，也不会再撰写年度股东报告。但自己仍然每周五天都会出现在公司总部。“当平衡感、视力、听力和记忆力都在持续下降时，你就知道岁月不饶人了。”",
+  "reply": 10,
+  "like": 95,
+  "rt": 8,
+  "view": 13850,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYfX3jgaoAAHwBR.png?name=orig",
+   "https://pbs.twimg.com/media/HYfY28PbMAAwBFj.png?name=orig",
+   "https://pbs.twimg.com/media/HYfY5wdakAEy1M_.png?name=orig",
+   "https://pbs.twimg.com/media/HYfY8JrbkAAJLLw.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127912759597936783",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127909339386216542",
   "time": "Tue Dec 01 23:34:55 +0000 2026",
   "user": "fxtrader",
@@ -8101,21 +8121,6 @@
    "https://pbs.twimg.com/media/HV7E0oXa8AAkd0B.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2116345995177115957",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116345220082327687",
-  "time": "Sat Oct 31 01:43:14 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "国家统计局：金融行业商务活动指数回落且幅度较大，是本月服务业景气度略有回落的主要原因。",
-  "reply": 0,
-  "like": 7,
-  "rt": 2,
-  "view": 3269,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116345220082327687",
   "src": "fxtwitter-v2"
  }
 ]
