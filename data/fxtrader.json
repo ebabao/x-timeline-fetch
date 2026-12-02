@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128056221941076116",
+  "time": "Wed Dec 02 09:18:35 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "路透：卫星图像显示，新鸭绿江大桥上排起的卡车长龙表明，中朝两国之间的贸易正在恢复到疫情前的水平。\n\n据中国海关数据，2026年前10个月，中朝双边贸易额达到25.3亿美元，超过2025年全年27.4亿美元的90%。按目前速度，这一数字有望超过去年全年总额，并超过疫情前27.9亿美元的最高纪录。",
+  "reply": 0,
+  "like": 6,
+  "rt": 0,
+  "view": 1366,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYhe9_oaEAAXd5w.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128056221941076116",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128024566677315689",
   "time": "Wed Dec 02 07:12:48 +0000 2026",
   "user": "fxtrader",
@@ -8120,21 +8137,6 @@
    "https://pbs.twimg.com/media/HWFZBZfaYAAk16f.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117071884403794288",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117069010479321583",
-  "time": "Mon Nov 02 01:39:19 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "韩国总统李在明：将大力投资AI和未来增长引擎，以提升经济增长潜力。韩国政府明年在AI领域的投资支出将几乎翻一番，达到21.3万亿韩元。\n\n韩国年出口额有望达到1万亿美元。",
-  "reply": 0,
-  "like": 3,
-  "rt": 0,
-  "view": 2969,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117069010479321583",
   "src": "fxtwitter-v2"
  }
 ]
