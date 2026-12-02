@@ -1,5 +1,40 @@
 [
  {
+  "id": "2127958711796924518",
+  "time": "Wed Dec 02 02:51:07 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#观察 Ergo在亚马逊自研的Trainium3上运行，用低价走量，相当于是给AWS的AI云业务和自研芯片做一次展示。\n目前美国市场需要一家可信赖的美国企业提供有竞争力的开放权重模型，这使得Ergo也被赋予了地缘政治战略的色彩。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 867,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2127958711796924518",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2127957273863712801",
+  "time": "Wed Dec 02 02:45:24 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "亚马逊最新发布开源权重大模型Ergo，自称登顶美国开源模型榜。对标中国的Kimi，主打快和便宜，专攻代码与智能体任务。采用混合专家架构，总参数1.1万亿，每个token只激活550亿。上下文窗口100万token，单次最多输出128K token。目前仅支持文本。\n\n亚马逊称Ergo在自己报告的7项编程基准上，都是美国开源模型第一，在所有开源模型里排第一或第二。\n\n更值得关注的是亚马逊的技术方向，通过将自家Trainium3芯片与专门用于Token生成阶段的SRAM芯片结合，减少推理过程中的数据访问瓶颈。\n\n在Amazon Bedrock上跑在Trainium3芯片上，输出速度超过每秒400 token，官方说是同类模型的两倍以上；Turbo模式可达每秒2200 token。\n\n不过，亚马逊也承认Ergo的短板，第一次尝试的准确率不如最强的闭源模型，建议让智能体自己测试和验证改动。而且当前版本专攻编程，通用知识和科学推理的分数相对偏低。",
+  "reply": 1,
+  "like": 7,
+  "rt": 0,
+  "view": 3522,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYgD2hUbIAE78oA.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYgFGSwbsAAJCjI.png?name=orig",
+   "https://pbs.twimg.com/media/HYgFMaCbMAAsbGM.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYgFSmcbQAAjK1C.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2127957273863712801",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2127948655550455828",
   "time": "Wed Dec 02 02:11:09 +0000 2026",
   "user": "fxtrader",
@@ -8097,36 +8132,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2116866872830497165",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116866312031158445",
-  "time": "Sun Nov 01 12:13:52 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "上证报：央行、金融监管总局、证监会，明日将召开会议研究推动支持资本市场工具使用。有证券公司、基金公司接到通知，11月2日中国人民银行、中国证监会召开会议，研究推动支持资本市场工具使用。同一天，中国人民银行、金融监管总局、中国证监会还将召集各大银行开会研究优化股票回购增持再贷款政策。股票回购增持再贷款是支持资本市场的两项货币政策工具之一。\n\n2024年10月18日，中国人民银行联合金融监管总局、中国证监会发布《关于设立股票回购增持再贷款有关事宜的通知》，设立股票回购增持再贷款，激励引导金融机构向符合条件的上市公司和主要股东提供贷款，支持其回购和增持上市公司股票。",
-  "reply": 1,
-  "like": 4,
-  "rt": 0,
-  "view": 2800,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116866312031158445",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116863450551124115",
-  "time": "Sun Nov 01 12:02:30 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "一家国有超大型银行近日计划向中国国新、中国诚通两家央企新增股票回购增持贷款额度，单家新增额度或可达到1000亿元。据悉，此次新增的再贷款额度规模，或将超过2024年该政策工具设立时该行向上述主体发放的首期额度。（证券时报）",
-  "reply": 0,
-  "like": 10,
-  "rt": 0,
-  "view": 4597,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2116863450551124115",
   "src": "fxtwitter-v2"
  }
 ]
