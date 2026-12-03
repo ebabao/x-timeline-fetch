@@ -1,5 +1,54 @@
 [
  {
+  "id": "2128526019753816117",
+  "time": "Thu Dec 03 16:25:23 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "斯科特：你认为，无论是MegaSpeed还是其他公司，确实存在芯片走私行为吗？\n\n黄仁勋：遗憾的是，我确实相信，有人正在走私搭载我们芯片的计算机。\n\n重要的是要认识到，供应链非常复杂。我们向计算机公司出售芯片，这些公司将我们公司和其他公司的芯片组装起来，再将组装好的计算机出售给数据中心或云服务商。\n\n这条供应链既复杂又庞大。在这个过程中，存在一些芯片流失的环节。 https://x.com/firesidealpha/status/2128511362141937831/video/1",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 3015,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128511318990946304/vid/avc1/1920x1080/6l8BYH_xVRHmpzRH.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2128526019753816117",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128522981332885959",
+  "time": "Thu Dec 03 16:13:19 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "民主党参议员沃纳：你今天上午的发言中，有一点让我印象深刻，你删去了几天前在众议院作证时发言中的一句话，即“英伟达遵守了所有美国出口管制规定”。你今天没有提到这一点。你现在是否愿意承认英伟达违反了这些法律？  \n\n黄仁勋：不，参议员。  \n\n沃纳：那为什么要删掉那句话？  \n\n黄仁勋：因为我有两次机会作开场陈述，我觉得这是一个补充更多内容的好机会",
+  "reply": 0,
+  "like": 6,
+  "rt": 0,
+  "view": 3446,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128522981332885959",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128522467232932048",
+  "time": "Thu Dec 03 16:11:16 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "黄仁勋：我与万斯副总统通话，也与特朗普总统通话。总统打电话给我，询问我的家人情况，一共给我打了两次电话。第一次，他问起我的家庭状况，确认我一切安好。他还表示，如果我能回来，他会非常高兴。\n\n万斯副总统给我打了电话，表示如果有助于我们的董事会，他们可以与政府沟通，而政府也愿意提供保证，确保我重返英伟达担任CEO不会构成国家安全风险。 https://x.com/EricLDaugh/status/2128520570669072590/video/1",
+  "reply": 3,
+  "like": 11,
+  "rt": 1,
+  "view": 8670,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128520344239546368/vid/avc1/1920x1080/43kODWycXZqlj4bV.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2128522467232932048",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128521082621895061",
   "time": "Thu Dec 03 16:05:46 +0000 2026",
   "user": "fxtrader",
@@ -8096,55 +8145,6 @@
    "https://pbs.twimg.com/media/HWMJl15aYAE1JR0.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117546807119200646",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117537701327229155",
-  "time": "Tue Nov 03 08:41:44 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "FT：美中俄三国官员正在讨论，三国领导人齐聚深圳参加APEC峰会时，是否有可能举行三方峰会。一位了解相关谈判的人士称，华盛顿和莫斯科正在敦促中国同意举行会晤。",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 2788,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWL_lZabMAAu7nt.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117537701327229155",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117516318018843080",
-  "time": "Tue Nov 03 07:16:46 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "欧洲多国超市的冷藏冷冻设备本周再次遭遇网络攻击。从瑞典到比利时的大范围地区均受到影响，黑客入侵后将冷柜温度调高，大量食品报废。\n\n超市集团Ahold Delhaize和Colruyt表示，夜间发生的IT事故导致比利时和卢森堡数十家门店的冰箱和冷柜受到影响。瑞典连锁超市ICA和Coop也报告称冷藏设备温度异常升高。\n\n为Delhaize提供制冷系统服务的比利时制冷公司Sabcobel CEO Stephan Moelans向比利时通讯社Belga表示，此次事件系网络攻击所致，黑客将冷柜蒸发器切换到了除霜模式。“我从凌晨2点就一直醒着。整个晚上和上午，我们都在努力将受影响设备从网络中断开。”\n\nColruyt集团发言人表示，其旗下采用加盟模式运营的Spar超市中有5家门店的冷藏系统受到攻击。\n\n在爱尔兰，食品批发商Musgrave表示，其旗下13家SuperValu门店的制冷系统受到网络事件影响，不得不下架部分冷藏及冷冻商品。\n\n网络安全公司SentinelOne研究员Tom Hegel表示，网络攻击通常出于勒索、政治动机或国家层面行动，而近期超市事件中未见任何金钱勒索要求，因此更像是蓄意破坏行为。 https://x.com/WhaleNewsDaily/status/2117268635802538485/video/1",
-  "reply": 2,
-  "like": 5,
-  "rt": 0,
-  "view": 3407,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117268609000980481/vid/avc1/1280x720/OwR3FtCLTznXpg8t.mp4?tag=16"
-  ],
-  "url": "https://x.com/fxtrader/status/2117516318018843080",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117509585229791308",
-  "time": "Tue Nov 03 06:50:01 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 美、布两油走高，布伦特原油日内涨幅扩大至2%。",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 2162,
-  "lang": "ja",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117509585229791308",
   "src": "fxtwitter-v2"
  }
 ]
