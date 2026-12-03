@@ -1,5 +1,52 @@
 [
  {
+  "id": "2128436828403573201",
+  "time": "Thu Dec 03 10:30:58 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "😅😅😅\n\n又穿越了？",
+  "reply": 1,
+  "like": 7,
+  "rt": 0,
+  "view": 1099,
+  "lang": "ja",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2128436828403573201",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128433775856201845",
+  "time": "Thu Dec 03 10:18:51 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "The Information：在 Anthropic 和 OpenAI 加强打击之后，中国的 AI 实验室已转向蒸馏谷歌的 Gemini 4。\n\n$GOOGL 旗下的 DeepMind 目前正在封禁可疑账号，并准备推出反蒸馏措施。",
+  "reply": 2,
+  "like": 13,
+  "rt": 0,
+  "view": 2022,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2128433775856201845",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128433171540922706",
+  "time": "Thu Dec 03 10:16:27 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "随便画了一张图：\n\n好消息是，估计回不到1万\n\n坏消息是，可能要去3万5\n\n大家自己拿去吧\n\n不谢",
+  "reply": 7,
+  "like": 15,
+  "rt": 0,
+  "view": 2351,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYm2hKpakAA_mEO.jpg?name=orig"
+  ],
+  "url": "https://x.com/bboczeng/status/2128433171540922706",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128431776033087580",
   "time": "Thu Dec 03 10:10:54 +0000 2026",
   "user": "bboczeng",
@@ -7580,51 +7627,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2124680544399315439",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124679735330603465",
-  "time": "Mon Nov 23 01:41:38 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "转自我的前男友，被你们集体拉黑的，立党",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 7,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124679735330603465",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124679656670728252",
-  "time": "Mon Nov 23 01:41:19 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "我今年年初的时候，就开始激烈地反对丘成桐和他的实验班，\n\n因为我在年初看到Tony Feng的Althesia在大规模用lean4爆破pure math problems的时候，我就说，lean4+Agent+lemma DAG（虽然没有被OpenAI和Anthropic采纳）是未来，而丘成桐这种传统培养方式已经进入死亡倒计时。\n\n但是不止丘成桐本人， 美国、欧洲、中国绝大多数传统数学系教授们，居然坚定认为这种筛选+培养手敲latex的方式是唯一正确的形式，抗拒AI，抗拒LLM，抗拒Agent，抗拒lean4 formal proof。\n\n所以我今年一个巨大的爆炸情绪，就是骂醒这些人，告诉他们时代变了，必须彻底抛弃传统基础科学的培养模式，否则你们自己、基础科学、大学制度都将彻底毁灭。",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 132,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124679656670728252",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124677817799729240",
-  "time": "Mon Nov 23 01:34:01 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "半导体果然跌回四月初了\n\n和大盘一起，完整实现了我等待的第一目标\n\n旱地拔葱，从哪里来，就要回到哪里去\n\n典型的资金跑路后，momemtum fever交易的结局\n\n当然这也意味着我必须开始抄底了\n\n具体讨论见即将发布的专题文章\n\n谢谢大家",
-  "reply": 4,
-  "like": 9,
-  "rt": 1,
-  "view": 935,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124677817799729240",
   "src": "fxtwitter-v2"
  }
 ]
