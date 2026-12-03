@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-03T09:46:05Z",
+ "ran_at": "2026-12-03T10:16:02Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 484,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "dmjk001",
@@ -39,18 +39,17 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 231,
-   "cn": 203,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 404,
    "cn": 0,
    "cn_new": 0
@@ -59,10 +58,10 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 240,
-   "cn": 240,
-   "cn_new": 0
+   "new": 1,
+   "total": 241,
+   "cn": 241,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
@@ -86,10 +85,10 @@
    "handle": "artinmemes",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 82,
-   "cn": 82,
-   "cn_new": 0
+   "new": 1,
+   "total": 83,
+   "cn": 83,
+   "cn_new": 1
   },
   {
    "handle": "TJ_Research",
@@ -113,10 +112,10 @@
    "handle": "tychozzz",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 81,
    "cn": 80,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "TheMarketMemo",
@@ -167,10 +166,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
+   "new": 0,
    "total": 189,
    "cn": 167,
-   "cn_new": 3
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -240,8 +239,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 180,
-   "cn": 180,
+   "total": 181,
+   "cn": 181,
    "cn_new": 1
   },
   {
@@ -257,10 +256,10 @@
    "handle": "octopusycc",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 181,
-   "cn": 175,
-   "cn_new": 2
+   "new": 3,
+   "total": 184,
+   "cn": 178,
+   "cn_new": 3
   },
   {
    "handle": "hanking66",

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128428268588269878",
+  "time": "Thu Dec 03 09:56:58 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "花旗：将未来0至3个月的黄金目标价从此前的4500美元/盎司下调至3700美元/盎司。",
+  "reply": 0,
+  "like": 2,
+  "rt": 2,
+  "view": 2865,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128428268588269878",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128423494455292133",
   "time": "Thu Dec 03 09:37:59 +0000 2026",
   "user": "fxtrader",
@@ -8123,21 +8138,6 @@
   "lang": null,
   "media": [],
   "url": "https://x.com/fxtrader/status/2117475047229263915",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117474946842857604",
-  "time": "Tue Nov 03 04:32:22 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "中国央行：根据参与机构需求情况，中国人民银行于2026年11月3日开展了证券、基金、保险公司互换便利操作。本次操作金额1000亿元，采用费率招标方式，31家证券、基金公司参与投标，中标费率为10bp",
-  "reply": 1,
-  "like": 0,
-  "rt": 0,
-  "view": 361,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117474946842857604",
   "src": "fxtwitter-v2"
  }
 ]
