@@ -1,5 +1,42 @@
 [
  {
+  "id": "2128521082621895061",
+  "time": "Thu Dec 03 16:05:46 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "黄仁勋：我与万斯副总统通话，也与特朗普总统通话。总统打电话给我，询问我的家人情况，一共给我打了两次电话。第一次，他问起我的家庭状况，确认我一切安好。他还表示，如果我能回来（英伟达），他会非常高兴。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": null,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128520049161822208/vid/avc1/1920x1080/QO5x_Jhg_rA2xefC.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2128521082621895061",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128518694871749032",
+  "time": "Thu Dec 03 15:56:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "《DeepSeek AI 系统性风险管理政策摘要》：\n一、深度求索坚持开源权重路线，不将开放本身视为风险。\n二、建立一套针对前沿AI模型的全生命周期风险管理制度，重点解决模型能力增强后可能带来的网络攻击、生物化学滥用、恶意操纵以及AI自主行为失控等问题。\n三、 关于失控问题，关注模型是否：抵抗人类对其目标的修改；通过欺骗隐藏自身行为；自主创建或改进其他AI系统；在人类无法可靠干预的情况下持续行动。\n四、开始正式采用前沿AI实验室的风险分级治理模式。将模型分为L1、L2、L3三个风险等级：L1低于现有开源最强模型；L2达到开源最强水平；L3达到前沿模型水平。L3必须进行红线分析，原则上不得开放模型权重，除非能够证明剩余风险与安全红线之间存在充分的安全裕度，并记录相关证据和推理。L2及以上模型的开源权重发布必须获得人工智能科技伦理委员会批准。\n五、DeepSeek承认，开源模型被下载后，用户可以绕过服务端安全护栏。\n六、设计三层安全机制——1.模型内生安全：通过预训练数据过滤、监督微调、强化学习等方式，让模型本身具备安全行为倾向。2.外部安全护栏：在DeepSeek运营的网页及API服务中增加额外的安全检测和过滤。网络安保：3.保护模型权重、训练数据、评测结果、红队测试发现、安全分类器及内部工具，防止未授权访问和泄漏。\n七、已经设立人工智能科技伦理委员会，至少由7人组成。负责评测的团队必须与负责发布的团队相互独立。如果评测结果不达标，必须推迟发布并进行调整。对于L2及以上模型的开源权重发布，委员会必须批准。\n八、AI自主智能体（Agent）已经成为风险管理重点。不再只评估模型能否回答问题，而是将代码执行、浏览器访问、工具调用、多轮任务及长期自主行动纳入测试。",
+  "reply": 0,
+  "like": 8,
+  "rt": 1,
+  "view": 2670,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYoAvF7aEAAFOJd.png?name=orig",
+   "https://pbs.twimg.com/media/HYoAv9CbkAAsNed.png?name=orig",
+   "https://pbs.twimg.com/media/HYoAxW_bEAA7RqX.png?name=orig",
+   "https://pbs.twimg.com/media/HYoAyaubkAEQ-Pb.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128518694871749032",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128491192723898675",
   "time": "Thu Dec 03 14:07:00 +0000 2026",
   "user": "fxtrader",
@@ -8108,38 +8145,6 @@
   "lang": "ja",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117509585229791308",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117509424835449172",
-  "time": "Tue Nov 03 06:49:22 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "伊朗高级官员表示，伊朗和美国距离达成结束战争的协议还很遥远。伊朗准备好在该地区及更远地区对美国的打击予以强力回应。",
-  "reply": 1,
-  "like": 7,
-  "rt": 0,
-  "view": 4923,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117509424835449172",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117501521109934473",
-  "time": "Tue Nov 03 06:17:58 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 A股三大股指震荡走低，创业板指跌超3%，深证成指现跌1.7%，沪指跌1.5%。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 681,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWLgS6wakAAiVHv.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117501521109934473",
   "src": "fxtwitter-v2"
  }
 ]
