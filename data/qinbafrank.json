@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128362989128688031",
+  "time": "Thu Dec 03 05:37:34 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "11月30日前后Anthropic发布四篇关于格密码学的研究论文。官方强调无实际短期威胁，但降低了对结构化格长期安全性的信心。然后这两天美国行政机构动作就在加快\n1）12月2日FBI正启动一项新计划，帮助企业、地方政府和公用事业机构应对日益严重、规模不断扩大的网络攻击；\n\n2）也是12月2日，美国国家网络主任办公室（ONCD）、国家安全局（NSA）与网络安全和基础设施安全局（CISA）联合发布《关于密码学与网络安全能力近期进展的联合声明》，同时发布配套网络安全咨询文件《Immediate Actions to Push Toward Post-Quantum》，敦促国家安全系统所有者、运营商和供应商立即加速PQC迁移，优先清点、升级TLS、建立PQC证书体系等。引用AI公司披露的发现与“现在收集、未来解密”威胁。\n\n今天亚马逊、Anthropic、苹果、Cloudflare、Google、微软、OpenAI、Oracle等公司发布联合声明，强烈支持美国政府关于采用NIST PQC标准并加速迁移的指导，并承诺协助组织和政府在互联网范围内实施这一变更。\n\n当然这八大科技公司的联合声明也是为了回6月22日白宫签署行政命令《Securing the Nation Against Advanced Cryptographic Attacks》。要求联邦高价值资产（HVAs）和高影响系统在2030年12月31日前完成PQC密钥建立迁移，2031年12月31日前完成数字签名迁移；\n\n把这些动作浓缩成一句话“ 网络安全及如何应对可能是AI时代从政府到商业机构再到个人最应该关心的命题！”",
+  "reply": 2,
+  "like": 10,
+  "rt": 1,
+  "view": 4726,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYl21zmbQAAtLQO.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2128362989128688031",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128350418069758145",
   "time": "Thu Dec 03 04:47:37 +0000 2026",
   "user": "qinbafrank",
