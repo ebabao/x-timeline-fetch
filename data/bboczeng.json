@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128352784714281067",
+  "time": "Thu Dec 03 04:57:01 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "特朗普为了在任上再捞一笔\n\n真的疯了",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 285,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2128352784714281067",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128261001032368587",
   "time": "Wed Dec 02 22:52:18 +0000 2026",
   "user": "bboczeng",
@@ -7614,21 +7629,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2124441878796112381",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124428215913705777",
-  "time": "Sun Nov 22 09:02:11 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "不知不觉，NVDA竟然跌回了我当时赌他跌不破120的位置\n\n诶，太惨了。。。",
-  "reply": 2,
-  "like": 1,
-  "rt": 0,
-  "view": 651,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124428215913705777",
   "src": "fxtwitter-v2"
  }
 ]
