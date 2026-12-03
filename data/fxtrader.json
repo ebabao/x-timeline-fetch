@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128284893641834585",
+  "time": "Thu Dec 03 00:27:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国众议院外交事务委员会主席Brian Mast表示，英伟达法律总顾问Teter的部分证词与黄仁勋的说法相互矛盾（Mast并未具体说明哪些证词存在矛盾）。\n\nBrian Mast和John Moolenaar都认为Teter坦率直接，不躲闪回避，这跟他们对黄仁勋证词的印象形成了反差。Mast形容Teter“坦率得超出预期”，并表示议员们从他那里了解到了大量信息。Teter对黄仁勋在会面中回答“不知道”或“不记得”的同一批问题“全都知道答案”。Moolenaar称Teter坦然承认自己对一些情况并不知情，但在国家安全问题上显得理解不足。\n\n议员们讨论了英伟达的几家客户，其中包括Megaspeed。Moolenaar表示，当时到底发生了什么，还需要进一步厘清。 https://x.com/firesidealpha/status/2128277897899393295/video/1",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 636,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128277819985973248/vid/avc1/854x480/bJ7pMqxAvkNlDbpF.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2128284893641834585",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128163786003824719",
   "time": "Wed Dec 02 16:26:00 +0000 2026",
   "user": "fxtrader",
@@ -8124,23 +8141,6 @@
    "https://pbs.twimg.com/media/HWHntt5bAAA2-Pg.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117228088987992428",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117174055438889167",
-  "time": "Mon Nov 02 08:36:44 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "有记者提问：10月31日美国联邦调查局指出，朝鲜是全球最大加密货币交易所币安遭网络攻击案的幕后黑手，该起案件被盗资产约63亿美元。特朗普表示，如果确实如此，他将就这一问题与朝鲜进行讨论。请问中方如何看待此次事件以及特朗普总统的相关表态？\n\n外交部发言人毛宁表示：“我们不了解情况。”",
-  "reply": 0,
-  "like": 8,
-  "rt": 0,
-  "view": 4458,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWG2QKOaIAANeFP.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117174055438889167",
   "src": "fxtwitter-v2"
  }
 ]
