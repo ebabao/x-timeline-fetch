@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128491192723898675",
+  "time": "Thu Dec 03 14:07:00 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 Quantum X Labs $QXL  美股盘前大涨270%。公司声称在IBM真实量子处理器上完成了加密图像恢复实验，并在IonQ的量子硬件噪声模型上完成了模拟验证；称其方案具有基于量子态物理性质的信息论安全特征。\n\n该公司的“Qatacomb”技术旨在应对日益严峻的“先窃取、后解密”（Harvest Now, Decrypt Later，攻击者现在截获、保存加密数据，等待未来量子计算能力成熟后再进行解密）攻击威胁，其研究团队通过数学方法精确测算出了可被加密的相位编码量子信息的相同副本数量。公司认为，这一发现有望实现更高效、更安全的量子通信架构，并已就该技术提交了美国专利申请。\n\n🗒️不过IBM真实硬件测试与IonQ模拟测试不是同一性质的实验。Quantum X Labs声称已为未来在IonQ Forte真实量子计算机上执行Qatacomb做好准备，但仍取决于能否获得所需的硬件访问权限。因此，截至目前，IonQ真实硬件上的实验尚未完成。\n另外，使用IBM处理器不代表IBM参与了Qatacomb的研发或认可了其安全性。公司新闻稿也明确表示，提及IBM商标不代表IBM与其存在关联或背书。",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 1792,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYnpnLlaYAA_0nY.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128491192723898675",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128428268588269878",
   "time": "Thu Dec 03 09:56:58 +0000 2026",
   "user": "fxtrader",
@@ -8123,21 +8140,6 @@
    "https://pbs.twimg.com/media/HWLgS6wakAAiVHv.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117501521109934473",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117475047229263915",
-  "time": "Tue Nov 03 04:32:46 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://x.com/fxtrader/status/2117164157401530859",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": null,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117475047229263915",
   "src": "fxtwitter-v2"
  }
 ]
