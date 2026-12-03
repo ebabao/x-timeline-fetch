@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-03T01:29:37Z",
+ "ran_at": "2026-12-03T02:00:10Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 5,
+   "new": 0,
    "total": 500,
    "cn": 484,
-   "cn_new": 5
+   "cn_new": 0
   },
   {
    "handle": "dmjk001",
@@ -31,11 +31,11 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 489,
-   "cn_new": 1
+   "cn_new": 36
   },
   {
    "handle": "CrushTheShorts",
@@ -50,7 +50,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 393,
    "cn": 0,
    "cn_new": 0
@@ -60,8 +60,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 233,
-   "cn": 233,
+   "total": 234,
+   "cn": 234,
    "cn_new": 1
   },
   {
@@ -85,7 +85,7 @@
   {
    "handle": "artinmemes",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 82,
    "cn": 82,
@@ -95,19 +95,19 @@
    "handle": "TJ_Research",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 109,
-   "cn": 100,
-   "cn_new": 0
+   "new": 1,
+   "total": 110,
+   "cn": 101,
+   "cn_new": 1
   },
   {
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 136,
    "cn": 134,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
@@ -149,10 +149,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 151,
-   "cn": 150,
-   "cn_new": 0
+   "new": 1,
+   "total": 152,
+   "cn": 151,
+   "cn_new": 1
   },
   {
    "handle": "RichTerry123",
@@ -166,7 +166,7 @@
   {
    "handle": "ShanghaoJin",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 181,
    "cn": 160,
@@ -293,10 +293,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 139,
    "cn": 132,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xingpt",
