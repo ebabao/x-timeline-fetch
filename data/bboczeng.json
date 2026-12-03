@@ -1,5 +1,37 @@
 [
  {
+  "id": "2128376394858274884",
+  "time": "Thu Dec 03 06:30:50 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "VIX 暴跌近50%，创下最快跌幅纪录\n\n芝加哥期权交易所波动率指数（VIX）在11月20日收盘于36附近，随后经历了一轮股市抛售与反弹，在期权持仓格局转变的背景下，到12月2日已跌破19。\n\n这是数十年来仅有的第二次此类跌幅，并出现了自2016年以来从未有过的连续五个交易日下跌；UVXY 等相关波动率 ETF 跌幅超过40%。\n\n历史数据显示，在类似的暴跌之后，标普500指数在随后几个月的涨幅通常高于平均水平，不过也有交易员指出，市场上仍有人押注短期走弱，市场风险依然存在。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 1345,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2128376394858274884",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128376255917830150",
+  "time": "Thu Dec 03 06:30:17 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "美股是V形恢复了\n\n但比特币却正式，继续进入技术性熊市\n\n特朗普到底想保谁，能保谁\n\n其实已经不言自明了\n\n还不跑吗？",
+  "reply": 2,
+  "like": 14,
+  "rt": 1,
+  "view": 1744,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYmCvG9aYAAtoF4.jpg?name=orig"
+  ],
+  "url": "https://x.com/bboczeng/status/2128376255917830150",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128373248329241022",
   "time": "Thu Dec 03 06:18:20 +0000 2026",
   "user": "bboczeng",
@@ -7601,36 +7633,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2124458002656932145",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124457764512731510",
-  "time": "Sun Nov 22 10:59:36 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "原因当然不同，但资金跑路的流体方程式是一样的\n\n都遵守Navier Stokes方程组",
-  "reply": 0,
-  "like": 4,
-  "rt": 0,
-  "view": 550,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124457764512731510",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124456684848558522",
-  "time": "Sun Nov 22 10:55:18 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "我不看08年之前的数据，那时候还没有qe",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 622,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124456684848558522",
   "src": "fxtwitter-v2"
  }
 ]
