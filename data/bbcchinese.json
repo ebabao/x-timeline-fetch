@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128444156544524440",
+  "time": "Thu Dec 03 11:00:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "台湾九合一选举落幕，国民党保住台北市和新北市，民进党则翻转六个原由国民党执政的县市，其中包括外界高度关注的台中市。这样的蓝绿版图，将如何影响各方在2028年总统大选的布局？",
+  "reply": 2,
+  "like": 1,
+  "rt": 0,
+  "view": 2665,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128422243151790080/vid/avc1/720x1280/Q6e9B0cK7kWzUBgm.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2128444156544524440",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128413936856805825",
   "time": "Thu Dec 03 09:00:01 +0000 2026",
   "user": "bbcchinese",
