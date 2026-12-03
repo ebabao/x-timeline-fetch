@@ -1,23 +1,23 @@
 {
- "ran_at": "2026-12-03T14:14:17Z",
+ "ran_at": "2026-12-03T14:42:20Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 1,
    "total": 500,
    "cn": 484,
-   "cn_new": 2
+   "cn_new": 1
   },
   {
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 448,
    "cn": 389,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -32,25 +32,25 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 490,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 232,
    "cn": 204,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 405,
    "cn": 0,
    "cn_new": 0
@@ -77,10 +77,10 @@
    "handle": "xiaomustock",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 107,
-   "cn": 106,
-   "cn_new": 0
+   "new": 1,
+   "total": 108,
+   "cn": 107,
+   "cn_new": 1
   },
   {
    "handle": "artinmemes",
@@ -149,10 +149,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 155,
-   "cn": 154,
-   "cn_new": 0
+   "new": 2,
+   "total": 157,
+   "cn": 156,
+   "cn_new": 2
   },
   {
    "handle": "RichTerry123",
@@ -167,10 +167,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 191,
    "cn": 169,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -239,10 +239,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 185,
    "cn": 185,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
@@ -258,8 +258,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 187,
-   "cn": 181,
+   "total": 188,
+   "cn": 182,
    "cn_new": 1
   },
   {
@@ -294,8 +294,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 146,
-   "cn": 139,
+   "total": 147,
+   "cn": 140,
    "cn_new": 1
   },
   {
