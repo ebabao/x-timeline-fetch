@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128335250510205195",
+  "time": "Thu Dec 03 03:47:20 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "韩媒报道，韩国政府曾宣称，定于12月15日推出的公共AI 服务“AI for Everyone”，性能已达到海外付费AI服务的 90%。从评测机构的评分看，参与该项目的韩国企业自主研发的专有AI模型，与海外领先产品相比仍有明显差距。\n\nAI模型评测平台 Artificial Analysis最新的数据显示，韩国主要AI模型的智能指数得分只有8至14分。其中，Upstage的Solar Pro 4得14分，KT的Mi:dm K 3.0 Pro得11分，SK电信的A.X-K2得9分，LG AI研究院的K-EXAONE 则只有8分。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 2110,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYldUIFaIAAgNEw.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128335250510205195",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128303824742085094",
   "time": "Thu Dec 03 01:42:28 +0000 2026",
   "user": "fxtrader",
@@ -8122,23 +8139,6 @@
    "https://pbs.twimg.com/media/HWKZQVLaAAAZLwq.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117423339811872841",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117417930212491692",
-  "time": "Tue Nov 03 00:45:48 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#新闻 中国央行：自2026年11月15日起，上调金融机构外汇存款准备金率2个百分点，即外汇存款准备金率由现行的4%提高到6%。\n\n🗒️央行上调这个比例，本质是为了稳定汇率，相当于让银行把更多外汇锁在央行，减少市场上的外汇供给，从而缓解人民币升值的压力。",
-  "reply": 3,
-  "like": 8,
-  "rt": 1,
-  "view": 3315,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWKUHR_aMAAs8r9.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117417930212491692",
   "src": "fxtwitter-v2"
  }
 ]

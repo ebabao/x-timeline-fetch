@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-03T03:31:54Z",
+ "ran_at": "2026-12-03T04:01:04Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -32,25 +32,26 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 489,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
-   "new": 0,
-   "total": 0,
-   "cn": 0
+   "ok": true,
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 229,
+   "cn": 201,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 395,
+   "total": 396,
    "cn": 0,
    "cn_new": 0
   },
@@ -59,18 +60,18 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 235,
-   "cn": 235,
+   "total": 236,
+   "cn": 236,
    "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 418,
    "cn": 416,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -121,10 +122,10 @@
    "handle": "TheMarketMemo",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 121,
-   "cn": 113,
-   "cn_new": 0
+   "new": 1,
+   "total": 122,
+   "cn": 114,
+   "cn_new": 1
   },
   {
    "handle": "Kay2289123",
@@ -157,10 +158,10 @@
    "handle": "RichTerry123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 69,
-   "cn": 53,
-   "cn_new": 0
+   "new": 1,
+   "total": 70,
+   "cn": 54,
+   "cn_new": 1
   },
   {
    "handle": "ShanghaoJin",
@@ -238,10 +239,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 169,
    "cn": 169,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
@@ -265,10 +266,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 163,
-   "cn": 160,
-   "cn_new": 0
+   "new": 1,
+   "total": 164,
+   "cn": 161,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
