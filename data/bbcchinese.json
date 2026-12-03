@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128313985279926348",
+  "time": "Thu Dec 03 02:22:50 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名巴西电影制作人拍下了里约热内卢救世基督像的震撼一刻。\n\n11月21日，厚厚的云层在这座标志性雕像周围涌动，让它看起来好似悬浮在城市上空。",
+  "reply": 0,
+  "like": 8,
+  "rt": 2,
+  "view": 1003,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128313923032272897/vid/avc1/1080x1920/CqJnFG_dsI31idj4.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2128313985279926348",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128147554311327758",
   "time": "Wed Dec 02 15:21:30 +0000 2026",
   "user": "bbcchinese",

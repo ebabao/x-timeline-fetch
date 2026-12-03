@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128303824742085094",
+  "time": "Thu Dec 03 01:42:28 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "朝日电视台：日本财务大臣片山皋月将于日本时间晚上23:00（北京时间22:00）与美国财政部长贝森特举行线上会议，讨论日元近期趋弱的问题。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 5096,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128303824742085094",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128295828217610409",
   "time": "Thu Dec 03 01:10:41 +0000 2026",
   "user": "fxtrader",
@@ -8124,21 +8139,6 @@
    "https://pbs.twimg.com/media/HWKUHR_aMAAs8r9.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117417930212491692",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117413117114397065",
-  "time": "Tue Nov 03 00:26:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国KOSPI指数跌超3%，三星电子跌4.6%，SK海力士跌5%。\n\n日本股市因文化日休市一日。",
-  "reply": 1,
-  "like": 5,
-  "rt": 0,
-  "view": 1584,
-  "lang": "ja",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117413117114397065",
   "src": "fxtwitter-v2"
  }
 ]
