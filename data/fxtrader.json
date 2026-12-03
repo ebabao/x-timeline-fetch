@@ -1,5 +1,37 @@
 [
  {
+  "id": "2128405851673424204",
+  "time": "Thu Dec 03 08:27:53 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "港交所发布《香港证券市场的延长交易时段的讨论文件》，就应否进一步考虑推行早间交易时段、晚间交易时段或两者都推行征询意见。",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 3100,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128405851673424204",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128404324074303983",
+  "time": "Thu Dec 03 08:21:49 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "伊朗国家通讯社：伊朗与俄罗斯将签署一份关于“被动防御”的谅解备忘录。伊朗与俄罗斯已同意敲定一项民防合作协议，未来两个月内，俄罗斯代表团预计将赴伊朗参加化学防御演习。",
+  "reply": 0,
+  "like": 5,
+  "rt": 1,
+  "view": 3697,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYmcDiOaoAACppc.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128404324074303983",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128398256665494014",
   "time": "Thu Dec 03 07:57:42 +0000 2026",
   "user": "fxtrader",
@@ -8108,38 +8140,6 @@
    "https://pbs.twimg.com/media/HWK-CS7aoAAqFqZ.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117464369433079820",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117463942457126915",
-  "time": "Tue Nov 03 03:48:39 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "苹果2026财年第四财季研发费用为117.30亿美元，上年同期为88.66亿美元，同比增长约32.3%；\n2026全财年研发费用为457.65亿美元，上年为345.50亿美元，同比增长 32.46%，并创历史新高。\n\n苹果CFO Kevan Parekh表示，苹果公司本财季运营支出为192亿美元，同比增长 21%，其中很大原因在于“持续加大研发投入”，进一步在芯片、产品、AI 及相关基础设施上扩张研发投资。\n\n对于2027财年第一财季（9月到12月），Parekh预估运营支出为204亿至208亿美元，同比增长11%–13%；同时毛利率指引为45%–46%，其中既包含内存成本上升，也包含Siri AI推广相关的成本。",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 2471,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWK-CS7aoAAqFqZ.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117463942457126915",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117449589741826143",
-  "time": "Tue Nov 03 02:51:37 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "腾讯旗下跨境支付平台TenPay Global与万事达卡签署合作备忘录，将支持入境游客跨境汇款和智能体支付。\n\n腾讯表示，双方将结合万事达卡的全球网络与微信支付生态，推动入境游客使用其已有的数字钱包或银行App，在中国境内支持扫码支付的商户处完成付款，并将合作范围延伸至跨境汇款和智能体支付领域。",
-  "reply": 2,
-  "like": 5,
-  "rt": 0,
-  "view": 3532,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117449589741826143",
   "src": "fxtwitter-v2"
  }
 ]
