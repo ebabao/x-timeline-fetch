@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128398256665494014",
+  "time": "Thu Dec 03 07:57:42 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "印尼总统普拉博沃今日表示，印尼将关闭1000家国有企业，到明年时仅保留约70家。在整合启动前，印尼原本共有1074家国有企业，目前已解散约400家国有企业。\n\n普拉博沃还表示，与中国合作在爪哇岛建设三座“智慧”城市的工程将于明年3月启动，希望能像深圳那样发展。",
+  "reply": 2,
+  "like": 7,
+  "rt": 1,
+  "view": 3912,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYmW2h4b0AAq6lu.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128398256665494014",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128373609899213022",
   "time": "Thu Dec 03 06:19:46 +0000 2026",
   "user": "fxtrader",
@@ -8123,23 +8140,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117449589741826143",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117436267940262207",
-  "time": "Tue Nov 03 01:58:40 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "“金融机构在最新发布的股票回购增持再贷款利率基础上进行加点，利率有望降至1.6%。”",
-  "reply": 4,
-  "like": 14,
-  "rt": 1,
-  "view": 4094,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWKk-b5bsAATrFJ.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117436267940262207",
   "src": "fxtwitter-v2"
  }
 ]
