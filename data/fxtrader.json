@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128991928587067814",
+  "time": "Fri Dec 04 23:16:45 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达向SEC披露：董事会就潜在利益冲突调查黄仁勋，并承认高管关系申报及财务报告内部控制存在重大缺陷。\n\n独立董事已聘请外部律师，在董事会监督下开展调查，目前调查仍在进行。\n\n英伟达披露，调查相关事项暴露出财务报告内部控制（ICFR）的重大缺陷，主要包括：\n\n高级管理层未能建立适当的管理层行为规范和合规文化。\n高管没有按照公司《行为准则》和《利益冲突政策》的要求，主动申报可能产生实际或潜在利益冲突的个人关系。\n公司未能确保相关关系及时传达给财务、会计及信息披露负责人，以评估是否存在关联方交易披露义务。\n举报热线收到的部分报告没有及时上报适当管理层，涉及前高管的举报尤其如此。\n\n英伟达还表示，经过与审计委员会讨论，公司于12月3日决定，此前年度报告中关于财务报告内部控制有效性的管理层结论，以及普华永道相关审计报告，不应再被依赖。",
+  "reply": 1,
+  "like": 5,
+  "rt": 2,
+  "view": 3577,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYuy30Wa8AAjzTB.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128991928587067814",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128876952614568143",
   "time": "Fri Dec 04 15:39:52 +0000 2026",
   "user": "fxtrader",
@@ -8112,24 +8129,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117930575680147670",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117912486213304597",
-  "time": "Wed Nov 04 09:31:00 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 ChatGPT订阅账号可以领取和自己每月订阅金额相等的API额度了，前几天通过Google Pay订阅的还不可以领取，现在也可以了。我现在4个账号每月800$ API额度，跑各种任务绰绰有余。用账号登录打开地址：https://platform.openai.com/settings/organization/billing/overview 等待片刻点击Link organization即可",
-  "reply": 14,
-  "like": 100,
-  "rt": 14,
-  "view": 37495,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWRVuGSaQAAsFfs.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWRV808bcAEzr5B.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117912486213304597",
   "src": "fxtwitter-v2"
  }
 ]
