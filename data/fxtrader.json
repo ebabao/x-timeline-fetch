@@ -1,5 +1,23 @@
 [
  {
+  "id": "2128734652668248120",
+  "time": "Fri Dec 04 06:14:25 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "纽约时报：特朗普对黄仁勋的亲近态度正成为他的政治包袱。特朗普暗示自己对黄仁勋的支持并非毫无底线。\n\n在接受电话采访时，特朗普表示没怎么看听证会，希望共和党人在必要时能自由地对黄仁勋和英伟达展开调查，如果出现新的信息，会保留撤回支持的权利。“无论真相是什么，我都希望它能公之于众。”",
+  "reply": 2,
+  "like": 2,
+  "rt": 0,
+  "view": 4009,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYrI4JkbEAAG7_U.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYrI4Jgb0AAnaFc.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128734652668248120",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128730972313333819",
   "time": "Fri Dec 04 05:59:48 +0000 2026",
   "user": "fxtrader",
@@ -8125,21 +8143,6 @@
    "https://pbs.twimg.com/media/HWQJPKabMAA6PvY.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117827912334450769",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117823490195849381",
-  "time": "Wed Nov 04 03:37:21 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#产品建议 希望苹果尽快改进系统中文输入法，尤其是语音输入！\n\n作为一家始终强调用户隐私的公司，苹果的中文输入体验却与第三方差距越来越大，几乎迫使用户转向第三方输入法，将搜索记录、工作内容、生活隐私等大量敏感信息交给其他公司。\n\n当用户为了更好的输入体验，不得不牺牲隐私时，苹果所承诺的隐私保护又从何谈起？\n@johnternus @Apple @tim_cook",
-  "reply": 2,
-  "like": 12,
-  "rt": 0,
-  "view": 4021,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117823490195849381",
   "src": "fxtwitter-v2"
  }
 ]
