@@ -1,5 +1,57 @@
 [
  {
+  "id": "2128705505665470543",
+  "time": "Fri Dec 04 04:18:36 +0000 2026",
+  "user": "spark888",
+  "name": "spark🌟",
+  "text": "vitalik终于醒过来了。\n\n他不再沉迷于谈恋爱和夸夸其谈，对AI核心圈进行了多轮反击。\n\nvitalik解释了执行层如何进入后量子升级（PQAI）：\n\n--执行层（用户直接接触的部分）相对简单。\n\n核心是EIP-8141。这是一种新的交易类型，把一笔交易拆成多个“帧”。能让账户不再死绑 ECDSA，从而支持leanSPHINCS这种基于哈希的后量子签名。\n\n工作量主要在于：需做出标准化的leanSPHINCS钱包。届时用户只需切换钱包，旧余额自动保留，无感无痛。\n\n--vitalik没讲的是，共识层会难得多。\n\n现在用的BLS签名，能把几十万个投票高效聚合成一个小签名。\n以200个签名举例：\n\nBLS聚合后约96字节\nML-DSA（格密码）聚合后约480KB\nXMSS/Ax（纯哈希）聚合后约480KB\n\n直接用后量子签名会导致TPS暴跌、手续费暴涨、共识层崩溃。\n\n在共识层，以太坊拟用leanXMSS（哈希签名）配合leanVM，用零知识证明做聚合压缩。能将200个后量子签名压缩到约200~300KB。\n\n这些变化必须通过硬分叉落地，先进行密钥注册，再切换投票逻辑，最终完全替换 BLS。共识层的变更还需要处理状态管理、带宽和时序问题，工程风险远高于执行层，预计2029年完成。\n\n但是以太坊的抗量子方案确实能长期解决量子威胁。\n\n我预计其他公链会先上ML-DSA-44应付执行层的账户后量子签名，名义上解决量子威胁了，实际上还差得远。\n\n这些年以太坊的L2集体失败、隐私进展缓慢，让人们忘了vitalik就是鲜活版中本聪。以太坊加油！",
+  "reply": 6,
+  "like": 9,
+  "rt": 2,
+  "view": 474,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYqiKa9agAAQlTd.jpg?name=orig",
+   "https://pbs.twimg.com/media/HYqiKa8bYAAt5qR.jpg?name=orig"
+  ],
+  "url": "https://x.com/spark888/status/2128705505665470543",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128703071484338651",
+  "time": "Fri Dec 04 04:08:56 +0000 2026",
+  "user": "yijiangren",
+  "name": "Metamental | 方外之域",
+  "text": "19年进圈至今，年年说加密不行了，结果加密年年都还在。\n都说今年行情不好，是熊市。\n但熊市，才是观察行业竞争力的好时机。\n\n牛市的时候，资产价格上涨、新用户涌入、市场交易需求增加，几乎所有交易所都能享受到行业发展的红利。\n但当市场退潮、流动性收缩、行业进入存量竞争阶段，谁还能扩大自己的市场份额，就很值得研究了。\n\n翻了一下 @coingecko  发布的 2026 年 CEX & DEX 交易活动报告，Deepcoin @deepcoincn  的几组数据引起了我的注意。\n\n今年1—10月，永续合约累计交易量达到3.04万亿美元，位列报告榜单第6。\n单月交易量排名从4月的第10，上升至9月、10月的第3。\n单月市场份额从2.9%提升至9.9%，达到原来的3.4倍。\n10月，报告统计的11家中心化交易所合计出现76.9亿美元的稳定币净流出，而 Deepcoin 是其中唯一实现净流入的平台，规模达到6800万美元。\n\n我个人更关注市场份额的变化。\n交易量容易受到行情周期的影响，而市场份额反映的是一家平台在行业中的相对竞争力。\n尤其是在一个竞争了十余年、头部格局相对成熟的市场里，半年时间将市场份额从2.9%提升至9.9%，并不容易。\n\n再去研究 Deepcoin 的发展路径，会发现它的战略很清晰：单点突破。\n\n自2018年成立以来，Deepcoin 长期深耕衍生品市场，将永续合约作为核心业务，持续投入撮合引擎、流动性、订单执行和交易工具的建设。\n对于一个长期做合约的交易者而言，平台的撮合效率、成交滑点、资金费率、风控机制，都是影响长期交易结果的因素。\n把一件事情做到足够专业，本身就具有商业价值。\n\n而在核心业务逐渐建立优势之后，Deepcoin 也开始向外拓展自己的边界。\n一方面，推出股票及 ETF 相关永续合约，延伸资产覆盖范围；另一方面，成为阿根廷国家足球队官方区域合作伙伴，进一步拓展品牌的国际影响力。\n从产品专业化，到资产多元化，再到品牌国际化，这条发展路径值得持续观察。\n\n我一直认为，行业的低谷期也是竞争格局重新洗牌的窗口期。\n当下一轮行业增长到来时，今天的市场排名，或许已经不是明天的市场排名了。\n\n报告链接：\nhttps://assets.coingecko.com/reports/2026/Coingecko-2026-CEX-DEX-Trading-Activity-Report.pdf?utm_source=web&utm_medium=display&attri_cid=2tb0dmalt4q3",
+  "reply": 23,
+  "like": 24,
+  "rt": 0,
+  "view": 710,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYqsBX4a0AAaZ6w.jpg?name=orig"
+  ],
+  "url": "https://x.com/yijiangren/status/2128703071484338651",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128699130486865996",
+  "time": "Fri Dec 04 03:53:16 +0000 2026",
+  "user": "MOJOAI_HQ",
+  "name": "MOJO",
+  "text": "You can now talk to your MOJO.🎙️\n\nVoice and multimodal input are now live on MOJO:\n- Say your trade idea, MOJO turns it into a plan\n- Drop in a chart or screenshot, MOJO reads it\n- Ask about your positions on the go, no typing\n\nWalkthrough in the replies ↓",
+  "reply": 4,
+  "like": 5,
+  "rt": 2,
+  "view": 334,
+  "lang": "en",
+  "media": [
+   "https://video.twimg.com/amplify_video/2128699063789142016/vid/avc1/1920x1080/C6aoKg0QZwpRH97a.mp4?tag=16"
+  ],
+  "url": "https://x.com/MOJOAI_HQ/status/2128699130486865996",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128523870730944812",
   "time": "Thu Dec 03 16:16:51 +0000 2026",
   "user": "yijiangren",
