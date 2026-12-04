@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128849259479138613",
+  "time": "Fri Dec 04 13:49:50 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "这个估算跟我们的模型计算值接近\n\n关注一下华发，是先兆",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 1543,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYpzhqaXcAAu8uQ.jpg?name=orig"
+  ],
+  "url": "https://x.com/cnfinancewatch/status/2128849259479138613",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128844525024297377",
   "time": "Fri Dec 04 13:31:01 +0000 2026",
   "user": "cnfinancewatch",
@@ -7679,23 +7696,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2123250235430605117",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123239944932200451",
-  "time": "Thu Nov 19 02:20:25 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "之前大盘的曾经震荡点位是3800-4200，\n\n破位3800点需要向下400点寻求中枢\n\n目标位3440点附近\n\n谢谢。很悲观。但是不得不做出这种判断\n\n同样QQQ也许也不乐观（尽管目前期货已经上涨1.4%）",
-  "reply": 2,
-  "like": 1,
-  "rt": 0,
-  "view": 1273,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXdDeRNa4AA2PpV.jpg?name=orig"
-  ],
-  "url": "https://x.com/cnfinancewatch/status/2123239944932200451",
   "src": "fxtwitter-v2"
  }
 ]
