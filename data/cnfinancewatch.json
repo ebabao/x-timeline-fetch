@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128883802944778419",
+  "time": "Fri Dec 04 16:07:06 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "A股AI和应用全线溃败",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 481,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYtQh8Vb0AAe9K8.jpg?name=orig"
+  ],
+  "url": "https://x.com/cnfinancewatch/status/2128883802944778419",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128862488099950735",
   "time": "Fri Dec 04 14:42:24 +0000 2026",
   "user": "cnfinancewatch",
@@ -7681,21 +7698,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2123272387106066726",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123272112509276203",
-  "time": "Thu Nov 19 04:28:14 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "第六天连续4千多家股票下跌，\n\n这种跌法，不少融资盘要爆仓了",
-  "reply": 3,
-  "like": 0,
-  "rt": 0,
-  "view": 798,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/cnfinancewatch/status/2123272112509276203",
   "src": "fxtwitter-v2"
  }
 ]
