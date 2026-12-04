@@ -1,5 +1,37 @@
 [
  {
+  "id": "2128868831233978635",
+  "time": "Fri Dec 04 15:07:36 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "来源\nhttps://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1654,
+  "lang": "ja",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128868831233978635",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128868691731526086",
+  "time": "Fri Dec 04 15:07:03 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "路透：在上海市委书记陈吉宁下台后，中国人工智能初创公司StepFun（阶跃）和Infinigence（无问芯穹）已停止在香港上市的计划。\n\n知情人士称，监管机构正在审查与陈吉宁相关的技术投资，其中包括上海市未来产业基金的投资。上述两家公司均获得了上海国资的支持。\n\n另一位人士表示，几乎所有上海AI公司都寻求陈吉宁的支持，无论是介绍投资者还是在行业活动中展示技术的机会。但并非所有上海科技企业都受到此次调查的影响，一旦继任者上任，一些投资延迟可能会得到缓解。",
+  "reply": 2,
+  "like": 8,
+  "rt": 1,
+  "view": 3275,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYtB4guaIAAZDEQ.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128868691731526086",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128846186853654957",
   "time": "Fri Dec 04 13:37:37 +0000 2026",
   "user": "fxtrader",
@@ -8098,39 +8130,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117911247077462246",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117905258034970856",
-  "time": "Wed Nov 04 09:02:16 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 美股盘前，特斯拉跌超4%，SpaceX跌超3%。共和党中选失利、民主党大获全胜，马斯克押注共和党的近4.5亿美元政治豪赌或就此落空。",
-  "reply": 1,
-  "like": 22,
-  "rt": 1,
-  "view": 3560,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117905258034970856",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117897752097194040",
-  "time": "Wed Nov 04 08:32:27 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 得克萨斯州翻蓝，对数据中心和AI题材带来更负面影响，可以预见未来项目审批放缓及监管收紧，延缓得州作为美国AI算力主要增长极的角色。\n\n民主党人Gina Hinojosa击败共和党州长Greg Abbott，成为自1990年以来首位民主党州长。在竞选期间，她多次呼吁立刻暂停数据中心开发、取消税收优惠和补贴，并指责开发商推高居民电价以及消耗大量水资源，呼吁暂停审批，直到州议会出台优先保障得州民众利益的法案。\n\n目前得州约占美国计划数据中心容量的26%左右，短期延迟会拖累全国2027-2028年新增算力交付。而“结束税收优惠”，以及“强制承担全部电网升级成本”政纲的落实，会显著增加资本和运营成本。\n\nJefferies等机构的分析师估计，禁令可能使约13.3 GW已宣布项目面临延迟或取消风险。缺环境许可的项目可能推迟12-18个月，无电力或无许可的项目会转移到路易斯安那、俄克拉荷马或其他州，甚至取消。",
-  "reply": 3,
-  "like": 7,
-  "rt": 0,
-  "view": 4811,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWRF9gHaEAAQuUl.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWRGI2MawAAMLod.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117897752097194040",
   "src": "fxtwitter-v2"
  }
 ]
