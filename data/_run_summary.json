@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-04T13:24:04Z",
+ "ran_at": "2026-12-04T13:54:24Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 2,
    "total": 500,
    "cn": 484,
-   "cn_new": 0
+   "cn_new": 2
   },
   {
    "handle": "dmjk001",
@@ -32,10 +32,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 2,
    "total": 500,
    "cn": 487,
-   "cn_new": 1
+   "cn_new": 2
   },
   {
    "handle": "CrushTheShorts",
@@ -68,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 440,
    "cn": 438,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -94,11 +94,11 @@
   {
    "handle": "TJ_Research",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
+   "src": "guest-gql",
+   "new": 0,
    "total": 111,
    "cn": 102,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "qinbafrank",
@@ -121,7 +121,7 @@
   {
    "handle": "TheMarketMemo",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 125,
    "cn": 117,
@@ -149,10 +149,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 163,
-   "cn": 160,
-   "cn_new": 0
+   "new": 1,
+   "total": 164,
+   "cn": 161,
+   "cn_new": 1
   },
   {
    "handle": "RichTerry123",
@@ -239,28 +239,28 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 190,
-   "cn": 190,
-   "cn_new": 0
+   "new": 3,
+   "total": 193,
+   "cn": 193,
+   "cn_new": 3
   },
   {
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 170,
-   "cn": 155,
+   "new": 1,
+   "total": 171,
+   "cn": 156,
    "cn_new": 1
   },
   {
    "handle": "octopusycc",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 191,
    "cn": 185,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "hanking66",

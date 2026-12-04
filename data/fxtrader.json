@@ -1,5 +1,37 @@
 [
  {
+  "id": "2128846186853654957",
+  "time": "Fri Dec 04 13:37:37 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "非农数据公布后，市场维持对美联储下周加息的押注，削减对美联储2027年进一步加息的押注。\n此前，多项通胀数据偏高，加上就业市场仍显韧性，市场一度加大了对进一步加息的押注，一些美联储官员甚至提到一次加息50个基点的可能性。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 1925,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128846186853654957",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128845307572306428",
+  "time": "Fri Dec 04 13:34:08 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 美国11月非农就业人数减少9千人，低于9万人的预期（7月以来首次转负）；\n11月失业率录得4.0%，低于4.1%的预期（创2025年1月以来最低）。\n\n9月非农新增就业人数从6万人下修至0.3万人，10月份从16.5万人下修至14.4万人，合共下修7.8万人。",
+  "reply": 3,
+  "like": 13,
+  "rt": 1,
+  "view": 5813,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYstVWta8AAtNXC.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2128845307572306428",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128839068519899142",
   "time": "Fri Dec 04 13:09:20 +0000 2026",
   "user": "fxtrader",
@@ -8099,38 +8131,6 @@
    "https://pbs.twimg.com/media/HWRGI2MawAAMLod.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117897752097194040",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117893665821700286",
-  "time": "Wed Nov 04 08:16:13 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "X热点新闻核实：\n该账号发布“Anthropic IPO取消”的信息，目前没有任何信源支持该消息，为假消息。\n\n并且账号NIK 多次发布类似假信息，属造谣账号，请谨慎对待。",
-  "reply": 1,
-  "like": 18,
-  "rt": 0,
-  "view": 3065,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117893665821700286",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117889190390378832",
-  "time": "Wed Nov 04 07:58:26 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "短剧的风，也吹到了印度。目前印度短剧月活用户数达到1.18亿，EloElo的Story TV成为短剧领域最受欢迎的应用程序之一，活跃用户数量超过了3300万。\n\nEloElo最近获得8000万美元的C轮融资，估值增至5亿美元。目前公司员工总数只有240人。\n\n不过当前印度观众付费意愿不高，Ormax Media调查显示，72%的用户从未付费。",
-  "reply": 0,
-  "like": 3,
-  "rt": 0,
-  "view": 1141,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWQ_s5KasAAM-vD.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117889190390378832",
   "src": "fxtwitter-v2"
  }
 ]
