@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T22:07:56Z",
+ "ran_at": "2026-12-04T22:38:29Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -176,10 +176,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 243,
-   "cn": 238,
-   "cn_new": 0
+   "new": 1,
+   "total": 244,
+   "cn": 239,
+   "cn_new": 1
   },
   {
    "handle": "peng_hellen",
