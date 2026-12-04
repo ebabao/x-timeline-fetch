@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128885168152940644",
+  "time": "Fri Dec 04 16:12:31 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "我大概相信：\n\n软件上，DeepSeek已经是世界前沿水平，算力硬件上，差距还不小。不过，国产模型+国产芯片在推理上跑通，而且兼顾了用户体验和商业收益！至于性价比，告诉你：\n\n人民币成本vs美元成本，前者不算成本，原理见我之前的理论帖子。\n\n跨货币成本在有一种货币不计成本的情况下，不可比。因为承担成本的群体和方式没有可比性。",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 1373,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2128885168152940644",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128883802944778419",
   "time": "Fri Dec 04 16:07:06 +0000 2026",
   "user": "cnfinancewatch",
@@ -7683,21 +7698,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2123273725173010548",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123272387106066726",
-  "time": "Thu Nov 19 04:29:20 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "一个人打烂饭碗受到严惩，\n导致九十九人不敢洗碗！",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 215,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/cnfinancewatch/status/2123272387106066726",
   "src": "fxtwitter-v2"
  }
 ]
