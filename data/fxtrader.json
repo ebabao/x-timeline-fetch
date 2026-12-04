@@ -32,6 +32,21 @@
   "src": "fxtwitter-v2"
  },
  {
+  "id": "2128682554278760602",
+  "time": "Fri Dec 04 02:47:24 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "https://x.com/i/article/2128668819455614976",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 1293,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128682554278760602",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128661662098153732",
   "time": "Fri Dec 04 01:24:23 +0000 2026",
   "user": "fxtrader",
@@ -8128,21 +8143,6 @@
    "https://pbs.twimg.com/media/HWPjV3xa4AAbpW9.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117786602093400513",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117782340760224224",
-  "time": "Wed Nov 04 00:53:51 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "黑客对欧洲的网络攻击影响到医疗领域。据《Le Canard Enchaîné》报道，法国一家血液银行遭到网络攻击，导致存放血液的冷库从零下30摄氏度被黑客将目标设定在110摄氏度。\n\n法国血液中心EFS对此表示，制冷设备供应商Coolworld发生网络安全事件，相关设备中的产品已被转移或妥善保管。\nhttps://www.lecanardenchaine.fr/police-justice/55332-les-hackers-ont-du-sang-sur-les-mains",
-  "reply": 2,
-  "like": 5,
-  "rt": 1,
-  "view": 4403,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117782340760224224",
   "src": "fxtwitter-v2"
  }
 ]

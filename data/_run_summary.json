@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T03:07:24Z",
+ "ran_at": "2026-12-04T03:38:22Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -14,44 +14,44 @@
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 457,
-   "cn": 396,
-   "cn_new": 0
+   "new": 2,
+   "total": 459,
+   "cn": 398,
+   "cn_new": 2
   },
   {
    "handle": "baoshu88",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 846,
    "cn": 843,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 1,
    "total": 500,
-   "cn": 490,
-   "cn_new": 2
+   "cn": 489,
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 232,
-   "cn": 204,
-   "cn_new": 0
+   "new": 1,
+   "total": 233,
+   "cn": 205,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 409,
+   "total": 410,
    "cn": 0,
    "cn_new": 0
   },
@@ -59,10 +59,10 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 244,
    "cn": 244,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "bbcchinese",
@@ -105,8 +105,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 146,
-   "cn": 144,
+   "total": 147,
+   "cn": 145,
    "cn_new": 1
   },
   {
@@ -158,10 +158,10 @@
    "handle": "RichTerry123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 74,
    "cn": 58,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "ShanghaoJin",
@@ -176,10 +176,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 233,
-   "cn": 228,
-   "cn_new": 0
+   "new": 1,
+   "total": 234,
+   "cn": 229,
+   "cn_new": 1
   },
   {
    "handle": "peng_hellen",
@@ -275,7 +275,7 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 115,
    "cn": 104,
    "cn_new": 0
