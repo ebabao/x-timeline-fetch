@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T17:40:12Z",
+ "ran_at": "2026-12-04T18:10:30Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -85,7 +85,7 @@
   {
    "handle": "artinmemes",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 86,
    "cn": 86,
@@ -176,10 +176,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 238,
-   "cn": 233,
-   "cn_new": 0
+   "new": 1,
+   "total": 239,
+   "cn": 234,
+   "cn_new": 1
   },
   {
    "handle": "peng_hellen",
@@ -203,10 +203,10 @@
    "handle": "tig88411109",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 116,
    "cn": 116,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "bboczeng",
@@ -221,10 +221,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 160,
-   "cn": 149,
-   "cn_new": 0
+   "new": 1,
+   "total": 161,
+   "cn": 150,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
@@ -310,11 +310,11 @@
   {
    "handle": "brantchinesefn",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
+   "src": "guest-gql",
+   "new": 0,
    "total": 89,
    "cn": 88,
-   "cn_new": 1
+   "cn_new": 0
   }
  ]
 }
