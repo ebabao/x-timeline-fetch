@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T22:38:29Z",
+ "ran_at": "2026-12-04T23:08:16Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -85,7 +85,7 @@
   {
    "handle": "artinmemes",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 86,
    "cn": 86,
@@ -149,10 +149,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 165,
-   "cn": 162,
-   "cn_new": 0
+   "new": 2,
+   "total": 167,
+   "cn": 164,
+   "cn_new": 2
   },
   {
    "handle": "RichTerry123",
@@ -176,10 +176,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 244,
    "cn": 239,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "peng_hellen",
@@ -192,12 +192,11 @@
   },
   {
    "handle": "ArtofSpecuycky",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 36,
-   "cn": 34,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "tig88411109",
@@ -293,10 +292,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 157,
-   "cn": 150,
-   "cn_new": 0
+   "new": 3,
+   "total": 160,
+   "cn": 153,
+   "cn_new": 3
   },
   {
    "handle": "xingpt",
