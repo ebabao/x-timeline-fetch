@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128778108425941466",
+  "time": "Fri Dec 04 09:07:06 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 美股盘前，明星科技股普跌，英伟达跌超4%，Anthropic跌超3%，存储芯片股集体走低，SK海力士跌超6%，闪迪跌超5%。",
+  "reply": 2,
+  "like": 7,
+  "rt": 0,
+  "view": 3290,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128778108425941466",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128757858330444006",
   "time": "Fri Dec 04 07:46:38 +0000 2026",
   "user": "fxtrader",
@@ -8118,23 +8133,6 @@
    "https://video.twimg.com/amplify_video/2117841814270943232/vid/avc1/1920x1080/nAL3kNCCIDJDuAMC.mp4?tag=16"
   ],
   "url": "https://x.com/fxtrader/status/2117876235032563980",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117864188295229616",
-  "time": "Wed Nov 04 06:19:05 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 彭博：中国通过国家队买入和回购行为来加强市场防御能力。周二9只ETF流入767亿元人民币，为有记录以来第二高（最高发生在4月8日美国关税打击）。\n\n报道引述观点认为，投资者依然不相信，仅靠股票回购就足以扭转市场的下跌趋势。",
-  "reply": 2,
-  "like": 26,
-  "rt": 4,
-  "view": 7214,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWQpknBaoAAObz_.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117864188295229616",
   "src": "fxtwitter-v2"
  }
 ]

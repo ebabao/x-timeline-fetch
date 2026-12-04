@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-04T08:58:38Z",
+ "ran_at": "2026-12-04T09:26:47Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -32,10 +32,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 487,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
@@ -51,7 +51,7 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 416,
+   "total": 417,
    "cn": 0,
    "cn_new": 0
   },
@@ -68,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 435,
-   "cn": 433,
-   "cn_new": 0
+   "new": 1,
+   "total": 436,
+   "cn": 434,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -167,8 +167,8 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 199,
+   "new": 1,
+   "total": 200,
    "cn": 175,
    "cn_new": 0
   },
@@ -184,7 +184,7 @@
   {
    "handle": "peng_hellen",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 66,
    "cn": 65,
@@ -238,20 +238,20 @@
   {
    "handle": "traders18",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 188,
-   "cn": 188,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 189,
+   "cn": 189,
+   "cn_new": 1
   },
   {
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 164,
-   "cn": 150,
-   "cn_new": 0
+   "new": 2,
+   "total": 166,
+   "cn": 152,
+   "cn_new": 2
   },
   {
    "handle": "octopusycc",
@@ -266,10 +266,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
+   "new": 0,
    "total": 174,
    "cn": 170,
-   "cn_new": 3
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
@@ -293,10 +293,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 150,
-   "cn": 143,
-   "cn_new": 0
+   "new": 2,
+   "total": 152,
+   "cn": 145,
+   "cn_new": 2
   },
   {
    "handle": "xingpt",
