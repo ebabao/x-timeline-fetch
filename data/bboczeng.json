@@ -1,5 +1,22 @@
 [
  {
+  "id": "2128772016807498077",
+  "time": "Fri Dec 04 08:42:54 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "这是怎么了，要对我进行集中捕捞了嘛\n\n🥲🥲🥲",
+  "reply": 3,
+  "like": 14,
+  "rt": 0,
+  "view": 1100,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYrq3VCakAANmxJ.jpg?name=orig"
+  ],
+  "url": "https://x.com/bboczeng/status/2128772016807498077",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128764625483436122",
   "time": "Fri Dec 04 08:13:31 +0000 2026",
   "user": "bboczeng",
@@ -7612,21 +7629,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2124922551747186701",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124918798700683669",
-  "time": "Mon Nov 23 17:31:35 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "今天到底是反转，还是反弹呢？\n\n考验各位老师的时候又到了",
-  "reply": 15,
-  "like": 16,
-  "rt": 0,
-  "view": 2436,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2124918798700683669",
   "src": "fxtwitter-v2"
  }
 ]
