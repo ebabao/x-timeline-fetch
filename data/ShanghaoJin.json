@@ -1,5 +1,35 @@
 [
  {
+  "id": "2128695435435159719",
+  "time": "Fri Dec 04 03:38:35 +0000 2026",
+  "user": "ShanghaoJin",
+  "name": "Herman Jin",
+  "text": "OAI ARR弱一些也不能完全归因在模型上，更不能说就是需求崩了\n\n一方面，ANT确实刷得太努力了；另一方面，也要看OAI资源在训练和推理配比\n\nOAI本身没有问题，真正可能引发得问题是软银：他是整个环节中最脆弱得一环",
+  "reply": 7,
+  "like": 30,
+  "rt": 0,
+  "view": 5180,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/ShanghaoJin/status/2128695435435159719",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2128639029298254300",
+  "time": "Thu Dec 03 23:54:27 +0000 2026",
+  "user": "tif39270095",
+  "name": "tif",
+  "text": "ANT 为了 AI chip hearing，不仅渲染 RSA 恐惧叙事，其员工的政治献金更覆盖了听证会上发言的 23 位参议员中的 19 位。\n\nBill 大概率会 pass。当一家 AI 公司拥有如此强大的政治影响力，行业竞争就不再只是技术与商业竞争，而是政治权力与资本的博弈。\n\n2027 注定不会平静。",
+  "reply": 0,
+  "like": 4,
+  "rt": 3,
+  "view": 764,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/tif39270095/status/2128639029298254300",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128580649510707254",
   "time": "Thu Dec 03 20:02:28 +0000 2026",
   "user": "ShanghaoJin",

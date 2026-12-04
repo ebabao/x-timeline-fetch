@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128695394620326321",
+  "time": "Fri Dec 04 03:38:25 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "https://x.com/i/article/2128693521159004160",
+  "reply": 1,
+  "like": 3,
+  "rt": 1,
+  "view": 4282,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128695394620326321",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128686323947184305",
   "time": "Fri Dec 04 03:02:23 +0000 2026",
   "user": "fxtrader",
@@ -8126,23 +8141,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117795671369744563",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117786602093400513",
-  "time": "Wed Nov 04 01:10:47 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "中国央行：为维护资本市场平稳运行，加力实施股票回购增持再贷款政策。11月4日起，下调股票回购增持再贷款利率0.25个百分点至1%。支持对象为21家全国性银行和5家系统重要性城商行，支持比例为100%，期限1年。\n向银行提供充足的再贷款额度保障。银行已报送股票回购增持再贷款额度申请超过2000亿元",
-  "reply": 0,
-  "like": 2,
-  "rt": 1,
-  "view": 1837,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWPjV3xa4AAbpW9.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117786602093400513",
   "src": "fxtwitter-v2"
  }
 ]
