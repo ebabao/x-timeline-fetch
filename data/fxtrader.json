@@ -1,5 +1,20 @@
 [
  {
+  "id": "2128757858330444006",
+  "time": "Fri Dec 04 07:46:38 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "消息称台积电将首次公开其1.4nm工艺的核心技术\n业内人士透露，台积电将在本月于旧金山举行的IEEE国际电子器件会议(IEDM) 2026上首次亮相其A14 CMOS NanoFlex Pro平台。1.4nm工艺的量产计划于2028年进行，台积电此次公布详细技术规格的时间比预期要早。据悉，此次发布的核心内容是面积缩小和效率提升。台积电称，其A14工艺将SRAM位单元面积缩小至0.017平方微米(μm²)以下，实现了全球最小的SRAM尺寸。与N2相比，A14工艺的速度提升了10%至15%，功耗降低了25%至30%，芯片密度提升了约20%。（ETNews）",
+  "reply": 1,
+  "like": 8,
+  "rt": 0,
+  "view": 2746,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2128757858330444006",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2128742406371922234",
   "time": "Fri Dec 04 06:45:14 +0000 2026",
   "user": "fxtrader",
@@ -8120,25 +8135,6 @@
    "https://pbs.twimg.com/media/HWQpknBaoAAObz_.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2117864188295229616",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117845033886117922",
-  "time": "Wed Nov 04 05:02:58 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "多家美国媒体预测，民主党夺回美国国会参众两院控制权，重新掌控国会。",
-  "reply": 2,
-  "like": 11,
-  "rt": 1,
-  "view": 4986,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWQYPYcaUAAO5Tm.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWQYrHvacAAmS_1.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWQY04qbMAAe3Da.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2117845033886117922",
   "src": "fxtwitter-v2"
  }
 ]
