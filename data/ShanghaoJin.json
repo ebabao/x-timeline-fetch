@@ -1,5 +1,22 @@
 [
  {
+  "id": "2129165970807935228",
+  "time": "Sat Dec 05 10:48:20 +0000 2026",
+  "user": "ShanghaoJin",
+  "name": "Herman Jin",
+  "text": "这是发布模型本身的训练算力\n\n但是，为了按时出一代 Claude，到底并行试了几套方案？哪些跑到了完整规模，最后发了几个、几个没炼成？\n\n得把试错、整代研发用了多少算力都算进去才有参考意义\n\n训练算力变少，还是喜欢搞监管我也不知道，自己财报好像不是你说的这样🤔",
+  "reply": 7,
+  "like": 21,
+  "rt": 2,
+  "view": 4776,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYxRKfCbQAA97mJ.jpg?name=orig"
+  ],
+  "url": "https://x.com/ShanghaoJin/status/2129165970807935228",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129024299831091438",
   "time": "Sat Dec 05 01:25:23 +0000 2026",
   "user": "ShanghaoJin",

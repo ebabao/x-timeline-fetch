@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-05T10:56:47Z",
+ "ran_at": "2026-12-05T11:27:54Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -14,10 +14,10 @@
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 468,
    "cn": 406,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -39,11 +39,12 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 235,
+   "cn": 207,
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -165,11 +166,11 @@
   {
    "handle": "ShanghaoJin",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 204,
-   "cn": 179,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 205,
+   "cn": 180,
+   "cn_new": 1
   },
   {
    "handle": "Balder13946731",
@@ -210,11 +211,11 @@
   {
    "handle": "bboczeng",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 6,
    "total": 500,
    "cn": 486,
-   "cn_new": 37
+   "cn_new": 6
   },
   {
    "handle": "darrencao2024",
@@ -238,10 +239,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 5,
-   "total": 209,
-   "cn": 209,
-   "cn_new": 5
+   "new": 1,
+   "total": 210,
+   "cn": 210,
+   "cn_new": 1
   },
   {
    "handle": "yijiangren",
