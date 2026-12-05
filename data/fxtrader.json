@@ -1,5 +1,22 @@
 [
  {
+  "id": "2129200580002521430",
+  "time": "Sat Dec 05 13:05:51 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 比特币抛售持续，逼近41000美元。",
+  "reply": 5,
+  "like": 19,
+  "rt": 1,
+  "view": 5191,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYxwVDIaUAEtnbc.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2129200580002521430",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129040394319261989",
   "time": "Sat Dec 05 02:29:20 +0000 2026",
   "user": "fxtrader",
@@ -8114,21 +8131,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2117997968771162198",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117955260128059892",
-  "time": "Wed Nov 04 12:20:58 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Meta拟通过首次欧元债券发行筹集至多90亿欧元。",
-  "reply": 3,
-  "like": 13,
-  "rt": 0,
-  "view": 14215,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2117955260128059892",
   "src": "fxtwitter-v2"
  }
 ]
