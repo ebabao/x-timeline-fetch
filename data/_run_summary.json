@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-05T22:21:15Z",
+ "ran_at": "2026-12-05T22:49:42Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -149,10 +149,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 173,
-   "cn": 170,
-   "cn_new": 0
+   "new": 2,
+   "total": 175,
+   "cn": 172,
+   "cn_new": 2
   },
   {
    "handle": "RichTerry123",
@@ -239,10 +239,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 213,
-   "cn": 213,
-   "cn_new": 0
+   "new": 1,
+   "total": 214,
+   "cn": 214,
+   "cn_new": 1
   },
   {
    "handle": "yijiangren",
@@ -301,7 +301,7 @@
   {
    "handle": "xingpt",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 111,
    "cn": 108,
