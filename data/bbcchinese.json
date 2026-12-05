@@ -1,5 +1,22 @@
 [
  {
+  "id": "2129053100342210814",
+  "time": "Sat Dec 05 03:19:49 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "【最新消息】据中国官方通讯社新华社报道，福建省一处高速公路隧道发生卡车起火事故，导致26人死亡。\n\n当地应急管理局在一份通报中称，事件发生在周六凌晨，一辆重型半挂牵引车在沈海高速吉坑隧道内起火，并产生大量浓烟。",
+  "reply": 0,
+  "like": 7,
+  "rt": 0,
+  "view": 1562,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYvqgjTXIAAtNVv.jpg?name=orig"
+  ],
+  "url": "https://x.com/bbcchinese/status/2129053100342210814",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129010388704305612",
   "time": "Sat Dec 05 00:30:06 +0000 2026",
   "user": "bbcchinese",
