@@ -1,5 +1,22 @@
 [
  {
+  "id": "2129067797925986731",
+  "time": "Sat Dec 05 04:18:13 +0000 2026",
+  "user": "Balder13946731",
+  "name": "Balder猫哥",
+  "text": "今天 OpenAI 营收的消息出来，半导体整体被砸得不轻，租卡这一层跌得更多：CRWV、NBIS 约 -11%，IREN 约 -10%。\n\n这几家是同一门生意，借钱买 GPU，签长约租给大客户。CoreWeave 和 OpenAI 的合同就有约 224 亿美元。英伟达卖卡的钱早就收到了，债还在租卡的公司身上。AI 应用端能不能把这笔钱赚回来，市场先拿资产负债表上压着 GPU 的公司定价。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 589,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HYv34Kca0AAYTt-.jpg?name=orig"
+  ],
+  "url": "https://x.com/Balder13946731/status/2129067797925986731",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129042342523101553",
   "time": "Sat Dec 05 02:37:04 +0000 2026",
   "user": "Balder13946731",
