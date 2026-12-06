@@ -1,5 +1,40 @@
 [
  {
+  "id": "2129602085872443887",
+  "time": "Sun Dec 06 15:41:18 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国司法部长布兰奇周日表示，司法部没有证据表明英伟达或CEO黄仁勋犯有任何罪行。\n\n“答案绝对是否定的。我们没有（证据）。”",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 777,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY3dbYMa0AEc0Le.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY3dp9CbkAAqa8C.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2129602085872443887",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129597727311003902",
+  "time": "Sun Dec 06 15:23:58 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普：美国利率太高了，美联储难辞其咎！根本不存在真正的通胀，只有通缩。由于美联储的政策，房地产市场已经“死亡”，其他行业也将步其后尘。我们需要的不是小幅降息，而是大幅降息，这样才能用赚来的钱来偿还债务，而不是让利息越滚越大。美联储必须迅速采取行动。时间至关重要！",
+  "reply": 3,
+  "like": 25,
+  "rt": 1,
+  "view": 5300,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY3ZrctbsAIqyYt.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2129597727311003902",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129570941458162082",
   "time": "Sun Dec 06 13:37:32 +0000 2026",
   "user": "fxtrader",
@@ -8105,38 +8140,6 @@
    "https://pbs.twimg.com/media/HWUzLwxaQAApR1b.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118155524340683250",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118148542678405575",
-  "time": "Thu Nov 05 01:09:00 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "在共和党中期选举失利后，众议院可能在下周就能投票决定弹劾美国国防部长赫格塞斯。\n\n共和党人认为，赫格塞斯发挥了重要作用，促使特朗普在没有退出计划的情况下攻击伊朗，同时也没有应对随之而来的政治后果的计划。",
-  "reply": 1,
-  "like": 7,
-  "rt": 0,
-  "view": 3449,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWUsIl3bYAAcOV_.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118148542678405575",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118141755652780036",
-  "time": "Thu Nov 05 00:42:02 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国KOSPI指数日内大跌3%。SK海力士跌近7%，三星电子跌4%。",
-  "reply": 2,
-  "like": 8,
-  "rt": 0,
-  "view": 5104,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2118141755652780036",
   "src": "fxtwitter-v2"
  }
 ]
