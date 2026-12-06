@@ -1,5 +1,35 @@
 [
  {
+  "id": "2129514696441245826",
+  "time": "Sun Dec 06 09:54:02 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "散户热议｜2026-12-06·午间\n\n数据时点：国内成功打开韭研公社首页，读到截稿前仍公开可见的标题和部分摘要，未逐一点进全部详情页；“异动”页为周末无交易日内容。海外本次通过公开页面和热帖JSON读到Reddit WallStreetBets热帖列表（标题、赞数与评论数），old.reddit仍返回403，不引用其评论区逐条发言。Stocktwits用公开API读取NVDA、BTC.X、SPY、ANT留言流，并读到平台情绪接口；时点约北京时间12月6日13:25（美东12月6日00:25，美股周末盘休）。截稿约北京时间12月6日13:40。\n\n国内：社区把FSD从“落地狂欢”改写成“前菜”，但主线仍是密码和华为链\n首页仍能看到《特斯拉FSD最大弹性标的-伯特利》，但新帖已经出现《特斯拉FSD入华只是前菜，L3落地才是主菜》，明确写到6.4万元买断仍是L2。与此同时，安全叙事没有降温：《加密货币岌岌可危，国防信息安全迫在眉睫》《加密货币暴跌！后量子密码PQC概念股持续引起关注》，以及《最新更新！周末舆情热度题材》把后量子密码、华为链和量子科技并列。昇腾纪要仍在讨论常山北明、拓维信息、华胜天成，特高压、光刻机回踩也在。社区转述CoinGlass称近24小时约52万人、接近38亿美元爆仓，此为社区引用，不是交易所原始统计。\n\n和券商口径相同的地方：都看到FSD落地不等于可以追高，都承认加密下跌仍在加固密码迁移叙事，也都把红利当成防守出口。不同的地方，是社区在常山北明已公告昇腾采购占比有限之后，仍把昇腾链条写成可挖的预期差；并把伯特利直接写成“最大弹性标的”。被忽略的风险：L2口碑翻车后，弹性故事更依赖后续L3和订单，而不是周一开盘的情绪接力；密码股连板后，亏钱效应可能比迁移时间表来得更快。\n\n海外：WallStreetBets热帖仍是英伟达和比特币，新出现23小时交易和微策略周末盯盘\n热帖列表置顶《Weekend Discussion Thread for the Weekend of December 5-6》（评论约1.66万），以及《Weekly Earnings Thread Dec 7 - Dec 11》。高赞帖包括《NVDA》梗图（约2.15万赞，早间约1.76万赞）、《BTC tanks -14% on the day, and is now officially underwater over the last 5 years》（约1.40万赞）、《Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls》《Nvidia Stock Plummets on Report It Is Delaying Its 10-Q》，以及《Bitcoin trades below $41,000, cut in half in one month from AI encryption fears》。新出现《US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks》《MSTR bagholders watching BTC this weekend》。另有高赞讨论帖称，《华尔街日报》所引OpenAI广告年化口径被指由单一促销日年化而来，此为社区讨论，未经本期核实。未能打开old.reddit评论列表，故不引用楼内逐条评论。\n\nStocktwits留言是单条发言。平台情绪接口今日可用：截至12月6日，NVDA看多65.19%、看空34.81%，较12月5日的65.10%几乎持平；BTC.X看多44.10%、看空55.90%，空头占比高于12月5日的54.27%；SPY看多52.29%；ANT看多49.67%、看空50.33%，接近打平。这些是平台当日情绪读数，不是投票统计的因果关系。价格弹回4.4万美元附近，比特币页的情绪却略更偏空。\n\nBTC页上，Liquidationstation写道一个月跌了约3.2万美元，Losing2Winning称年底前看到2万美元，也有人说43k附近加仓。NVDA页上，ysell直接点出NT 10-Q和内控重大缺陷，FaTKaT69提醒“周日晚上9点”（对应23小时交易启动），也有人讨论若周一继续下跌就换成2028年长期期权。SPY页上，有人把23小时交易拿来调侃，Traidn写道资金会逃向大宗商品、AI交易真正结束。ANT页继续分裂：有人质疑加密威胁叙事是在掩盖营收放缓，也有人提醒12月15日解禁或使流通盘扩大约21%，此为留言转述，未经本期核实。\n\n共同之处是：海外散户已经在给周一延长交易、微策略和比特币4.1万至4.4万美元定价；国内社区则把迁移订单、L3弹性和昇腾图谱写成可追的主线。不是同一件事。\n\n风险提示：抓取范围与限制已标明，不构成投资建议。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 204,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2129514696441245826",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129514341305339988",
+  "time": "Sun Dec 06 09:52:38 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "缓慢推仓，看一步走一步。如果是彻底上升就加码；如果真的破位，又要止损也只能跟随。这是量化交易不得不忍受的摩擦成本。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 28,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2129514341305339988",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129435621118910771",
   "time": "Sun Dec 06 04:39:49 +0000 2026",
   "user": "cnfinancewatch",
@@ -7664,40 +7694,6 @@
    "https://video.twimg.com/amplify_video/2123592996478455808/vid/avc1/1024x576/ixAuqVj9HGwwNW4x.mp4?tag=29"
   ],
   "url": "https://x.com/cnfinancewatch/status/2123593116309758075",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123591386050285837",
-  "time": "Fri Nov 20 01:36:55 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "AI链再平衡，国产替代走强\n\n在强美元的外部压制下，今日A股呈现“指数分化、个股普跌”：沪指微跌0.28%，科创50逆势上涨1.83%，市场成交额萎缩至1.31万亿元、续创年内新低，近4900只个股下跌。“地量”叠加普跌，反映买盘实质性缺失，存量博弈陷入困局。\n\n盘面的核心博弈发生在科技内部：美国出口管制新规反向利好国产替代，却打击境外算力依赖，存量资金在AI链条内“再平衡”，半导体、通信设备表现抗跌，算力租赁、IT服务则重挫。同时资金向家电、食品饮料等低估值板块收缩避险，有色则受强美元与金价大跌拖累。资金面的关键变化在ETF端：宽基ETF全天在午盘前与尾盘两次集中买入，力度明显强于前两日的尾盘单次脉冲，但托底只守住下沿、未能拉起指数，个股层面亦无资金承接——资金买的是指数，没有买成“赚钱效应”，这正是存量困局的注脚。\n\n“地量”往往意味着变盘临近，但右侧信号尚未出现。在套牢筹码未释放、增量资金未入场的环境中，资金只向有真实订单的硬件端集中，远期叙事的容错空间被压至极致——“地量”之后，拼的或许不是方向判断，而是谁能等到量能回归。",
-  "reply": 1,
-  "like": 0,
-  "rt": 0,
-  "view": 951,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/cnfinancewatch/status/2123591386050285837",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123590587832283159",
-  "time": "Fri Nov 20 01:33:45 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "标普500今天跌破了7月份的平台位置！\n\n我们核心的微盘股指数昨天也刚刚跌破7月份的成交密集区，目前政策底已经明确了，需要通过微盘股补跌到位，才能形成市场底和12月来年经济工作中释放出来的消息，引发的情绪底。\n\n513330恒生互联网周线，周线是我们定位投入资源最关键的风控点，昨天中金公司对于腾讯大幅度从666港元目标位置下调到470港元。\n\n就在开盘前中金也大幅度下调了阿里巴巴的目标价128港元。\n\n在低位大幅度下调这两家最重要权重公司，有利于利空的尽快出清，保持好心态，股价在低位重来都是利空为主，我们怕的是不确定，中金总算接近一年时间同时大幅调整了他们的目标价格。",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 1974,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXiCYVYboAAOmR4.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXiCYVjaQAAVK7G.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXiCYVWaIAAh5Ar.jpg?name=orig"
-  ],
-  "url": "https://x.com/cnfinancewatch/status/2123590587832283159",
   "src": "fxtwitter-v2"
  }
 ]
