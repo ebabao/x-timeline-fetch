@@ -1,5 +1,20 @@
 [
  {
+  "id": "2129502199575351724",
+  "time": "Sun Dec 06 09:04:23 +0000 2026",
+  "user": "wufantouzi",
+  "name": "wu fan",
+  "text": "确实如此",
+  "reply": 1,
+  "like": 0,
+  "rt": 0,
+  "view": 1792,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/wufantouzi/status/2129502199575351724",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129452763331649543",
   "time": "Sun Dec 06 05:47:56 +0000 2026",
   "user": "deepUniverse999",
@@ -106,6 +121,23 @@
    "https://pbs.twimg.com/media/HYzOINybkAA3FLu.jpg?name=orig"
   ],
   "url": "https://x.com/wufantouzi/status/2129303380996899154",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129292309267468382",
+  "time": "Sat Dec 05 19:10:21 +0000 2026",
+  "user": "0xmigox",
+  "name": "Migo",
+  "text": "Berkshire Hathaway fell 59% in 1974. 37% in 1987. 49% in 2000. 51% in 2009. Warren Buffett didn't sell a single share. Someone asked him how he stayed calm while losing half his money on paper.\n\nInvestor: \"What do you do when a stock you own falls 50%?\"\n\nBuffett: \"Nothing. If you can't handle that, you shouldn't own stocks.\"\n\nInvestor: \"Half your money, gone?\"\n\nBuffett: \"On paper, yes. It has happened to Berkshire more than once.\"\n\nInvestor: \"Was something broken in the business?\"\n\nBuffett: \"No. The business was fine. The price just stopped agreeing with the value for a while.\"\n\nInvestor: \"Most people would sell.\"\n\nBuffett: \"And that's exactly how they lose. The other mistake is worse: buying with borrowed money.\"\n\nInvestor: \"Why does debt matter so much?\"\n\nBuffett: \"Because when prices fall, the lender doesn't wait for you to be right. You get forced out at the bottom.\"\n\nInvestor: \"So when is the right time to buy?\"\n\nBuffett: \"Nobody knows where the bottom is. Nobody.\"\n\nInvestor: \"Then why invest at all?\"\n\nBuffett: \"Because I'm not thinking about next month. I'm thinking about the next 20 or 30 years.\"\n\nIn his 2017 letter he printed all 4 crashes in one table and called it the strongest argument he could make against ever owning stocks with borrowed money.\n\nThat doesn't mean you hold a bad company forever. If the business itself is getting worse, selling can be the right call.\n\nBut selling a good business only because the price dropped is the most expensive mistake in investing.\n\nThe hard part was never finding the bottom.\n\nIt's staying rational while your screen is red, and knowing whether what you own is still worth owning.",
+  "reply": 9,
+  "like": 218,
+  "rt": 36,
+  "view": 36202,
+  "lang": "en",
+  "media": [
+   "https://video.twimg.com/amplify_video/2129291864922603520/vid/avc1/640x360/iq_Viq0hJrrSFPfy.mp4?tag=29"
+  ],
+  "url": "https://x.com/0xmigox/status/2129292309267468382",
   "src": "fxtwitter-v2"
  },
  {
