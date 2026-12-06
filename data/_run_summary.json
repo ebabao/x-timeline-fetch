@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-06T21:42:31Z",
+ "ran_at": "2026-12-06T22:10:18Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -22,7 +22,7 @@
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 846,
    "cn": 843,
@@ -31,11 +31,11 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 0,
    "total": 500,
    "cn": 487,
-   "cn_new": 36
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
@@ -67,7 +67,7 @@
   {
    "handle": "bbcchinese",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 452,
    "cn": 450,
@@ -121,7 +121,7 @@
   {
    "handle": "TheMarketMemo",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 136,
    "cn": 127,
@@ -176,10 +176,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 261,
-   "cn": 256,
-   "cn_new": 0
+   "new": 1,
+   "total": 262,
+   "cn": 257,
+   "cn_new": 1
   },
   {
    "handle": "peng_hellen",
