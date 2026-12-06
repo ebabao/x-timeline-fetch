@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-06T01:44:03Z",
+ "ran_at": "2026-12-06T02:12:17Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -50,8 +50,8 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 424,
+   "new": 1,
+   "total": 425,
    "cn": 0,
    "cn_new": 0
   },
@@ -122,10 +122,10 @@
    "handle": "TheMarketMemo",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 134,
-   "cn": 125,
-   "cn_new": 0
+   "new": 1,
+   "total": 135,
+   "cn": 126,
+   "cn_new": 1
   },
   {
    "handle": "Kay2289123",
@@ -167,10 +167,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 208,
    "cn": 183,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -293,9 +293,9 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 166,
-   "cn": 157,
+   "new": 1,
+   "total": 167,
+   "cn": 158,
    "cn_new": 1
   },
   {
@@ -311,10 +311,10 @@
    "handle": "brantchinesefn",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 89,
-   "cn": 88,
-   "cn_new": 0
+   "new": 1,
+   "total": 90,
+   "cn": 89,
+   "cn_new": 1
   }
  ]
 }
