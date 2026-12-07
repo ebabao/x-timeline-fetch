@@ -1,5 +1,39 @@
 [
  {
+  "id": "2129859021322809620",
+  "time": "Mon Dec 07 08:42:16 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "港交所周一宣布，计划与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。新合约拟于2027年下半年推出。\n\n#观察 中国黄金市场、人民币国际化和香港离岸金融市场基础设施之间的一次重要连接。",
+  "reply": 1,
+  "like": 9,
+  "rt": 2,
+  "view": 3904,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY7He4kbIAAFsh1.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2129859021322809620",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129857973791216009",
+  "time": "Mon Dec 07 08:38:06 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 中国央行连续第25个月增持黄金，但增幅较上月减少。2026年11月末黄金储备增加64万盎司（约19.9吨）至7830万盎司（10月增加83万盎司），以美元计减少180亿美元。 \n\n11月末外汇储备环比减少210.47亿美元（10月增加49.27亿美元）至33841.31亿美元。",
+  "reply": 0,
+  "like": 5,
+  "rt": 0,
+  "view": 3625,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY7FaXobcAAgGmi.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2129857973791216009",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129822609756090379",
   "time": "Mon Dec 07 06:17:35 +0000 2026",
   "user": "fxtrader",
@@ -8110,38 +8144,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2118512903414567327",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118507147353117087",
-  "time": "Fri Nov 06 00:53:58 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "日本首相高市早苗：\n已注意到人工智能及芯片股出现大幅下跌，目前尚难断定此轮跌势是暂时的还是会持续下去。\n\n市场波动不仅影响到日本，也波及全球各国，因此正密切关注市场动向。\n\n我们将专注于通过提升日本具备竞争优势的领域，来出台强化经济的举措。",
-  "reply": 6,
-  "like": 26,
-  "rt": 0,
-  "view": 14509,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2118507147353117087",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118501474733064648",
-  "time": "Fri Nov 06 00:31:26 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 日韩股市周五跟随美股抛售，日经225指数跌超5%，较6月高点下跌20%，势将进入技术性熊市。\n\n韩国KOSPI指数跌破5000点，回吐1月以来涨幅，跌超8%，触发20分钟熔断。KOSDAQ跌超7%，触发5分钟熔断。",
-  "reply": 9,
-  "like": 31,
-  "rt": 0,
-  "view": 36353,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWZsUp4akAA6kZJ.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118501474733064648",
   "src": "fxtwitter-v2"
  }
 ]
