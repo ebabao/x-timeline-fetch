@@ -1,5 +1,20 @@
 [
  {
+  "id": "2129807329222922310",
+  "time": "Mon Dec 07 05:16:51 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "日本央行已告知日本政府计划下周将利率上调至1.5%。",
+  "reply": 1,
+  "like": 0,
+  "rt": 0,
+  "view": 1348,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2129807329222922310",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129784001892434055",
   "time": "Mon Dec 07 03:44:10 +0000 2026",
   "user": "cnfinancewatch",
@@ -7668,23 +7683,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2123881282740564380",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123880841227243830",
-  "time": "Fri Nov 20 20:47:07 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "50平均线和200平均线！\n\n标普到底要跌到哪一根？",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 300,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123813286458298369/vid/avc1/1960x1080/LtWZze5N0z7ujynY.mp4?tag=16"
-  ],
-  "url": "https://x.com/cnfinancewatch/status/2123880841227243830",
   "src": "fxtwitter-v2"
  }
 ]
