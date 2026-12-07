@@ -1,28 +1,27 @@
 {
- "ran_at": "2026-12-07T02:40:31Z",
+ "ran_at": "2026-12-07T03:12:39Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 7,
    "total": 500,
    "cn": 485,
-   "cn_new": 2
+   "cn_new": 7
   },
   {
    "handle": "dmjk001",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 477,
-   "cn": 415,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 846,
    "cn": 843,
@@ -31,11 +30,11 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 0,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 487,
-   "cn_new": 0
+   "cn_new": 36
   },
   {
    "handle": "CrushTheShorts",
@@ -51,7 +50,7 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 428,
+   "total": 429,
    "cn": 0,
    "cn_new": 0
   },
@@ -59,10 +58,10 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 252,
-   "cn": 252,
-   "cn_new": 0
+   "new": 1,
+   "total": 253,
+   "cn": 253,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
@@ -95,7 +94,7 @@
    "handle": "TJ_Research",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 113,
    "cn": 103,
    "cn_new": 0
@@ -104,15 +103,15 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 167,
-   "cn": 165,
-   "cn_new": 0
+   "new": 1,
+   "total": 168,
+   "cn": 166,
+   "cn_new": 1
   },
   {
    "handle": "tychozzz",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 82,
    "cn": 80,
@@ -176,10 +175,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 266,
-   "cn": 260,
-   "cn_new": 1
+   "new": 2,
+   "total": 268,
+   "cn": 262,
+   "cn_new": 2
   },
   {
    "handle": "peng_hellen",
@@ -212,19 +211,19 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
-   "cn": 483,
+   "cn": 482,
    "cn_new": 0
   },
   {
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 182,
-   "cn": 170,
-   "cn_new": 2
+   "new": 1,
+   "total": 183,
+   "cn": 171,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
@@ -246,12 +245,11 @@
   },
   {
    "handle": "yijiangren",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 190,
-   "cn": 173,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "octopusycc",
@@ -274,7 +272,7 @@
   {
    "handle": "SupFin",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 119,
    "cn": 108,
@@ -283,7 +281,7 @@
   {
    "handle": "LeoYuen13",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 69,
    "cn": 69,

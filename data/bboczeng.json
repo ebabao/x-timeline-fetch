@@ -1,5 +1,20 @@
 [
  {
+  "id": "2129774264358506828",
+  "time": "Mon Dec 07 03:05:28 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "I understand you need his Vera Rubin chips but he is going down and possibly going to jail\n\nNo one stands above the law, not you, not Superman, not anyone with superior capacity \n\nHe is only meaningful to you, not to us, the average people living in US",
+  "reply": 2,
+  "like": 1,
+  "rt": 0,
+  "view": 339,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2129774264358506828",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129665194163048601",
   "time": "Sun Dec 06 19:52:04 +0000 2026",
   "user": "bboczeng",
@@ -7609,21 +7624,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2125692736565350411",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125692499964678279",
-  "time": "Wed Nov 25 20:46:00 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "Anthropic 称，在将其 Messages API 从 Python 迁移到 Rust 之后，每个请求的 CPU 使用量下降了约 70%，内存使用量下降了 80% 以上，而迁移中大部分代码由 Claude 编写。\n\n据 Anthropic 工程博客的一篇文章介绍，首个 token 的响应时间中位数也缩短了约 20%。整个切换过程中，服务始终保持在线。",
-  "reply": 2,
-  "like": 20,
-  "rt": 0,
-  "view": 4152,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2125692499964678279",
   "src": "fxtwitter-v2"
  }
 ]
