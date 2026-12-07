@@ -1,5 +1,20 @@
 [
  {
+  "id": "2129881373129502944",
+  "time": "Mon Dec 07 10:11:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "中共中央决定：张国清同志兼任上海市委委员、常委、书记。（新华社）",
+  "reply": 3,
+  "like": 23,
+  "rt": 3,
+  "view": 7949,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2129881373129502944",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129859021322809620",
   "time": "Mon Dec 07 08:42:16 +0000 2026",
   "user": "fxtrader",
@@ -8129,21 +8144,6 @@
    "https://pbs.twimg.com/media/HWZ7SJ0aEAE9Y9f.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118516548117938603",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118512903414567327",
-  "time": "Fri Nov 06 01:16:50 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 台湾加权指数跌9%，较10月6日高点累计下跌逾20%，势将进入技术性熊市。\n台积电跌9.8%。",
-  "reply": 4,
-  "like": 19,
-  "rt": 1,
-  "view": 8566,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2118512903414567327",
   "src": "fxtwitter-v2"
  }
 ]
