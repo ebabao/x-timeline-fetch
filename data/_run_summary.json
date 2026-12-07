@@ -1,23 +1,23 @@
 {
- "ran_at": "2026-12-07T15:20:02Z",
+ "ran_at": "2026-12-07T15:48:21Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 500,
    "cn": 485,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 483,
    "cn": 421,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -50,7 +50,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 439,
    "cn": 0,
    "cn_new": 0
@@ -86,10 +86,10 @@
    "handle": "artinmemes",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 90,
    "cn": 90,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "TJ_Research",
@@ -104,10 +104,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 172,
    "cn": 170,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
@@ -149,10 +149,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 201,
-   "cn": 197,
-   "cn_new": 0
+   "new": 1,
+   "total": 202,
+   "cn": 198,
+   "cn_new": 1
   },
   {
    "handle": "RichTerry123",
@@ -177,8 +177,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 2,
-   "total": 276,
-   "cn": 270,
+   "total": 278,
+   "cn": 272,
    "cn_new": 2
   },
   {
@@ -212,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 2,
    "total": 500,
    "cn": 482,
-   "cn_new": 0
+   "cn_new": 2
   },
   {
    "handle": "darrencao2024",
@@ -248,10 +248,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 201,
-   "cn": 183,
-   "cn_new": 0
+   "new": 1,
+   "total": 202,
+   "cn": 184,
+   "cn_new": 1
   },
   {
    "handle": "octopusycc",
@@ -266,8 +266,8 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 189,
+   "new": 1,
+   "total": 190,
    "cn": 184,
    "cn_new": 0
   },
