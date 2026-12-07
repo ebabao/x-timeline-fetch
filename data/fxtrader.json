@@ -1,5 +1,20 @@
 [
  {
+  "id": "2129906474881323429",
+  "time": "Mon Dec 07 11:50:50 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特斯拉美股盘前下挫，跌超11%。\n有报道称，特斯拉已终止与SPACEX有关两家公司合并的谈判。\n$SPCX",
+  "reply": 3,
+  "like": 15,
+  "rt": 0,
+  "view": 6517,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2129906474881323429",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129899070076699122",
   "time": "Mon Dec 07 11:21:24 +0000 2026",
   "user": "fxtrader",
@@ -8125,23 +8140,6 @@
    "https://pbs.twimg.com/media/HWaM_PSbsAESz4O.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118540274817532090",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118526918815522891",
-  "time": "Fri Nov 06 02:12:32 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普回应周四美股大跌，称这是受到了中期选举结果的影响。\n特朗普称美股遭遇史上表现最差的交易日之一，民众的 401 (k) 退休金账户资金出现缩水，股市下跌责任不在共和党，而是在民主党。呼吁民众放心，美国很快会比以往更加强大。",
-  "reply": 10,
-  "like": 36,
-  "rt": 3,
-  "view": 10112,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWaEM3ubEAEzb6w.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118526918815522891",
   "src": "fxtwitter-v2"
  }
 ]
