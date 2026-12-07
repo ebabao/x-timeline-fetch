@@ -1,5 +1,22 @@
 [
  {
+  "id": "2129741927746867373",
+  "time": "Mon Dec 07 00:56:58 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一组研究人员表示，他们利用AI，突破了人类操作重型机械的能力极限，并提升工作效率。\n\n瑞士苏黎世联邦理工学院（ETH Zurich）机器人系统实验室的研究团队声称，他们成功将强化学习（RL）技术应用于一台五吨重的装载机，使这台机器完成各种特技动作。\n\n根据近日发表的一项研究，这项技术让机器的表现超越了人类操作员所能达到的水平。此前，只有少数人类操作员曾在正式的世界纪录挑战中，成功展示过这些特技动作。",
+  "reply": 1,
+  "like": 6,
+  "rt": 1,
+  "view": 1927,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2129741721374433281/vid/avc1/608x1080/pWwpvlVROFaO47Is.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2129741927746867373",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129496773395685638",
   "time": "Sun Dec 06 08:42:49 +0000 2026",
   "user": "bbcchinese",
