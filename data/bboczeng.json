@@ -1,5 +1,50 @@
 [
  {
+  "id": "2129816455105696111",
+  "time": "Mon Dec 07 05:53:07 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "美国选民居然会被这样的说辞pua，看来美国也是缺乏9年制义务教育了。。。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 412,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2129816455105696111",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129815690156871727",
+  "time": "Mon Dec 07 05:50:05 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "某些企业家威胁美国人说，只要加税我就离开美国\n\n其实我觉得不用等加税，今天就赶紧离开吧\n\n看看到底是美国离不开你，还是你离不开美国？\n\n马斯克先生？\n\n没有美国的法律，劳动力和人才\n\n你这些企业办的起个几把\n\n索马里税收最低，你怎么不去索马里创业？\n\n😅😅😅",
+  "reply": 3,
+  "like": 5,
+  "rt": 0,
+  "view": 1034,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2129815690156871727",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129814699172823482",
+  "time": "Mon Dec 07 05:46:08 +0000 2026",
+  "user": "bboczeng",
+  "name": "勃勃OC",
+  "text": "你没分清楚DOJ的位置\n\n我周末会发文章专门解释一下\n\nDOJ本质就是特朗普的白手套\n\n之前商务部调查Alice Hwang，就是DOJ强行介入，终止调查\n\n导致新加坡方面调查失败的\n\n他当然说黄仁勋没问题\n\n这有什么难理解的\n\n看起来，黄仁勋马上就要再次下台了\n\n😅😅😅",
+  "reply": 3,
+  "like": 4,
+  "rt": 0,
+  "view": 1072,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bboczeng/status/2129814699172823482",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129812421988761755",
   "time": "Mon Dec 07 05:37:06 +0000 2026",
   "user": "bboczeng",
@@ -7573,53 +7618,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bboczeng/status/2125824339291578726",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125823736070992129",
-  "time": "Thu Nov 26 05:27:29 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "原来让AI能力大爆发，传的神乎其神的Reinforcement Learning\n\n是这么做的\n\n一个真正的训练集群，背后有多个推理集群产生每一个可能的路径，然后每个路径再去数量更庞大的Sandbox里跑环境，\n\n从环境中得到反馈，优胜劣汰，获得奖励，\n\n最后再把奖励反向传播到训练集群中去完成训练\n\n大家看明白了吗？\n\n如果你还打算继续买硬件股，这个过程却不看懂的话\n\n那你的硬件确实是白买了\n\n也成了热衷于香港“高盛”内幕消息的韭菜和听床师\n\n请各位逐渐提高自己的水平，拔高推特投资KOL的门槛\n\n谢谢",
-  "reply": 1,
-  "like": 8,
-  "rt": 0,
-  "view": 979,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HYBwPOqaEAAfHRH.jpg?name=orig"
-  ],
-  "url": "https://x.com/bboczeng/status/2125823736070992129",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125821877251928094",
-  "time": "Thu Nov 26 05:20:06 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "感觉大家现在都在等这个行业最大利空：CSP Capex下调，产能过剩，价格崩盘，并由此确认半导体周期结束\n\n一旦确认，或许反而可以长期建仓了\n\n当然我是不鼓励大家买个股的。在这个阶段，手痒就去买VOO\n\n这是你30年后还能体面生活，安全养老的唯一方法\n\n谢谢大家",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 7,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2125821877251928094",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125821859224809780",
-  "time": "Thu Nov 26 05:20:01 +0000 2026",
-  "user": "bboczeng",
-  "name": "勃勃OC",
-  "text": "感觉大家现在都在等这个行业最大利空：CSP Capex下调，产能过剩，价格崩盘，并由此确认半导体周期结束\n\n一旦确认，或许反而可以长期建仓了\n\n当然我是不鼓励大家买个股的。在这个阶段，手痒就去买VOO\n\n这是你30年后还能体面生活，安全养老的唯一方法\n\n谢谢大家",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 141,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bboczeng/status/2125821859224809780",
   "src": "fxtwitter-v2"
  }
 ]
