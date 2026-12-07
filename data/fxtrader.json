@@ -1,5 +1,20 @@
 [
  {
+  "id": "2129753276606562525",
+  "time": "Mon Dec 07 01:42:04 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 受美国国家安全局NSA拟对AI涉密码学工作实施限制的消息影响，A股量子科技概念股低开。",
+  "reply": 2,
+  "like": 6,
+  "rt": 0,
+  "view": 3772,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2129753276606562525",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129750684581138898",
   "time": "Mon Dec 07 01:31:46 +0000 2026",
   "user": "fxtrader",
@@ -8123,21 +8138,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2118189702486639016",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118189098179633178",
-  "time": "Thu Nov 05 03:50:09 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#X热点信息核查 最近在X上涌现出这类编造的恐慌营销故事帖，推广自己的AI工具，套路大致相同。\n\nClaude Code在iPhone上只是远程客户端，没法像视频里那样实时监控USB数据传输、在手机屏幕上滚动终端日志、直接dump出所有文件。视频是演的和后期做的，充电宝拆解照片是AI生成的，而且和视频里的对不上。",
-  "reply": 12,
-  "like": 61,
-  "rt": 3,
-  "view": 14762,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2118189098179633178",
   "src": "fxtwitter-v2"
  }
 ]
