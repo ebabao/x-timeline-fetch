@@ -1,5 +1,40 @@
 [
  {
+  "id": "2129747886686785580",
+  "time": "Mon Dec 07 01:20:39 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "长鑫存储HBM3E量产，是12月3号的研报",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 969,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY5iV5BaUAAw9N0.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY5iaPEbQAABpd6.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2129747886686785580",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2129747223940599978",
+  "time": "Mon Dec 07 01:18:01 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "長鑫HBM3E量產 良率40％\n摩根士丹利最新報告指出，中國記憶體晶片大廠長鑫存儲於11月開始，量產高頻寬記憶體HBM3E，初期良率約40％，優於市場先前預期的20％至30％。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1081,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY5hvTTbwAAluHa.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2129747223940599978",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129732108860133887",
   "time": "Mon Dec 07 00:17:57 +0000 2026",
   "user": "dmjk001",
