@@ -1,5 +1,22 @@
 [
  {
+  "id": "2129834480450052133",
+  "time": "Mon Dec 07 07:04:45 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国东南部福建省的一条高速公路隧道周六凌晨发生火灾，造成26人死亡。\n\n据中国媒体报导，当时一辆半挂货车在隧道内轮胎起火，货车司机随即驾驶车头先行撤离，将燃烧中的挂车留在隧道内，导致后方车辆在浓烟中受困。",
+  "reply": 3,
+  "like": 14,
+  "rt": 2,
+  "view": 5612,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2129834134914924544/vid/avc1/1080x1920/EWiIrgP2w1aj6B_q.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2129834480450052133",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129821673859727804",
   "time": "Mon Dec 07 06:13:51 +0000 2026",
   "user": "bbcchinese",
