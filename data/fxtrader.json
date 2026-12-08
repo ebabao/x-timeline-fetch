@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130143451882893334",
+  "time": "Tue Dec 08 03:32:29 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "开源情报社区发现一架隶属于美国司法部、注册号为N874TW的波音757-223飞机，执行了一趟飞往俄罗斯莫斯科的飞行，后返回英国伦敦。可能意味着移交被拘留者、交换囚犯，或是运送官员进行秘密会谈。",
+  "reply": 0,
+  "like": 5,
+  "rt": 0,
+  "view": 1208,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY5ZRk-W0AAzc6w.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130143451882893334",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130115004619976758",
   "time": "Tue Dec 08 01:39:27 +0000 2026",
   "user": "fxtrader",
@@ -8121,24 +8138,6 @@
    "https://pbs.twimg.com/media/HWb2gVja0AA_tQM.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118653272328434164",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118621067266912310",
-  "time": "Fri Nov 06 08:26:39 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Cloudflare的CEO Matthew Prince在电话会议上表示，过去几周报告的新安全漏洞数量让人担忧。在不到14天的时间里，就公布了史上最严重的6个互联网安全漏洞。最坏的情况也并未过去。\n\n他预计，严重网络安全威胁，尤其是由AI加速发现的软件漏洞，将持续出现，预计至少持续约两年。\n\n#观察 多个安全研究人员和厂商在2025–2026年都公开表示，AI正在加速漏洞发现与利用，未来1至3年会是一段风险高发的时期。",
-  "reply": 2,
-  "like": 9,
-  "rt": 2,
-  "view": 10942,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWbZR6wasAAE4iY.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWbZn6bbsAAKXVM.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118621067266912310",
   "src": "fxtwitter-v2"
  }
 ]
