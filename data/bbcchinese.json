@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130256074116899101",
+  "time": "Tue Dec 08 11:00:00 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "土耳其科贾埃利省一处人行道突然塌陷，三人跌入一个深约4米的天坑。\n\n三人获当地民众及救援队伍救出后，被送往医院治疗，所幸仅受轻伤。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1563,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2130227279603351552/vid/avc1/1080x1920/i0G41aLeQunyIpJY.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2130256074116899101",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130240988421451825",
   "time": "Tue Dec 08 10:00:04 +0000 2026",
   "user": "bbcchinese",
