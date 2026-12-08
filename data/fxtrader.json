@@ -1,5 +1,57 @@
 [
  {
+  "id": "2130102016966004977",
+  "time": "Tue Dec 08 00:47:50 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达股东Rob Jennis以Jennis Trust受托人身份，在特拉华州衡平法院提起股东衍生诉讼，起诉黄仁勋与英伟达董事会，指控董事会在独立调查尚未结束时恢复黄仁勋的CEO职务，未能履行董事的独立判断和监督责任。\n\n诉状指，第一，黄仁勋没有按照公司行为准则披露与Alice Huang的关系，也没有在可能存在利益冲突的商业决策中回避；第二，董事会曾以黄仁勋缺乏坦诚为理由接受辞职，但仅仅11天后便恢复其职务，期间并未完成独立调查；第三，董事会受到特朗普政府的政治压力。英伟达11名董事中，至少半数无法独立于黄仁勋作出判断。\n\n诉状要求判定黄仁勋和董事违反受信责任、要求被告赔偿英伟达因此遭受的损失；要求黄仁勋赔偿公司因其缺乏坦诚而产生的部分诉讼及调查费用、追回黄仁勋在违反受信责任期间获得的薪酬及其他利益。要求完成独立调查，并建立独立的董事会出口管制监督机制。\n\n原告还特别提出，董事会此前批准的约2900亿美元股票回购计划可能涉及损失：原告认为，在黄仁勋隐瞒相关关系期间，英伟达股价受到不实信息影响，公司可能以被高估的价格回购股票。",
+  "reply": 1,
+  "like": 7,
+  "rt": 0,
+  "view": 4570,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY-jLHEbwAAenU0.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130102016966004977",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130099427868344721",
+  "time": "Tue Dec 08 00:37:33 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达法务总顾问Teter：因担忧芯片最终流向不明，英伟达曾叫停超微电脑的多笔销售交易。英伟达会追踪通过服务器制造商购买芯片的最终客户，正是通过这一机制，公司得以拦截部分超微电脑的潜在交易。",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 2646,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY-hurBbsAALm9s.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY-iIefawAArGg9.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130099427868344721",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130098357020569799",
+  "time": "Tue Dec 08 00:33:18 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "英伟达法务总顾问Teter：知悉CEO黄仁勋与医疗健康业务副总裁Kimberly Powell有过婚外情。",
+  "reply": 3,
+  "like": 12,
+  "rt": 0,
+  "view": 6176,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY-hEHEbAAArckU.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130098357020569799",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2129969162051318270",
   "time": "Mon Dec 07 15:59:55 +0000 2026",
   "user": "fxtrader",
@@ -8087,57 +8139,6 @@
    "https://pbs.twimg.com/media/HWbR4IHbIAA9v6K.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118611510419456269",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118605852278161891",
-  "time": "Fri Nov 06 07:26:11 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "路透社引述知情人士报道，尽管中国大陆未批准大规模进口，英伟达约有60万块先进AI芯片目前存放在香港，等待运往内地。\n\n三位知情人士表示，中国近几个月已允许部分芯片入境。几家中国大型互联网公司各获得了约1万块H200芯片。少量芯片已通过中间商和间接渠道运入。\n\n知情人士称，北京方面尚未批准大规模进口至中国内地。",
-  "reply": 20,
-  "like": 50,
-  "rt": 2,
-  "view": 24039,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWbMyUfa0AAcinx.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118605852278161891",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118555290446725253",
-  "time": "Fri Nov 06 04:05:16 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "彭博社旗下的经济研究团队认为，在中期选举翻蓝的背景在，如果美国放缓AI发展速度，“中国可能会面临严重的经济压力”，理由是“疲软的美国需求可能会导致支撑中国出口的辅助性AI组件的过剩，从而削弱以AI为主导的增长模式”。",
-  "reply": 61,
-  "like": 195,
-  "rt": 17,
-  "view": 63986,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWadiKMakAIqpTj.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118555290446725253",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118541653594312976",
-  "time": "Fri Nov 06 03:11:05 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "根据韩国政府声明称，放宽保证金规定三个月。\n韩国财长表示，股市对外部因素反应过度，鉴于经济基本面强劲，有必要警惕过度的恐慌情绪。将采取主动应对措施，防止市场恐慌情绪进一步加剧。以最高级别的戒备态度密切监测股票市场。\n\n#行情 韩国KOSPI指数跌幅从8%收窄至3.5%。",
-  "reply": 0,
-  "like": 3,
-  "rt": 0,
-  "view": 2553,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWaSY2mbwAAzllS.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118541653594312976",
   "src": "fxtwitter-v2"
  }
 ]
