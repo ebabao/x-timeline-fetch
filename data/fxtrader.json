@@ -1,5 +1,23 @@
 [
  {
+  "id": "2130156333769076769",
+  "time": "Tue Dec 08 04:23:41 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 海关数据显示，11月份，中国进出口4.99万亿元，增长27.8%。其中，出口2.89万亿元，增长23.4%；进口2.1万亿元，增长34.3%，连续8个月保持两位数增长。\n按美元计，11月出口同比增30.2%（预期增30%）；进口同比增41.8%（预期增40%）。贸易顺差1175.4亿美元，预期1219亿美元，前值1052.8亿美元。",
+  "reply": 3,
+  "like": 4,
+  "rt": 0,
+  "view": 2506,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY_UbCiasAA9w9C.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY_UvW6bEAAI4y1.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130156333769076769",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130143451882893334",
   "time": "Tue Dec 08 03:32:29 +0000 2026",
   "user": "fxtrader",
@@ -8121,23 +8139,6 @@
    "https://pbs.twimg.com/media/HWcKLT5a4AAroXU.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118673698131755131",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118653272328434164",
-  "time": "Fri Nov 06 10:34:37 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "民主党可能调查苹果、Meta、甲骨文及马斯克旗下公司\n据Politico报道，智库Groundwork Collaborative向美国国会关键办公室提交一份长达181页的备忘录，该智库由参议员伊丽莎白沃伦前助手林赛·欧文斯领头。文件主张，民主党应利用选举胜利的契机，对大型企业展开积极调查。\n\n备忘录罗列约100家企业，作为民主党掌控国会后，国会监督调查的重点潜在对象，覆盖医疗、能源、零售、食品、保险、科技多个行业。备忘录包含十余家可能得到特朗普政府优待的企业，包括苹果、亚马逊、甲骨文以及与特朗普高度关联的Truth Social母公司Trump Media、特朗普与其子创立的加密货币企业World Liberty Financial等。",
-  "reply": 8,
-  "like": 27,
-  "rt": 2,
-  "view": 9705,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWb2gVja0AA_tQM.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118653272328434164",
   "src": "fxtwitter-v2"
  }
 ]
