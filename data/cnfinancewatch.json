@@ -1,5 +1,20 @@
 [
  {
+  "id": "2130186649103651225",
+  "time": "Tue Dec 08 06:24:08 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "这个跟踪挺好，",
+  "reply": 2,
+  "like": 2,
+  "rt": 0,
+  "view": 1037,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2130186649103651225",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130165428903428529",
   "time": "Tue Dec 08 04:59:49 +0000 2026",
   "user": "cnfinancewatch",
@@ -7680,23 +7695,6 @@
    "https://pbs.twimg.com/media/HXuE1-ua8AAEkqO.jpg?name=orig"
   ],
   "url": "https://x.com/cnfinancewatch/status/2124440243835388100",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124372369485762704",
-  "time": "Sun Nov 22 05:20:16 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "张朝阳被北京市证监局下了警示函。\n\n违规原因：没有证券投顾资质，在直播里点评股市。",
-  "reply": 3,
-  "like": 1,
-  "rt": 0,
-  "view": 1209,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXtJaGkbUAApVqb.jpg?name=orig"
-  ],
-  "url": "https://x.com/cnfinancewatch/status/2124372369485762704",
   "src": "fxtwitter-v2"
  }
 ]

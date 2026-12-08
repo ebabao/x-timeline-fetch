@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130185013425787083",
+  "time": "Tue Dec 08 06:17:38 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Semafor：英伟达部分董事会成员对赶在监管期限前提交公司延迟的季度申报文件持谨慎态度，这些成员倾向用更多时间，彻底解决围绕公司财务报告和内部控制的一系列质疑。\n\n知情人士透露，英伟达的财务团队仍在加紧完成申报工作，目前预计将于周三（12月9日，宽限期最后一天）最终定稿。\n\n美国上市公司只能申请一次5天的季度报告延期，逾期提交将违反SEC规定，可能会面临融资和股票回购方面的限制，有可能影响到英伟达9月份宣布的额外1500亿美元股票回购计划。",
+  "reply": 0,
+  "like": 4,
+  "rt": 1,
+  "view": 3858,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY_u-2ZaIAAvPJw.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130185013425787083",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130175131876213133",
   "time": "Tue Dec 08 05:38:22 +0000 2026",
   "user": "fxtrader",
@@ -8120,23 +8137,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2118700781507579967",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118700230514511982",
-  "time": "Fri Nov 06 13:41:13 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "10月非农就业数据大超预期，新增就业16.5万人，高于7万人的市场预期。10月失业率降至4.1%，好于4.2%的市场预期。\n\n市场加大美联储的加息押注，现货黄金价格跌超1%，美国国债收益率拉升。",
-  "reply": 10,
-  "like": 22,
-  "rt": 3,
-  "view": 15577,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWchSwBbUAAHjCG.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118700230514511982",
   "src": "fxtwitter-v2"
  }
 ]
