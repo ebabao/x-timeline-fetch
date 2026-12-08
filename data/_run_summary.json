@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-08T08:41:54Z",
+ "ran_at": "2026-12-08T09:13:17Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 485,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "dmjk001",
@@ -32,10 +32,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 487,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
@@ -51,7 +51,7 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 449,
+   "total": 450,
    "cn": 0,
    "cn_new": 0
   },
@@ -68,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 469,
-   "cn": 467,
-   "cn_new": 0
+   "new": 1,
+   "total": 470,
+   "cn": 468,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -149,15 +149,15 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 204,
-   "cn": 200,
-   "cn_new": 0
+   "new": 1,
+   "total": 205,
+   "cn": 201,
+   "cn_new": 1
   },
   {
    "handle": "RichTerry123",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 80,
    "cn": 64,
@@ -166,16 +166,16 @@
   {
    "handle": "ShanghaoJin",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 214,
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 215,
    "cn": 187,
    "cn_new": 0
   },
   {
    "handle": "Balder13946731",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 286,
    "cn": 280,
@@ -212,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 7,
    "total": 500,
    "cn": 485,
-   "cn_new": 1
+   "cn_new": 7
   },
   {
    "handle": "darrencao2024",
@@ -248,10 +248,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 208,
    "cn": 189,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "octopusycc",
