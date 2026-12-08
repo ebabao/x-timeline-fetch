@@ -1,5 +1,25 @@
 [
  {
+  "id": "2130203705362530589",
+  "time": "Tue Dec 08 07:31:55 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "这可能是最贴近现实的美国AI消费者用户画像。哈佛团队翻了1.74亿美国人的1140亿笔银行卡交易后发现，花钱订阅AI的人只有2.9%，而且一年后一大半都选择了退订。论文追踪了四家主要AI公司的付费订阅，分别是OpenAI（ChatGPT）、Anthropic（Claude）、Google（Gemini）和xAI（Grok）（数据覆盖2021年1月到2026年4月）。数据显示，2.9%的美国消费者至少为其中一家付费，其中OpenAI占2.4%，Anthropic只有0.5%。几乎所有付费用户都只买每月30美元以内的基础版。\n\n论文发现，AI产品的付费用户留存率相当低。首次付费12个月后，OpenAI还剩约45%，Anthropic约30%，主要几家在20%到45%之间；同一数据里，Netflix和Spotify的年留存率在70%左右，反映AI订阅忠诚度相当低，与影音娱乐订阅存在非常大的差异。\n\n此外，AI模型之间的替代性正在增强，订阅多家AI产品的人在减少。2024年6月，约45%的Claude付费用户同时也为OpenAI付费，到2026年4月降到不足30%。每次OpenAI或Anthropic发布更强的新模型，上个月只付钱给对手的用户转投过来的比例会提高约25%。论文估算的平均自身价格弹性约为-4.6，意思是消费者对价格非常敏感；喜欢ChatGPT的人和喜欢Claude的人，偏好相关性高达0.89。按模型估算，各家的加价率在19%到59%之间，也就是收入的41%到81%要用来覆盖运行模型的边际成本，这还没算研发和固定开支。\n\n除非某家模型的质量能拉开别人追不上的差距，否则越来越相似的AI服务会压住各家的定价权，得益更多的还是消费者。\n\n#观察 如果消费端订阅留存低、价格弹性高，AI企业难以依靠涨价提高利润率，C端收入的护城河估值逻辑会受挑战，竞争会更多转向模型质量、企业客户和成本控制。这是中长期的基本面问题",
+  "reply": 2,
+  "like": 5,
+  "rt": 0,
+  "view": 1345,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HY__B67b0AA86Ih.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY__McbakAA4OPq.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY__R5lagAA9ICb.jpg?name=orig",
+   "https://pbs.twimg.com/media/HY__XkYaQAAqnN-.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130203705362530589",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130185013425787083",
   "time": "Tue Dec 08 06:17:38 +0000 2026",
   "user": "fxtrader",
@@ -8122,21 +8142,6 @@
    "https://pbs.twimg.com/media/HWcjUw6bsAA5flA.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118701177743479060",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118700781507579967",
-  "time": "Fri Nov 06 13:43:24 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "10月非农就业数据依然远超华尔街预期。\nhttps://x.com/zerohedge/status/2118700399863476392",
-  "reply": 0,
-  "like": 1,
-  "rt": 1,
-  "view": 2291,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2118700781507579967",
   "src": "fxtwitter-v2"
  }
 ]
