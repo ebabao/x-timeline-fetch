@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130115004619976758",
+  "time": "Tue Dec 08 01:39:27 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普表示，古巴正在与美国进行谈判，该国很可能迎来重大变化。未来两年内可能发生积极变化，甚至有可能提前实现。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 475,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2130103916268273664/vid/avc1/1280x720/MDYOvH0mAw89OUyy.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2130115004619976758",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130102016966004977",
   "time": "Tue Dec 08 00:47:50 +0000 2026",
   "user": "fxtrader",
@@ -8122,23 +8139,6 @@
    "https://pbs.twimg.com/media/HWbZn6bbsAAKXVM.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2118621067266912310",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118611510419456269",
-  "time": "Fri Nov 06 07:48:40 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "中国商务部：对原产于欧盟的进口对位芳纶长丝进行反倾销立案调查。",
-  "reply": 3,
-  "like": 19,
-  "rt": 0,
-  "view": 10312,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWbR4IHbIAA9v6K.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118611510419456269",
   "src": "fxtwitter-v2"
  }
 ]
