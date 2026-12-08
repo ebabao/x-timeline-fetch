@@ -1,5 +1,39 @@
 [
  {
+  "id": "2130276227894423863",
+  "time": "Tue Dec 08 12:20:06 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "伊朗塔斯尼姆通讯社报道，伊朗原子能组织主席伊斯拉米表示：“伊朗的核活动强劲、有力且持续发展，过去从未停止，未来也绝不会停止。我们可以肯定地说，得益于此前采取的各项措施和预防安排，即使核设施曾在某个阶段遭受打击，相关设施目前仍全面运行，并持续成功开展活动。”",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 2841,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2130276227894423863",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130275293755842906",
+  "time": "Tue Dec 08 12:16:23 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "工信部：公开征求《电动汽车碰撞后安全要求》等四项强制性国家标准的意见。性质由GB/T（推荐性）转为GB（强制性）。\n碰撞试验必须在REESS与电力系统负载未断开的状态下进行，也就是要在“带电”状态下接受碰撞考验，比过去更严格。\n乘员舱内的REESS须保持安装位置、部件留在壳体内；舱外的须至少一点与车身连接且不得侵入乘员舱。\n碰撞后60min内不得起火、不得爆炸。",
+  "reply": 0,
+  "like": 8,
+  "rt": 0,
+  "view": 3005,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZBBdk0akAAJfYy.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZBB5N1bwAEvnSU.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZBCFK9a4AApUYe.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130275293755842906",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130223511755227190",
   "time": "Tue Dec 08 08:50:37 +0000 2026",
   "user": "fxtrader",
@@ -8108,38 +8142,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2119064658925748383",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118948418672632062",
-  "time": "Sat Nov 07 06:07:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 今天才了解到，地里种的韭菜要割得勤一点，你越割，它越长。🤣",
-  "reply": 7,
-  "like": 41,
-  "rt": 1,
-  "view": 16375,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2118948418672632062",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118893655687873019",
-  "time": "Sat Nov 07 02:29:49 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 中国央行连续第24个月增持黄金，且增持步伐加快。2026年10月末黄金储备增加83万盎司（约23吨）至7830万盎司（9月增加74万盎司），以美元计减少171亿美元。 \n\n10月末外汇储备环比增加49.27亿美元（9月减少380.74亿美元）至34051.78亿美元。",
-  "reply": 6,
-  "like": 5,
-  "rt": 0,
-  "view": 4435,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWfR8ICakAAVQXi.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2118893655687873019",
   "src": "fxtwitter-v2"
  }
 ]
