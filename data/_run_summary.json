@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-08T11:40:27Z",
+ "ran_at": "2026-12-08T12:12:18Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 0,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 485,
-   "cn_new": 0
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
@@ -49,7 +49,7 @@
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 451,
    "cn": 0,
@@ -68,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 472,
-   "cn": 470,
-   "cn_new": 0
+   "new": 1,
+   "total": 473,
+   "cn": 471,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -167,8 +167,8 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 215,
+   "new": 1,
+   "total": 216,
    "cn": 187,
    "cn_new": 0
   },
@@ -211,11 +211,11 @@
   {
    "handle": "bboczeng",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 5,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 486,
-   "cn_new": 5
+   "cn_new": 37
   },
   {
    "handle": "darrencao2024",
@@ -292,7 +292,7 @@
   {
    "handle": "AntonLaVay",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 182,
    "cn": 168,
