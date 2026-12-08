@@ -1,5 +1,39 @@
 [
  {
+  "id": "2130450158966227050",
+  "time": "Tue Dec 08 23:51:14 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "彭博：为何中国股市无法跟上印度的步伐",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 172,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZDhE0FacAAq0Da.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2130450158966227050",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130449131697221748",
+  "time": "Tue Dec 08 23:47:09 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "彭博：AI 需求受威胁后，存储超级周期现裂痕\n内存价格放缓之际，人们对人工智能基础设施建设以及数据中心融资可持续性的担忧正日益加剧。\n伯恩斯坦分析师表示，存储芯片价格可能在一年内见顶，其中 NAND 闪存价格将在六个月后开始下跌。\n需求预测受到多种因素影响，包括美国限制中国芯片设计公司获取先进代工服务，以及美国居民的抵制可能阻碍美国数据中心的建设。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 369,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZDgFn3aYAAkUmy.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2130449131697221748",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130277875161215279",
   "time": "Tue Dec 08 12:26:38 +0000 2026",
   "user": "dmjk001",
