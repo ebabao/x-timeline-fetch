@@ -1,22 +1,23 @@
 {
- "ran_at": "2026-12-09T16:30:37Z",
+ "ran_at": "2026-12-09T16:59:06Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 3,
    "total": 500,
    "cn": 492,
-   "cn_new": 34
+   "cn_new": 3
   },
   {
    "handle": "dmjk001",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 500,
+   "cn": 443,
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -121,10 +122,10 @@
    "handle": "TheMarketMemo",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 149,
    "cn": 139,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Kay2289123",
@@ -166,10 +167,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 226,
    "cn": 196,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -203,18 +204,18 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 126,
-   "cn": 126,
+   "total": 127,
+   "cn": 127,
    "cn_new": 1
   },
   {
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 8,
+   "new": 10,
    "total": 500,
    "cn": 490,
-   "cn_new": 8
+   "cn_new": 10
   },
   {
    "handle": "darrencao2024",
@@ -245,11 +246,12 @@
   },
   {
    "handle": "yijiangren",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 221,
+   "cn": 201,
+   "cn_new": 0
   },
   {
    "handle": "octopusycc",
@@ -264,19 +266,19 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 206,
    "cn": 199,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 128,
-   "cn": 117,
-   "cn_new": 0
+   "new": 2,
+   "total": 130,
+   "cn": 118,
+   "cn_new": 1
   },
   {
    "handle": "LeoYuen13",
@@ -300,10 +302,10 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
-   "total": 122,
-   "cn": 118,
-   "cn_new": 3
+   "new": 1,
+   "total": 123,
+   "cn": 119,
+   "cn_new": 1
   },
   {
    "handle": "brantchinesefn",
