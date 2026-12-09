@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-09T11:56:20Z",
+ "ran_at": "2026-12-09T12:27:24Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -14,15 +14,15 @@
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 500,
    "cn": 442,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 847,
    "cn": 844,
@@ -41,10 +41,10 @@
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 244,
-   "cn": 214,
-   "cn_new": 0
+   "new": 1,
+   "total": 245,
+   "cn": 215,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
@@ -68,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 489,
-   "cn": 487,
-   "cn_new": 0
+   "new": 1,
+   "total": 490,
+   "cn": 488,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -192,12 +192,11 @@
   },
   {
    "handle": "ArtofSpecuycky",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 43,
-   "cn": 41,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "tig88411109",
@@ -212,10 +211,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 3,
    "total": 500,
    "cn": 490,
-   "cn_new": 2
+   "cn_new": 3
   },
   {
    "handle": "darrencao2024",
@@ -230,10 +229,10 @@
    "handle": "LucyBuilding",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 28,
-   "cn": 28,
-   "cn_new": 0
+   "new": 1,
+   "total": 29,
+   "cn": 29,
+   "cn_new": 1
   },
   {
    "handle": "traders18",
@@ -248,10 +247,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 214,
-   "cn": 195,
-   "cn_new": 1
+   "new": 2,
+   "total": 216,
+   "cn": 197,
+   "cn_new": 2
   },
   {
    "handle": "octopusycc",
