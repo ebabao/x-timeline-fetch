@@ -1,5 +1,37 @@
 [
  {
+  "id": "2130576853106872421",
+  "time": "Wed Dec 09 08:14:40 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "彭博社记者提问，美国司法部指责Megaspeed的高管帮助中国，试图协助中国转移计算机服务器，请问中方有何评论？\n\n中国外交部发言人毛宁表示：“具体情况我不了解，对于美国输华芯片的问题，中方的立场是一贯的。”",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 2029,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2130576853106872421",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130576481004962149",
+  "time": "Wed Dec 09 08:13:11 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "今日有报道称，“余承东已不再直接负责华为AI大模型业务、盘古大模型重回2012实验室”。\n\n华为方面向媒体回应称，相关说法不实，并不存在所谓“调整”。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 2372,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZFUAs7bcAAQTGO.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130576481004962149",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130570895542657319",
   "time": "Wed Dec 09 07:51:00 +0000 2026",
   "user": "fxtrader",
@@ -8115,39 +8147,6 @@
    "https://video.twimg.com/amplify_video/2119575214497374208/vid/avc1/1280x720/CGQoNSS5bwKE6Kuw.mp4?tag=16"
   ],
   "url": "https://x.com/fxtrader/status/2119624873362464982",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119605050339410243",
-  "time": "Mon Nov 09 01:36:39 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 国家统计局：10月扣除能源的工业消费品价格同比上涨1.2%，涨幅比上月回落0.4个百分点，影响CPI同比上涨约0.30个百分点。其中，数据存储设备、平板电脑、计算机和移动电话机价格分别上涨45.4%、29.3%、23.0%和16.7%，四项合计影响CPI同比上涨约0.26个百分点。\n\n全国PPI同比上涨5.7%，涨幅比上月扩大0.7个百分点。价格上涨的行业中，煤炭开采和洗选业上涨36.6%，石油和天然气开采业、石油煤炭及其他燃料加工业、化学原料和化学制品制造业分别上涨35.0%、29.9%和16.4%，燃气生产和供应业上涨7.9%，计算机通信和其他电子设备制造业上涨5.9%，涨幅比上月均扩大。",
-  "reply": 0,
-  "like": 8,
-  "rt": 0,
-  "view": 3461,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2119605050339410243",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119604121779229068",
-  "time": "Mon Nov 09 01:32:57 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 中国10月\nCPI年率0.7%，预期0.8%，前值0.9%。\nCPI月率0.0%，预期0.0%，前值0.2%。\nPPI年率5.7%，预期5.3%，前值5.0%。\nPPI月率0.7%，前值1.2%。",
-  "reply": 4,
-  "like": 17,
-  "rt": 3,
-  "view": 7787,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWpYbPCbAAAyjBT.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWpYk4ibsAANX-v.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119604121779229068",
   "src": "fxtwitter-v2"
  }
 ]
