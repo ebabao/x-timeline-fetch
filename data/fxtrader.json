@@ -1,5 +1,20 @@
 [
  {
+  "id": "2130519579030106213",
+  "time": "Wed Dec 09 04:27:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "CNBC：美国总统特朗普的助手娜塔莉·哈普向美联储委员会成员发送电子邮件，要求降息。",
+  "reply": 2,
+  "like": 12,
+  "rt": 0,
+  "view": 6038,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2130519579030106213",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130510006764392781",
   "time": "Wed Dec 09 03:49:03 +0000 2026",
   "user": "fxtrader",
@@ -8132,21 +8147,6 @@
    "https://pbs.twimg.com/media/HWpPgbEasAABz-8.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2119595371081146491",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119586334058963325",
-  "time": "Mon Nov 09 00:22:16 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：人工智能风险可控，但我不介意设置护栏。",
-  "reply": 1,
-  "like": 12,
-  "rt": 1,
-  "view": 11701,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2119586334058963325",
   "src": "fxtwitter-v2"
  }
 ]
