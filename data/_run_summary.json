@@ -1,27 +1,28 @@
 {
- "ran_at": "2026-12-09T10:00:03Z",
+ "ran_at": "2026-12-09T10:28:37Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 4,
    "total": 500,
    "cn": 492,
-   "cn_new": 0
+   "cn_new": 4
   },
   {
    "handle": "dmjk001",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 500,
+   "cn": 441,
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 847,
    "cn": 844,
@@ -49,7 +50,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 465,
    "cn": 0,
    "cn_new": 0
@@ -57,20 +58,20 @@
   {
    "handle": "nytchinese",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 274,
-   "cn": 274,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 275,
+   "cn": 275,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 486,
-   "cn": 484,
-   "cn_new": 0
+   "new": 1,
+   "total": 487,
+   "cn": 485,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -149,8 +150,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 207,
-   "cn": 203,
+   "total": 208,
+   "cn": 204,
    "cn_new": 1
   },
   {
@@ -166,10 +167,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 221,
    "cn": 192,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -211,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
+   "new": 2,
    "total": 500,
    "cn": 491,
-   "cn_new": 3
+   "cn_new": 2
   },
   {
    "handle": "darrencao2024",
@@ -265,10 +266,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 202,
-   "cn": 196,
-   "cn_new": 0
+   "new": 1,
+   "total": 203,
+   "cn": 197,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
@@ -292,10 +293,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 192,
    "cn": 176,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "xingpt",
