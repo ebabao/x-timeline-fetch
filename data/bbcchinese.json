@@ -1,5 +1,37 @@
 [
  {
+  "id": "2130621364994507130",
+  "time": "Wed Dec 09 11:11:33 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "观看全片： https://www.youtube.com/watch?v=CFG5LFXJGKA",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 2022,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2130621364994507130",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130621259423883266",
+  "time": "Wed Dec 09 11:11:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "曾在中国国家电视台任职财经主播多年，澳籍华裔的成蕾一度相信能在体制之内发挥影响力，却在2020年因涉嫌“为境外非法提供国家秘密罪”遭北京当局关押逾三年。\n\n成蕾从中国获释返回澳洲后，她把这段经历写成回忆录《如果墙能说话：她在国安牢狱的1154天》。\n\n成蕾在11月下旬到访台北期间接受了BBC中文的专访，回忆这段经历如何改变了她的人生轨迹。",
+  "reply": 3,
+  "like": 4,
+  "rt": 1,
+  "view": 2703,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2130620143197921280/vid/avc1/720x1280/FlJZi244ExCePAn_.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2130621259423883266",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130604610700161068",
   "time": "Wed Dec 09 10:04:58 +0000 2026",
   "user": "bbcchinese",
