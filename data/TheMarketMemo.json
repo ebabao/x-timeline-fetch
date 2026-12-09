@@ -1,5 +1,37 @@
 [
  {
+  "id": "2130559082637750544",
+  "time": "Wed Dec 09 07:04:03 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "https://x.com/TheMarketMemo/status/2130192762339508531?a=6A6PNpthLy4ikqSNvTM&s=20",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1247,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/TheMarketMemo/status/2130559082637750544",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130559018435514492",
+  "time": "Wed Dec 09 07:03:48 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "看來半導體類股還沒跌到位‼️",
+  "reply": 11,
+  "like": 40,
+  "rt": 1,
+  "view": 4429,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZFEDWZbsAAH-Jm.jpg?name=orig"
+  ],
+  "url": "https://x.com/TheMarketMemo/status/2130559018435514492",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130505212552949964",
   "time": "Wed Dec 09 03:30:00 +0000 2026",
   "user": "TheMarketMemo",
