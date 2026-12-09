@@ -1,5 +1,23 @@
 [
  {
+  "id": "2130478527384526869",
+  "time": "Wed Dec 09 01:43:57 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 中国11月\nCPI年率0.6%，预期0.6%，前值0.7%。\nCPI月率-0.2%，预期-0.2%，前值0.0%。（7月以来再度转负）\nPPI年率5.3%，预期5.2%，前值5.7%。\nPPI月率-0.3%，前值0.7%。",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 1558,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZD6igEaUAAPgAh.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZD6j0ebUAAK3fW.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130478527384526869",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130464135297249409",
   "time": "Wed Dec 09 00:46:46 +0000 2026",
   "user": "fxtrader",
@@ -8131,23 +8149,6 @@
    "https://pbs.twimg.com/media/HWm6VcRbMAAZTaO.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2119430676982411342",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119405047109099846",
-  "time": "Sun Nov 08 12:21:54 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "沙特阿拉伯首都利雅得金融区周日遭遇袭击，传出剧烈爆炸声，当地居民收到防空警报，沙特阿美石油公司大楼受损，被炸出明显缺口，多个楼层窗户遭到冲击波炸飞。\n\n沙特主导的多国联军表示，拦截并摧毁了两枚也门胡塞武装向利雅得发射的导弹。",
-  "reply": 11,
-  "like": 27,
-  "rt": 3,
-  "view": 10465,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWmjTxPaYAAscSb.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119405047109099846",
   "src": "fxtwitter-v2"
  }
 ]
