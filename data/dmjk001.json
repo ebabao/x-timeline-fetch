@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130670011358630096",
+  "time": "Wed Dec 09 14:24:51 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "【国金电子】MATCH条款对比:12月8日协商版vs7月13日修正案",
+  "reply": 0,
+  "like": 6,
+  "rt": 1,
+  "view": 1813,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZGo-Yia0AA3r-T.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2130670011358630096",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130642509852451305",
   "time": "Wed Dec 09 12:35:34 +0000 2026",
   "user": "dmjk001",
@@ -8185,23 +8202,6 @@
    "https://pbs.twimg.com/media/HV7CpsbaEAA6I9g.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2116342945574183205",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116095652505817345",
-  "time": "Fri Oct 30 09:11:33 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "",
-  "reply": 0,
-  "like": 12,
-  "rt": 1,
-  "view": 9333,
-  "lang": null,
-  "media": [
-   "https://pbs.twimg.com/media/HV3hxxOa0AA6ivG.png?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2116095652505817345",
   "src": "fxtwitter-v2"
  }
 ]
