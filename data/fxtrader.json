@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130570895542657319",
+  "time": "Wed Dec 09 07:51:00 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "华盛顿邮报援引美国官员的话报道，中情局CIA正在向美国公司提供AI领域一些十分机密的数据，这明显不符合中情局的一贯作风，目的是帮助美国公司保住对华人工智能竞赛中的领先优势，这一领域将越来越成为国家安全的基石。\n报道称，中情局已设立专门小组负责向美国公司传输此类数据，包括OpenAI、Anthropic、Google、Meta和SpaceXSI。\n报道强调，这与中情局及美国其他情报部门不帮助国内私营企业获取经济优势、不提供商业秘密的惯例相悖。",
+  "reply": 1,
+  "like": 3,
+  "rt": 1,
+  "view": 1509,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZFO4qzaMAA5OFh.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130570895542657319",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130561115138695338",
   "time": "Wed Dec 09 07:12:08 +0000 2026",
   "user": "fxtrader",
@@ -8131,23 +8148,6 @@
    "https://pbs.twimg.com/media/HWpYk4ibsAANX-v.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2119604121779229068",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119600491525222453",
-  "time": "Mon Nov 09 01:18:32 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 黄仁勋承认出轨并接受董事会调查，英伟达美股夜盘跌超4%。",
-  "reply": 0,
-  "like": 23,
-  "rt": 1,
-  "view": 7607,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWpVXlfbUAA-zpW.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119600491525222453",
   "src": "fxtwitter-v2"
  }
 ]
