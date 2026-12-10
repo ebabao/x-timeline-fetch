@@ -53,13 +53,38 @@ def parse_ts(t):
     return 0
 
 
-def load_raw(datadir):
+BLOCKLIST_FILE = "blocked.json"
+
+
+def load_blocklist(root):
+    accs, kws = set(), []
+    try:
+        d = json.load(open(os.path.join(root, BLOCKLIST_FILE), encoding="utf-8"))
+        accs = {str(x).strip().lstrip("@").lower() for x in d.get("accounts", []) if str(x).strip()}
+        kws = [str(x).strip().lower() for x in d.get("keywords", []) if str(x).strip()]
+    except Exception:
+        pass
+    return accs, kws
+
+
+def blocked_text(text, keywords):
+    if not keywords or not text:
+        return False
+    low = str(text).lower()
+    return any(k in low for k in keywords)
+
+
+def load_raw(datadir, blocked_accs=None, blocked_kws=None):
+    blocked_accs = blocked_accs or set()
+    blocked_kws = blocked_kws or []
     rows = []
     for fp in sorted(glob.glob(os.path.join(datadir, "*.json"))):
         name = os.path.basename(fp)
         if name.startswith("_"):
             continue
         handle = name[:-5]
+        if handle.lower() in blocked_accs:
+            continue
         try:
             data = json.load(open(fp, encoding="utf-8"))
         except Exception as e:
@@ -69,6 +94,8 @@ def load_raw(datadir):
             data = data.get("items") or data.get("data") or []
         for t in data:
             if not t.get("id"):
+                continue
+            if blocked_text(t.get("text"), blocked_kws):
                 continue
             rows.append({
                 "id": str(t["id"]),
@@ -89,6 +116,8 @@ def load_raw(datadir):
     for r in rows:
         if r["id"] in seen:
             continue
+        if blocked_accs and str(r["handle"]).lower() in blocked_accs:
+            continue
         seen.add(r["id"])
         uniq.append(r)
     return uniq
@@ -103,8 +132,11 @@ def main():
     ap.add_argument("--max-items", type=int, default=1000)
     args = ap.parse_args()
 
-    rows = load_raw(args.datadir)
+    blocked_accs, blocked_kws = load_blocklist(ROOT)
+    rows = load_raw(args.datadir, blocked_accs, blocked_kws)
     print("读到 {} 条推文（去重后）".format(len(rows)))
+    # 注入页面的黑名单（供管理面板读取云端真实状态）
+    block_payload = {"accounts": sorted(blocked_accs), "keywords": sorted(blocked_kws)}
 
     trans = {}
     if os.path.exists(TRANSLATIONS):
@@ -157,7 +189,8 @@ def main():
         except Exception:
             pass
     payload = site_build.build_payload(items, last_sync=int(time.time()),
-                                       total_all=len(rows), history_total=hist_total)
+                                       total_all=len(rows), history_total=hist_total,
+                                       blocklist=block_payload)
     html = site_build.render(payload)
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     open(args.out, "w", encoding="utf-8").write(html)
