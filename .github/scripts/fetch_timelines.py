@@ -48,6 +48,32 @@ CURSOR_FILE = "_cursors.json"
 # 已剔除账号：若旧 checkout 残留其数据文件，主动删除，防止被 git add 推回
 REMOVED_ACCOUNTS = {"RFI_Cn", "SCMPNews", "business", "SCMPChinese"}
 
+# 黑名单配置：拉黑账号+屏蔽关键词。拉黑后不抓取、不入库、不展示。
+BLOCKLIST_FILE = "blocked.json"
+
+
+def load_blocklist(path):
+    """读黑名单配置，返回 (账号集合小写, 关键词列表小写)。容错：文件缺失/损坏则为空。"""
+    accs, kws = set(), []
+    try:
+        fp = path if os.path.isabs(path) else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", path)
+        if not os.path.exists(fp):
+            fp = path
+        d = json.load(open(fp, encoding="utf-8"))
+        accs = {str(x).strip().lstrip("@").lower() for x in d.get("accounts", []) if str(x).strip()}
+        kws = [str(x).strip().lower() for x in d.get("keywords", []) if str(x).strip()]
+    except Exception as e:
+        print("  读取黑名单失败（按空处理）: {}".format(str(e)[:50]))
+    return accs, kws
+
+
+def blocked_text(text, keywords):
+    """正文命中任一屏蔽关键词（子串、忽略大小写）则为 True。"""
+    if not keywords or not text:
+        return False
+    low = str(text).lower()
+    return any(k in low for k in keywords)
+
 FEATURES = {
     "articles_preview_enabled": False,
     "c9s_tweet_anatomy_moderator_badge_enabled": True,
@@ -481,6 +507,16 @@ def main():
         return
     os.makedirs(args.outdir, exist_ok=True)
 
+    # 读取黑名单（拉黑账号不抓取、删除残留；关键词过滤正文）
+    blocked_accs, blocked_kws = load_blocklist(BLOCKLIST_FILE)
+    if blocked_accs:
+        log("黑名单账号 {} 个: {}".format(len(blocked_accs), ", ".join(sorted(blocked_accs))))
+    if blocked_kws:
+        log("屏蔽关键词 {} 个".format(len(blocked_kws)))
+
+    # 从待抓列表里剔除拉黑账号
+    accs = [a for a in accs if a.strip().lstrip("@").lower() not in blocked_accs]
+
     # 读取历史回抓游标（跨轮持久化，逐轮往更早推进）
     cursors = {}
     cursor_fp = os.path.join(args.outdir, CURSOR_FILE)
@@ -492,11 +528,11 @@ def main():
 
     summary = []
     # 启动即清理已剔除账号的残留数据文件（防止旧 checkout 把它们推回仓库）
-    for rem in REMOVED_ACCOUNTS:
+    for rem in REMOVED_ACCOUNTS | blocked_accs:
         fp = os.path.join(args.outdir, "{}.json".format(rem))
         if os.path.exists(fp):
             os.remove(fp)
-            log("清理已剔除账号残留: {}".format(fp))
+            log("清理账号残留: {}".format(fp))
 
     for h in accs:
         try:
@@ -527,6 +563,11 @@ def main():
             added = [t for t in items if t["id"] not in have]
             merged = sorted(old + added, key=lambda x: str(x["id"]), reverse=True)
             # 按账号保留上限截断（默认 500，重点账号见 KEEP_LIMIT）
+            if blocked_kws:
+                before_kw = len(merged)
+                merged = [t for t in merged if not blocked_text(t.get("text"), blocked_kws)]
+                if before_kw != len(merged):
+                    log("   关键词屏蔽: 剔除 {} 条".format(before_kw - len(merged)))
             keep = KEEP_LIMIT.get(h, 500)
             merged = merged[:keep]
             json.dump(merged, open(fp, "w", encoding="utf-8"),
