@@ -120,6 +120,18 @@ footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
   select{max-width:100%;flex:1}
   .body{font-size:13px}
 }
+
+/* 返回顶部悬浮按钮 */
+#toTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  background:var(--panel);border:1px solid var(--line2);color:var(--gold);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:90;
+  box-shadow:0 6px 20px -6px var(--shadow);opacity:0;visibility:hidden;
+  transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--hover);border-color:var(--gold)}
+#toTop svg{width:20px;height:20px}
+@media(max-width:640px){#toTop{right:14px;bottom:18px;width:40px;height:40px}}
+
 </style>
 </head>
 <body>
@@ -173,8 +185,23 @@ footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
 </div>
 
 <script>
-/* 数据：[id, ts, user, name, text, url] */
-const HISTORY = __DATA__;
+/* 数据：[id, ts, user, name, text, url, media] */
+let HISTORY = __DATA__;
+/* 屏蔽管理：读取工作台保存的本机黑名单，历史页同步隐藏 */
+(function(){
+  try{
+    const b=JSON.parse(localStorage.getItem('finance-hub-blocklist')||'null');
+    if(b && Array.isArray(b.accounts) && Array.isArray(b.keywords)){
+      const accs=new Set(b.accounts.map(x=>String(x).toLowerCase().replace(/^@/,'')));
+      const kws=b.keywords.map(x=>String(x).toLowerCase()).filter(Boolean);
+      HISTORY=HISTORY.filter(r=>{
+        if(accs.has(String(r[2]||'').toLowerCase()))return false;
+        if(kws.length){const t=String(r[4]||'').toLowerCase();if(kws.some(k=>t.includes(k)))return false;}
+        return true;
+      });
+    }
+  }catch(e){}
+})();
 
 function proxied(u){
   if(!u) return '';
@@ -324,7 +351,18 @@ const params=new URLSearchParams(location.search);
 if(params.get('q')){$('#q').value=params.get('q');state.q=params.get('q')}
 $('#genAt').textContent='库更新于 __GEN__';
 search();
+
+/* 返回顶部 */
+(function(){
+  const btn=document.getElementById('toTop');if(!btn)return;
+  const onScroll=()=>{if(window.scrollY>400)btn.classList.add('show');else btn.classList.remove('show')};
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  btn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+})();
 </script>
+<button id="toTop" title="返回顶部" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
 <div id="lightbox">
   <div class="lb-close" onclick="lbClose()">×</div>
   <div class="lb-nav lb-prev" onclick="lbStep(-1)">‹</div>
