@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130843175246045567",
+  "time": "Thu Dec 10 01:52:56 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "彭博：英伟达延迟提交文件暴露诸多问题待解决",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 461,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZJGgvma4AAgmfa.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2130843175246045567",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130831503617912969",
   "time": "Thu Dec 10 01:06:34 +0000 2026",
   "user": "dmjk001",
@@ -8187,23 +8204,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/dmjk001/status/2116791693483843915",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116711643006816421",
-  "time": "Sun Nov 01 01:59:16 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "The Information：Meta 与中国初创公司合作打造人形机器人原型，加速机器人业务布局\n该公司与中国的傅利叶智能合作打造了一款名为 Max 的原型机，目前正在研发第二代版本。",
-  "reply": 0,
-  "like": 6,
-  "rt": 1,
-  "view": 4209,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWAR_5RacAA5MEk.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2116711643006816421",
   "src": "fxtwitter-v2"
  }
 ]

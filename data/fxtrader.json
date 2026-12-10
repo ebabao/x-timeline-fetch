@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130843680839991593",
+  "time": "Thu Dec 10 01:54:57 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "一则不算新闻的快讯引发大乌龙，两分钟内就让英伟达市值波动超过5000亿美元。\n\n彭博终端按照英伟达季度报告的总结性内容，写“黄仁勋于2026年11月11日因违反行为准则而辞职”，但交易员将其解读为新的辞职消息，导致英伟达股价一度插针7%。\n\n神经已经紧绷到连旧标题都会引发踩踏。",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 857,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZJHBWraIAAiDDO.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130843680839991593",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130831954274844977",
   "time": "Thu Dec 10 01:08:21 +0000 2026",
   "user": "fxtrader",
@@ -8129,24 +8146,6 @@
    "https://pbs.twimg.com/media/HWrvu-ZbYAAr0b9.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2119770176954806746",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119712351675093064",
-  "time": "Mon Nov 09 08:43:01 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "全球未来几个月将迎来异常高温。世界气象组织（WMO）今日发出警告，一次极强的厄尔尼诺事件预计将使高温与极端天气进一步加剧，其影响将持续至2027年。\n\n去年温室气体浓度已经创下历史新高，二氧化碳达约 426.8ppm、甲烷1948ppb、氧化亚氮339.1ppb，而今年 年大气温室气体浓度继续走高，更严重的是，最近的一次厄尔尼诺将会进一步助推浓度上升。\n\n今年5‑9月全球月均气温处于历史同期前三，多月份海表温度刷新历史最高或次高纪录。",
-  "reply": 0,
-  "like": 7,
-  "rt": 2,
-  "view": 4781,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWq5fTlasAA-EZS.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWq7BdpbAAAUaze.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119712351675093064",
   "src": "fxtwitter-v2"
  }
 ]
