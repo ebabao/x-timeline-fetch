@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131049516254019801",
+  "time": "Thu Dec 10 15:32:52 +0000 2026",
+  "user": "SupFin",
+  "name": "超级财经 SuperFinance",
+  "text": "加密市场对量子计算的恐慌有些过头了。谷歌量子团队表示，量子计算机距离具备实际破解现有加密私钥的能力，仍有相当大的技术差距。但与其天天猜测量子计算什么时候能破解比特币，不如研究哪些企业能够从全球加密体系升级中获得持续收入。如果量子计算真的能够破解比特币私钥，那么全球银行系统、证券交易系统、政府通信系统和互联网身份认证，都将面临类似的安全威胁。比特币只是其中一部分。企业和金融机构不可能等到量子计算机真正具备破解能力之后才开始升级安全系统，因为整个加密体系的迁移可能需要数年甚至更长时间。这意味着，量子计算公司可能还没有实现大规模商业盈利，抗量子加密、硬件安全模块和密钥管理供应商就已经能够获得商业订单。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 277,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131049508196773888/vid/avc1/640x360/cR0brm4MeSu4LUi3.mp4?tag=29"
+  ],
+  "url": "https://x.com/SupFin/status/2131049516254019801",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131034325667721449",
   "time": "Thu Dec 10 14:32:30 +0000 2026",
   "user": "SupFin",
@@ -48,6 +65,23 @@
    "https://pbs.twimg.com/media/HZKKe5GW4AA_j_4.jpg?name=orig"
   ],
   "url": "https://x.com/SupFin/status/2130917846532166054",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130877733203026048",
+  "time": "Thu Dec 10 04:10:16 +0000 2026",
+  "user": "AsiaFinance",
+  "name": "亚洲金融 Asia Finance",
+  "text": "AI时代，道氏理论有没有过时？反而更重要。快到年底了，正减持个股，增持TQQQ。AI缩短了信息差，却同时放大了噪音、情绪与拥挤交易。AI适合发现新闻、资金流和市场异常，但不能代替价格、成交量与市场广度的共同确认。投资者仍应以主要趋势决定方向，以次要趋势寻找机会，以短期波动过滤噪音。AI能让你更快看到信号，但最后为趋势投票的，仍然是市场。",
+  "reply": 1,
+  "like": 13,
+  "rt": 2,
+  "view": 5999,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZJmAXYaIAA24wr.jpg?name=orig"
+  ],
+  "url": "https://x.com/AsiaFinance/status/2130877733203026048",
   "src": "fxtwitter-v2"
  },
  {
