@@ -1,5 +1,20 @@
 [
  {
+  "id": "2130821106802241734",
+  "time": "Thu Dec 10 00:25:15 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国众议院以口头表决方式一致通过一项法案，拟在至少2042年前禁止中国汽车进入美国市场。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 666,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2130821106802241734",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130673750907785290",
   "time": "Wed Dec 09 14:39:42 +0000 2026",
   "user": "fxtrader",
@@ -8127,23 +8142,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2119702076376875064",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119694251152023704",
-  "time": "Mon Nov 09 07:31:06 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 英伟达在法兰克福跌6%。\n$NVDA",
-  "reply": 1,
-  "like": 8,
-  "rt": 0,
-  "view": 7642,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWqqo7daQAAgnfi.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119694251152023704",
   "src": "fxtwitter-v2"
  }
 ]

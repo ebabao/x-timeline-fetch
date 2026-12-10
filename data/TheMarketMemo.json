@@ -1,5 +1,86 @@
 [
  {
+  "id": "2130819489726189654",
+  "time": "Thu Dec 10 00:18:49 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "https://youtu.be/mhmJ559-t9w",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 721,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/TheMarketMemo/status/2130819489726189654",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130819488459395371",
+  "time": "Thu Dec 10 00:18:49 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "有些事，只有真正痛過才會懂。",
+  "reply": 1,
+  "like": 9,
+  "rt": 0,
+  "view": 1996,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZIv3qyagAAb_b-.jpg?name=orig"
+  ],
+  "url": "https://x.com/TheMarketMemo/status/2130819488459395371",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130810706861908234",
+  "time": "Wed Dec 09 23:43:55 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "The leverage ratio in the U.S. stock market has already far surpassed the levels seen during the major financial crises of 2000 and 2008. \n\nIt feels like we've reached an unsustainable point.",
+  "reply": 4,
+  "like": 50,
+  "rt": 4,
+  "view": 6432,
+  "lang": "en",
+  "media": [
+   "https://pbs.twimg.com/media/HZIouq3bYAAyXky.jpg?name=orig"
+  ],
+  "url": "https://x.com/TheMarketMemo/status/2130810706861908234",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130810021424562610",
+  "time": "Wed Dec 09 23:41:12 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "Current financial conditions are unfavorable for US stocks.",
+  "reply": 4,
+  "like": 39,
+  "rt": 1,
+  "view": 6298,
+  "lang": "en",
+  "media": [
+   "https://pbs.twimg.com/media/HZIoVCHaQAAoF7v.jpg?name=orig"
+  ],
+  "url": "https://x.com/TheMarketMemo/status/2130810021424562610",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130806759573086497",
+  "time": "Wed Dec 09 23:28:14 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "這種時候，如果你懂得做對沖就會很坦然。",
+  "reply": 6,
+  "like": 11,
+  "rt": 0,
+  "view": 5786,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/TheMarketMemo/status/2130806759573086497",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130692954528559115",
   "time": "Wed Dec 09 15:56:01 +0000 2026",
   "user": "TheMarketMemo",
