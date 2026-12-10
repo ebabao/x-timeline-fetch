@@ -274,6 +274,74 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
   .i-ft .vw{display:none}
   .lnk{max-width:104px}
 }
+
+/* ── 返回顶部悬浮按钮 ── */
+#toTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  background:var(--panel);border:1px solid var(--line2);color:var(--gold);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:90;
+  box-shadow:0 6px 20px -6px var(--shadow);opacity:0;visibility:hidden;
+  transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--hover);border-color:var(--gold)}
+#toTop svg{width:20px;height:20px}
+@media(max-width:640px){#toTop{right:14px;bottom:18px;width:40px;height:40px}}
+
+/* ── 管理面板（账号/关键词屏蔽） ── */
+.mgr-btn{position:relative}
+.mgr-btn .badge{position:absolute;top:-5px;right:-5px;min-width:15px;height:15px;padding:0 3px;
+  border-radius:8px;background:var(--up);color:#fff;font-size:10px;font-weight:700;
+  display:none;align-items:center;justify-content:center;line-height:1}
+.mgr-btn .badge.on{display:flex}
+#mgrModal{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.6);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:20px}
+#mgrModal.on{display:flex}
+.mgr-box{background:var(--panel);border:1px solid var(--line2);border-radius:14px;
+  width:min(560px,100%);max-height:min(82vh,720px);display:flex;flex-direction:column;
+  box-shadow:0 24px 70px -20px rgba(0,0,0,.7);overflow:hidden}
+.mgr-hd{display:flex;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.mgr-hd h2{font-size:16px;font-weight:650;flex:1}
+.mgr-hd .x{cursor:pointer;color:var(--dim);font-size:22px;line-height:1;padding:2px 6px;border-radius:6px}
+.mgr-hd .x:hover{background:var(--hover);color:var(--txt)}
+.mgr-tabs{display:flex;gap:4px;padding:12px 20px 0}
+.mgr-tabs button{padding:7px 14px;font-size:13px;color:var(--dim);border-radius:8px 8px 0 0;
+  border-bottom:2px solid transparent}
+.mgr-tabs button.on{color:var(--gold);border-bottom-color:var(--gold);font-weight:600}
+.mgr-body{padding:16px 20px;overflow-y:auto;min-height:220px}
+.mgr-pane{display:none}.mgr-pane.on{display:block}
+.mgr-hint{font-size:12px;color:var(--dim2);margin-bottom:12px;line-height:1.5}
+.mgr-row{display:flex;align-items:center;gap:10px;padding:9px 11px;border:1px solid var(--line);
+  border-radius:9px;background:var(--panel2);margin-bottom:7px}
+.mgr-row .av{width:28px;height:28px;border-radius:7px;display:grid;place-items:center;
+  color:#fff;font-weight:700;font-size:13px;flex-shrink:0}
+.mgr-row .nm{flex:1;font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mgr-row .nm small{color:var(--dim2);font-size:11px;margin-left:5px}
+.mgr-row .del{padding:5px 11px;font-size:12px;border:1px solid var(--line2);border-radius:7px;
+  color:var(--dim);background:var(--panel);white-space:nowrap}
+.mgr-row .del:hover{border-color:var(--up);color:var(--up)}
+.mgr-row .del.addback{border-color:rgba(47,191,113,.5);color:var(--down)}
+.mgr-add{display:flex;gap:8px;margin-bottom:14px}
+.mgr-add input{flex:1;background:var(--panel2);border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;color:var(--txt);font-size:13px;outline:none}
+.mgr-add input:focus{border-color:var(--gold)}
+.mgr-add button{padding:9px 16px;border-radius:8px;background:var(--gold);color:#1a1204;
+  font-weight:600;font-size:13px;white-space:nowrap}
+.mgr-empty{text-align:center;color:var(--dim2);padding:26px 10px;font-size:13px}
+.mgr-ft{padding:13px 20px;border-top:1px solid var(--line);display:flex;align-items:center;
+  gap:10px;flex-wrap:wrap;background:var(--bg2)}
+.mgr-ft .status{font-size:12px;color:var(--dim2);flex:1;min-width:120px}
+.mgr-ft .status.ok{color:var(--down)}.mgr-ft .status.err{color:var(--up)}
+.mgr-ft .sync{padding:7px 14px;border-radius:8px;border:1px solid var(--gold);color:var(--gold);
+  font-size:12.5px;font-weight:600}
+.mgr-ft .sync:hover{background:rgba(240,180,41,.12)}
+.mgr-ft .sync:disabled{opacity:.5;cursor:default}
+.mgr-token{display:flex;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:var(--bg2)}
+.mgr-token input{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:8px;
+  padding:7px 11px;color:var(--txt);font-size:12px;outline:none}
+.mgr-token input:focus{border-color:var(--gold)}
+.mgr-token button{padding:7px 12px;border-radius:8px;border:1px solid var(--line2);
+  color:var(--dim);font-size:12px}
+.mgr-token button:hover{color:var(--txt);border-color:var(--gold)}
+
 </style>
 </head>
 <body>
@@ -292,6 +360,10 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
       <input id="q" placeholder="搜索关键词 / 公司名 / 品种（如 美联储、NVDA、降息）">
     </div>
     <div class="hd-right">
+      <button class="theme-btn mgr-btn" id="mgrBtn" title="管理账号与关键词屏蔽" aria-label="管理">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.63 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.88l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.63a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.88-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.37 9v.03A1.7 1.7 0 0 0 20.93 10H21a2 2 0 1 1 0 4h-.09A1.7 1.7 0 0 0 19.4 15z"/></svg>
+        <span class="badge" id="mgrBadge">0</span>
+      </button>
       <a class="theme-btn" href="./history.html" title="历史全文检索" aria-label="历史检索" style="text-decoration:none">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       </a>
@@ -436,6 +508,30 @@ const fmtNum = n => n>=1e6 ? (n/1e6).toFixed(1)+'M' : n>=1e3 ? (n/1e3).toFixed(1
 const ACC = {}; DATA.accounts.forEach(a => ACC[a.handle] = a);
 const initials = h => (ACC[h]?.name||h).trim().slice(0,1).toUpperCase();
 
+/* ── 屏蔽管理：云端基线 + 本机改动（localStorage 即时生效）── */
+const BLK_KEY = 'finance-hub-blocklist';
+const TOKEN_KEY = 'finance-hub-ghtoken';
+function cloudBlock(){ return DATA.blocklist || {accounts:[], keywords:[]}; }
+function localBlock(){
+  try{ const b = JSON.parse(localStorage.getItem(BLK_KEY));
+    if (b && Array.isArray(b.accounts) && Array.isArray(b.keywords)) return b; }catch(e){}
+  return null;
+}
+// 有效黑名单：优先用本机改动；无改动则用云端基线
+let BLK = localBlock() || {accounts:[], keywords:[]};
+let BLK_TOUCHED = !!localBlock();
+function blockedHandles(){ return new Set(BLK.accounts.map(x=>String(x).toLowerCase().replace(/^@/,''))); }
+function blockedKeywords(){ return BLK.keywords.map(x=>String(x).toLowerCase()).filter(Boolean); }
+function isBlockedItem(i){
+  if (blockedHandles().has(String(i.h||'').toLowerCase())) return true;
+  const kws = blockedKeywords();
+  if (kws.length){
+    const t = ((i.zh||'')+' '+(i.en||'')).toLowerCase();
+    if (kws.some(k=>t.includes(k))) return true;
+  }
+  return false;
+}
+
 function rel(ts){
   const d = Math.floor(Date.now()/1000) - ts;
   if (d < 60) return '刚刚';
@@ -474,7 +570,7 @@ function renderKpis(){
 function renderSources(){
   // 计数跟着时间范围走 —— 否则停更号（如南早中文网 2016 年停更）显示 48 条，点进去却是空的
   const now = Date.now()/1000;
-  const inRange = DATA.items.filter(i => !(S.range && now - i.ts > S.range*86400));
+  const inRange = DATA.items.filter(i => !isBlockedItem(i) && !(S.range && now - i.ts > S.range*86400));
   const counts = {};
   inRange.forEach(i => counts[i.h] = (counts[i.h]||0)+1);
   let html = `<div class="src ${S.handle===null&&S.group==='all'?'on':''}" data-all="1">
@@ -524,6 +620,7 @@ function renderSources(){
 function filtered(){
   const now = Date.now()/1000;
   let arr = DATA.items.filter(i => {
+    if (isBlockedItem(i)) return false;
     if (S.handle && i.h !== S.handle) return false;
     if (!S.handle && S.group!=='all' && ACC[i.h]?.group !== S.group) return false;
     if (S.range && now - i.ts > S.range*86400) return false;
@@ -589,6 +686,7 @@ function card(i){
 function renderTopics(){
   // 主题计数基于"信源 + 时间"筛选后的结果，点击可叠加主题过滤
   const base = DATA.items.filter(i => {
+    if (isBlockedItem(i)) return false;
     if (S.handle && i.h !== S.handle) return false;
     if (!S.handle && S.group!=='all' && ACC[i.h]?.group !== S.group) return false;
     const now = Date.now()/1000;
@@ -695,6 +793,146 @@ function toast(msg){
   clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove('show'), 3200);
 }
 
+
+/* ── 返回顶部 ── */
+(function(){
+  const btn = document.getElementById('toTop');
+  if(!btn) return;
+  const onScroll = () => { if(window.scrollY > 400) btn.classList.add('show'); else btn.classList.remove('show'); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  btn.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+})();
+
+/* ── 屏蔽管理面板 ── */
+(function(){
+  const modal = document.getElementById('mgrModal');
+  const btn = document.getElementById('mgrBtn');
+  const badge = document.getElementById('mgrBadge');
+  const statusEl = document.getElementById('mgrStatus');
+  const tokenInput = document.getElementById('ghToken');
+  const REPO = 'ebabao/x-timeline-fetch';
+  const FILE = 'blocked.json';
+
+  function setStatus(msg, kind){
+    statusEl.textContent = msg;
+    statusEl.className = 'status' + (kind ? ' '+kind : '');
+  }
+  function refreshBadge(){
+    const n = BLK.accounts.length + BLK.keywords.length;
+    badge.textContent = n; badge.classList.toggle('on', n>0);
+  }
+  function saveLocal(){
+    localStorage.setItem(BLK_KEY, JSON.stringify(BLK));
+    BLK_TOUCHED = true;
+    refreshBadge();
+  }
+  function renderAcc(){
+    const box = document.getElementById('mgrAccList');
+    const blocked = new Set(BLK.accounts.map(x=>String(x).toLowerCase().replace(/^@/,'')));
+    const accs = DATA.accounts.slice().sort((a,b)=> (blocked.has(b.handle.toLowerCase())?1:0)-(blocked.has(a.handle.toLowerCase())?1:0) || a.handle.localeCompare(b.handle));
+    if(!accs.length){ box.innerHTML='<div class="mgr-empty">暂无账号</div>'; return; }
+    box.innerHTML = accs.map(a=>{
+      const isBlk = blocked.has(a.handle.toLowerCase());
+      const name = (a.name||a.handle).slice(0,1).toUpperCase();
+      return `<div class="mgr-row">
+        <div class="av" style="background:${a.accent||'#6b7688'}">${esc(name)}</div>
+        <div class="nm">${esc(a.name||a.handle)}<small>@${esc(a.handle)}</small></div>
+        <button class="del ${isBlk?'addback':''}" data-acc="${esc(a.handle)}">${isBlk?'恢复':'拉黑'}</button>
+      </div>`;
+    }).join('');
+    box.onclick = e => {
+      const b = e.target.closest('[data-acc]'); if(!b) return;
+      const h = b.dataset.acc, low = h.toLowerCase();
+      const set = new Set(BLK.accounts.map(x=>String(x).toLowerCase().replace(/^@/,'')));
+      if(set.has(low)){ BLK.accounts = BLK.accounts.filter(x=>String(x).toLowerCase().replace(/^@/,'')!==low); }
+      else { BLK.accounts.push(h); }
+      saveLocal(); renderAcc();
+      setStatus('已'+(set.has(low)?'恢复':'拉黑')+' @'+h+'（本机即时生效，记得同步云端）');
+      renderKpis(); renderSources(); render();
+    };
+  }
+  function renderKw(){
+    const box = document.getElementById('mgrKwList');
+    if(!BLK.keywords.length){ box.innerHTML='<div class="mgr-empty">暂无屏蔽关键词</div>'; return; }
+    box.innerHTML = BLK.keywords.map((k,idx)=>`<div class="mgr-row">
+      <div class="av" style="background:#6b7688">#</div>
+      <div class="nm">${esc(k)}</div>
+      <button class="del" data-kw="${idx}">删除</button>
+    </div>`).join('');
+    box.onclick = e => {
+      const b = e.target.closest('[data-kw]'); if(!b) return;
+      const k = BLK.keywords[+b.dataset.kw];
+      BLK.keywords = BLK.keywords.filter((_,i)=>i!==+b.dataset.kw);
+      saveLocal(); renderKw();
+      setStatus('已删除关键词「'+k+'」（本机即时生效，记得同步云端）');
+      renderKpis(); renderSources(); render();
+    };
+  }
+  function addKw(){
+    const inp = document.getElementById('kwInput');
+    const v = inp.value.trim(); if(!v) return;
+    if(!BLK.keywords.some(k=>k.toLowerCase()===v.toLowerCase())) BLK.keywords.push(v);
+    inp.value=''; saveLocal(); renderKw();
+    setStatus('已添加关键词「'+v+'」（本机即时生效，记得同步云端）');
+    renderKpis(); renderSources(); render();
+  }
+  document.getElementById('kwAdd').onclick = addKw;
+  document.getElementById('kwInput').addEventListener('keydown', e=>{ if(e.key==='Enter') addKw(); });
+
+  document.querySelectorAll('.mgr-tabs button').forEach(t=>{
+    t.onclick = ()=>{
+      document.querySelectorAll('.mgr-tabs button').forEach(x=>x.classList.remove('on'));
+      document.querySelectorAll('.mgr-pane').forEach(x=>x.classList.remove('on'));
+      t.classList.add('on');
+      document.getElementById(t.dataset.tab==='acc'?'paneAcc':'paneKw').classList.add('on');
+    };
+  });
+  btn.onclick = ()=>{ modal.classList.add('on'); renderAcc(); renderKw(); refreshBadge(); };
+  document.getElementById('mgrClose').onclick = ()=>modal.classList.remove('on');
+  modal.addEventListener('click', e=>{ if(e.target===modal) modal.classList.remove('on'); });
+
+  // Token
+  const saved = localStorage.getItem(TOKEN_KEY)||'';
+  tokenInput.value = saved;
+  document.getElementById('ghTokenSave').onclick = ()=>{
+    localStorage.setItem(TOKEN_KEY, tokenInput.value.trim());
+    setStatus(tokenInput.value.trim()?'Token 已保存到本机':'Token 已清除', tokenInput.value.trim()?'ok':'');
+  };
+
+  // 同步到云端：更新 blocked.json，触发 workflow 重建
+  document.getElementById('mgrSync').onclick = async ()=>{
+    const tok = tokenInput.value.trim();
+    if(!tok){ setStatus('请先在上方填写 GitHub Token 才能同步云端','err'); return; }
+    const syncBtn = document.getElementById('mgrSync');
+    syncBtn.disabled = true; setStatus('正在同步…');
+    try{
+      // 1. 取当前文件 sha（不存在则 404）
+      const meta = {accounts:BLK.accounts, keywords:BLK.keywords};
+      let sha = null;
+      const g = await fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}?ref=main`,
+        {headers:{Authorization:'Bearer '+tok, Accept:'application/vnd.github+json'}});
+      if(g.ok){ sha = (await g.json()).sha; }
+      // 2. PUT 更新
+      const body = {message:'chore: update blocklist via web panel',
+        content:btoa(unescape(encodeURIComponent(JSON.stringify(meta,null,2)))),
+        branch:'main'};
+      if(sha) body.sha = sha;
+      const put = await fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}`,
+        {method:'PUT', headers:{Authorization:'Bearer '+tok, Accept:'application/vnd.github+json','Content-Type':'application/json'}, body:JSON.stringify(body)});
+      if(!put.ok) throw new Error('PUT HTTP '+put.status);
+      // 3. 触发抓取（新配置立即生效：不采集、重新生成页面）
+      await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/x_fetch.yml/dispatches`,
+        {method:'POST', headers:{Authorization:'Bearer '+tok, Accept:'application/vnd.github+json','Content-Type':'application/json'},
+         body:JSON.stringify({ref:'main', inputs:{chain:'off'}})});
+      setStatus('✓ 已同步云端，下一轮抓取将按新黑名单执行', 'ok');
+    }catch(err){
+      setStatus('同步失败：'+String(err).slice(0,60)+'（本机改动仍生效）','err');
+    }finally{ syncBtn.disabled = false; }
+  };
+
+  refreshBadge();
+})();
+
 renderKpis(); renderSources(); render();
 </script>
 <div id="lightbox">
@@ -703,6 +941,45 @@ renderKpis(); renderSources(); render();
   <img id="lbImg" src="" alt="">
   <div class="lb-nav lb-next" onclick="lbStep(1)">›</div>
   <div class="lb-cnt" id="lbCnt"></div>
+</div>
+
+<button id="toTop" title="返回顶部" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div id="mgrModal">
+  <div class="mgr-box">
+    <div class="mgr-hd">
+      <h2>⚙ 屏蔽管理</h2>
+      <span class="x" id="mgrClose">×</span>
+    </div>
+    <div class="mgr-tabs">
+      <button data-tab="acc" class="on">账号拉黑</button>
+      <button data-tab="kw">关键词屏蔽</button>
+    </div>
+    <div class="mgr-body">
+      <div class="mgr-pane on" id="paneAcc">
+        <div class="mgr-hint">拉黑的账号：不再抓取、不再入库、页面不展示。点右侧按钮拉黑/恢复。</div>
+        <div id="mgrAccList"></div>
+      </div>
+      <div class="mgr-pane" id="paneKw">
+        <div class="mgr-hint">含屏蔽关键词的推文：不采集、不入库、不展示（按正文子串匹配，忽略大小写）。</div>
+        <div class="mgr-add">
+          <input id="kwInput" placeholder="输入关键词后回车或点添加" maxlength="40">
+          <button id="kwAdd">添加</button>
+        </div>
+        <div id="mgrKwList"></div>
+      </div>
+    </div>
+    <div class="mgr-token">
+      <input id="ghToken" type="password" placeholder="GitHub Token（填一次，用于同步到云端，仅存本机浏览器）">
+      <button id="ghTokenSave">保存</button>
+    </div>
+    <div class="mgr-ft">
+      <span class="status" id="mgrStatus">改动即时生效于本机；同步云端后才会真正停止采集</span>
+      <button class="sync" id="mgrSync">↑ 同步到云端</button>
+    </div>
+  </div>
 </div>
 </body>
 </html>
