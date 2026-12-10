@@ -114,7 +114,7 @@ def build_items(rows, days=0, max_items=1000):
     return items
 
 
-def build_payload(items, last_sync=None, total_all=None, history_total=None):
+def build_payload(items, last_sync=None, total_all=None, history_total=None, blocklist=None):
     now = int(datetime.datetime.now().timestamp())
     acc_rows = {}
     for i in items:
@@ -147,6 +147,7 @@ def build_payload(items, last_sync=None, total_all=None, history_total=None):
         "groups": meta.GROUPS,
         "accounts": accounts,
         "items": items,
+        "blocklist": blocklist or {"accounts": [], "keywords": []},
         "view": {"count": len(items), "cn": cn},
     }
 
