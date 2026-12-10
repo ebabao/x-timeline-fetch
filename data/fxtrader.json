@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130940126763385076",
+  "time": "Thu Dec 10 08:18:11 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "有网友发布视频称，此前陷“刹车门”舆论事件的尊界V800，新交付版本的刹车踏板支架已换成金属件。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1173,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2130939703390318592/vid/avc1/720x1280/GYcPTfFm7S0YeAoQ.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2130940126763385076",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130917118585737306",
   "time": "Thu Dec 10 06:46:46 +0000 2026",
   "user": "fxtrader",
@@ -8127,21 +8144,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2120003061259407379",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119993390263902324",
-  "time": "Tue Nov 10 03:19:46 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 中国10月以美元计进口同比大增41.6%，增速为2021年5月以来最高。",
-  "reply": 0,
-  "like": 7,
-  "rt": 0,
-  "view": 3465,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2119993390263902324",
   "src": "fxtwitter-v2"
  }
 ]

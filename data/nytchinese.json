@@ -14,6 +14,21 @@
   "src": "guest-gql"
  },
  {
+  "id": "2130935550748029203",
+  "time": "Thu Dec 10 08:00:00 +0000 2026",
+  "user": "nytchinese",
+  "name": "纽约时报中文网",
+  "text": "Anthropic和OpenAI称发现互联网加密技术漏洞。这两家公司的研究人员发现椭圆曲线加密技术(ECC)存在弱点，部分银行交易和通信平台使用这种加密技术。这一披露促使科技公司和政府机构紧急加固基础安全系统。https://cn.nytimes.com/technology/20261210/anthropic-ai-encryption-internet-security/?utm_source=tw-nytimeschinese&utm_medium=social&utm_campaign=cur",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1732,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/nytchinese/status/2130935550748029203",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130917978128703731",
   "time": "Thu Dec 10 06:50:11 +0000 2026",
   "user": "nytchinese",
