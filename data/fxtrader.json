@@ -1,5 +1,37 @@
 [
  {
+  "id": "2130870463610212443",
+  "time": "Thu Dec 10 03:41:22 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#后续 美国司法部长布兰奇回应，美国FBI局长帕特尔访问了俄罗斯，称此次访问的目的是讨论在网络安全和反恐等一系列问题上的协调合作。\n\n帕特尔是2013年穆勒之后首位访俄的FBI局长。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1989,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2130870463610212443",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130870304037888501",
+  "time": "Thu Dec 10 03:40:44 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普将会被授予“FBI荣誉特工”称号，并获颁一块表彰他领导和支持执法的牌匾。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1896,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZJetEYbQAAC8Hx.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130870304037888501",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130860855155933298",
   "time": "Thu Dec 10 03:03:12 +0000 2026",
   "user": "fxtrader",
@@ -8113,39 +8145,6 @@
    "https://pbs.twimg.com/media/HWu6AJ3agAAXvhY.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2119992595493638631",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119981078404530223",
-  "time": "Tue Nov 10 02:30:51 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 查询了一下陕西西安沣东新城的情况，财政对土地出让的依赖度极高（接近98%，抗周期能力弱），且2023年的税收高峰主要靠非税带动，属于典型的“造城型”开发区特征。且受土地市场下行、融资平台债务逾期等多重影响，地方资金压力巨大。",
-  "reply": 1,
-  "like": 9,
-  "rt": 1,
-  "view": 2966,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWuviI1asAAxrqB.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWuvi1pa0AAjlu1.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119981078404530223",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119947015060856880",
-  "time": "Tue Nov 10 00:15:29 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国股市高开高走，KOSPI指数涨5%，韩国交易所暂停KOSPI与KOSDAQ暂停程序化买盘。\n日经225指数重返60000点。",
-  "reply": 0,
-  "like": 3,
-  "rt": 0,
-  "view": 2903,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2119947015060856880",
   "src": "fxtwitter-v2"
  }
 ]
