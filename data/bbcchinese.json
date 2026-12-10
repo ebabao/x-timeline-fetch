@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130980860338090149",
+  "time": "Thu Dec 10 11:00:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "上周，一名19岁日本女大学生簗瀬遥（Haruka Yanase）在东京JR马喰町站遭到中国籍留学生张雨轩推下铁轨致死，引起社会广泛关注。\n\n事发后，不少民众到案发现场悼念及献花，除了日本民众，现场也有中国留学生与华人的身影。\n\n嫌疑犯的中国籍身份引起了巨大争议，这让一些在日本生活的华人感到担忧，网络上有人提醒去日本的时候保持低调，中日关系的走向也在这宗悲剧中成为讨论焦点。\n\n有到现场悼念及献花的在日中国人向BBC中文表示，对于簗瀬遥遇害感到悲伤、难过，同时也因为自己的身份，感到心情复杂。",
+  "reply": 1,
+  "like": 5,
+  "rt": 0,
+  "view": 2982,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2130960945187045376/vid/avc1/720x1280/xbwdFTrfFt9uNhBJ.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2130980860338090149",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130958974073680359",
   "time": "Thu Dec 10 09:33:05 +0000 2026",
   "user": "bbcchinese",
@@ -7871,20 +7888,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1724987834556469289",
-  "src": "guest-gql"
- },
- {
-  "id": "1717918454349430928",
-  "time": "Fri Oct 27 14:57:31 +0000 2023",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "李克强的去世对北京来说兹事体大。这不仅是因为这名前总理在卸任后仅几个月就突发心脏病猝逝，还因为他所代表的东西：一种可能与总书记习近平并不契合的治国理政方式。https://t.co/gYeFViu7WW",
-  "reply": 292,
-  "like": 2425,
-  "rt": 285,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1717918454349430928",
   "src": "guest-gql"
  }
 ]

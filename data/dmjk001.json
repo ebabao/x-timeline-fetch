@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130984843643441246",
+  "time": "Thu Dec 10 11:15:53 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "路透：英伟达 CEO 黄仁勋周四将再次面临议员质询，这次是在机密场合",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 380,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZLHaQjaIAAljcH.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2130984843643441246",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130968284447248561",
   "time": "Thu Dec 10 10:10:05 +0000 2026",
   "user": "dmjk001",
@@ -8189,23 +8206,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/dmjk001/status/2116859123639968237",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116853947109662991",
-  "time": "Sun Nov 01 11:24:44 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "转，靠谱性未知，市场传闻，谨慎参考",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 632,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWCTZ-MakAA8PjX.png?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2116853947109662991",
   "src": "fxtwitter-v2"
  }
 ]
