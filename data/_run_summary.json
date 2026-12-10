@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-10T03:56:55Z",
+ "ran_at": "2026-12-10T04:28:33Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 3,
    "total": 500,
    "cn": 491,
-   "cn_new": 2
+   "cn_new": 3
   },
   {
    "handle": "dmjk001",
@@ -32,26 +32,26 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 500,
    "cn": 487,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 245,
-   "cn": 215,
-   "cn_new": 0
+   "new": 1,
+   "total": 246,
+   "cn": 216,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 471,
+   "total": 472,
    "cn": 0,
    "cn_new": 0
   },
@@ -60,27 +60,27 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 279,
-   "cn": 279,
+   "total": 280,
+   "cn": 280,
    "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 495,
-   "cn": 493,
-   "cn_new": 0
+   "new": 1,
+   "total": 496,
+   "cn": 494,
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 117,
    "cn": 116,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "artinmemes",
@@ -139,7 +139,7 @@
   {
    "handle": "maojietrading",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 107,
    "cn": 106,
@@ -158,10 +158,10 @@
    "handle": "RichTerry123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 85,
-   "cn": 69,
-   "cn_new": 0
+   "new": 1,
+   "total": 86,
+   "cn": 70,
+   "cn_new": 1
   },
   {
    "handle": "ShanghaoJin",
@@ -192,17 +192,16 @@
   },
   {
    "handle": "ArtofSpecuycky",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 47,
-   "cn": 45,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "tig88411109",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 127,
    "cn": 127,
