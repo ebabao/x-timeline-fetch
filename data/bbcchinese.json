@@ -1,5 +1,37 @@
 [
  {
+  "id": "2130998872604656063",
+  "time": "Thu Dec 10 12:11:37 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "观看完整纪录片：https://www.youtube.com/watch?v=4QO1Io4IrOE",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 636,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2130998872604656063",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2130995961615040904",
+  "time": "Thu Dec 10 12:00:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "BBC最新纪录片揭露，一个不断扩大的地下诈骗网络正锁定中国年轻求职者。他们以能够安排稳定的公职或国有企业职位为诱饵，向求职者收取数万美元费用。\n\n“小晒”便是受害者之一。为了替他争取一份国企工作和较为安稳的未来，他的家人甚至负债筹措资金，支付高达3.4万美元的费用。\n\n然而，最终他获得的薪资远低于对方当初承诺的待遇，期待中的稳定工作与人生规划也化为泡影。",
+  "reply": 3,
+  "like": 8,
+  "rt": 1,
+  "view": 3129,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2130982721178779648/vid/avc1/608x1080/Ki3QDQlTd9ejseHc.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2130995961615040904",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130980860338090149",
   "time": "Thu Dec 10 11:00:03 +0000 2026",
   "user": "bbcchinese",
@@ -7860,34 +7892,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1729724904759517338",
-  "src": "guest-gql"
- },
- {
-  "id": "1725795347602260246",
-  "time": "Sat Nov 18 08:37:29 +0000 2023",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "“我现在对我们国家足球队呢，我不敢肯定他们的水平。”\n\n在一段罕见的影片中，中国国家主席习近平与泰国总理赛塔（Srettha Thavisin）兴致勃勃地聊起足球，并对中国足球队表示信心不足。\n\n据泰国政府社交媒体账号发布的影片，两名领导人是在亚太经合组织（APEC）峰会期间，在等候入场时进行了寒暄。 https://t.co/TL4vi8EcLt",
-  "reply": 1366,
-  "like": 9432,
-  "rt": 1536,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1725795347602260246",
-  "src": "guest-gql"
- },
- {
-  "id": "1724987834556469289",
-  "time": "Thu Nov 16 03:08:43 +0000 2023",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在美国总统拜登（Joe Biden）就与中国领导人习近平的会晤召开记者会后，当他走下讲台时，有记者追问他是否还会称呼习近平为“独裁者”。\n\n拜登再次重申他认为习近平是“独裁者”，称因为“他管理的国家是一个共产主义国家”。 https://t.co/zZmE2XfLM4",
-  "reply": 712,
-  "like": 5102,
-  "rt": 989,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1724987834556469289",
   "src": "guest-gql"
  }
 ]
