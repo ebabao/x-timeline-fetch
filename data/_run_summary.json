@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-10T14:50:04Z",
+ "ran_at": "2026-12-10T15:18:30Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -51,7 +51,7 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 480,
+   "total": 481,
    "cn": 0,
    "cn_new": 0
   },
@@ -68,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 498,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -86,28 +86,28 @@
    "handle": "artinmemes",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 97,
    "cn": 97,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "TJ_Research",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 122,
    "cn": 112,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 188,
-   "cn": 185,
-   "cn_new": 0
+   "new": 1,
+   "total": 189,
+   "cn": 186,
+   "cn_new": 1
   },
   {
    "handle": "tychozzz",
@@ -176,10 +176,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 302,
-   "cn": 296,
-   "cn_new": 0
+   "new": 2,
+   "total": 304,
+   "cn": 298,
+   "cn_new": 2
   },
   {
    "handle": "peng_hellen",
@@ -212,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 5,
+   "new": 7,
    "total": 500,
-   "cn": 490,
-   "cn_new": 5
+   "cn": 491,
+   "cn_new": 7
   },
   {
    "handle": "darrencao2024",
@@ -239,19 +239,19 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 241,
    "cn": 240,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 230,
-   "cn": 209,
-   "cn_new": 0
+   "new": 1,
+   "total": 231,
+   "cn": 210,
+   "cn_new": 1
   },
   {
    "handle": "octopusycc",
@@ -266,19 +266,19 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 212,
-   "cn": 205,
-   "cn_new": 1
+   "new": 3,
+   "total": 215,
+   "cn": 208,
+   "cn_new": 3
   },
   {
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 137,
    "cn": 124,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LeoYuen13",
@@ -293,8 +293,8 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 207,
+   "new": 1,
+   "total": 208,
    "cn": 190,
    "cn_new": 0
   },
