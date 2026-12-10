@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130853851846902016",
+  "time": "Thu Dec 10 02:35:22 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国联邦通信委员会（FCC）主席卡尔表示，FCC计划把一些新的技术产品进口列入基于国家安全理由禁止进入美国的电信相关产品清单。\n\n“我们将继续在明年以及之后向清单增加新的产品类别。”但不希望突然实施政策，给消费者带来严重冲击，因此需要提前安排合理的过渡期。\n\n路透社此前报道，FCC可能利用这份清单，禁止进口中国新型号的光收发模块。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 2899,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZJQGx1bIAABg2Z.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130853851846902016",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130844750723064053",
   "time": "Thu Dec 10 01:59:12 +0000 2026",
   "user": "fxtrader",
@@ -8131,21 +8148,6 @@
    "https://pbs.twimg.com/media/HWsJHe4b0AAAB5j.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2119799582762971570",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119792895146574079",
-  "time": "Mon Nov 09 14:03:04 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 翻墙的需求把这些VPS服务商都给惯坏了，不按带宽计费，要按流量，而且还是双向流量都计费。",
-  "reply": 4,
-  "like": 13,
-  "rt": 0,
-  "view": 4507,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2119792895146574079",
   "src": "fxtwitter-v2"
  }
 ]
