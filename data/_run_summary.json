@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-10T06:28:40Z",
+ "ran_at": "2026-12-10T06:56:47Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 4,
+   "new": 1,
    "total": 500,
    "cn": 491,
-   "cn_new": 4
+   "cn_new": 1
   },
   {
    "handle": "dmjk001",
@@ -32,16 +32,16 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 487,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 248,
    "cn": 217,
    "cn_new": 0
@@ -59,19 +59,19 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 281,
-   "cn": 281,
-   "cn_new": 1
+   "new": 2,
+   "total": 283,
+   "cn": 283,
+   "cn_new": 2
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 497,
    "cn": 495,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -212,10 +212,10 @@
    "handle": "bboczeng",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 8,
+   "new": 10,
    "total": 500,
    "cn": 492,
-   "cn_new": 8
+   "cn_new": 10
   },
   {
    "handle": "darrencao2024",
@@ -246,11 +246,12 @@
   },
   {
    "handle": "yijiangren",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 223,
+   "cn": 203,
+   "cn_new": 0
   },
   {
    "handle": "octopusycc",
@@ -265,19 +266,19 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 209,
-   "cn": 202,
-   "cn_new": 0
+   "new": 1,
+   "total": 210,
+   "cn": 203,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 132,
-   "cn": 119,
-   "cn_new": 0
+   "new": 1,
+   "total": 133,
+   "cn": 120,
+   "cn_new": 1
   },
   {
    "handle": "LeoYuen13",
