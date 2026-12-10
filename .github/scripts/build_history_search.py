@@ -19,6 +19,26 @@ import sqlite3
 import argparse
 import datetime
 
+BLOCKLIST_FILE = "blocked.json"
+
+
+def load_blocklist(root):
+    accs, kws = set(), []
+    try:
+        d = json.load(open(os.path.join(root, BLOCKLIST_FILE), encoding="utf-8"))
+        accs = {str(x).strip().lstrip("@").lower() for x in d.get("accounts", []) if str(x).strip()}
+        kws = [str(x).strip().lower() for x in d.get("keywords", []) if str(x).strip()]
+    except Exception:
+        pass
+    return accs, kws
+
+
+def blocked_text(text, keywords):
+    if not keywords or not text:
+        return False
+    low = str(text).lower()
+    return any(k in low for k in keywords)
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -33,12 +53,19 @@ def main():
     out = args.out or os.path.join(root, "docs", "history.html")
 
     conn = sqlite3.connect(args.db)
+    blocked_accs, blocked_kws = load_blocklist(root)
     rows = [[str(r[0]), int(r[1] or 0), r[2] or "", r[3] or "",
              r[4] or "", r[5] or "", r[6] or "[]"]
             for r in conn.execute(
                 "SELECT id, ts, user, name, text, url, media FROM tweets ORDER BY ts DESC")]
+    # 展示层再过滤一遍黑名单（即使历史库有残留也不展示）
+    if blocked_accs or blocked_kws:
+        before = len(rows)
+        rows = [r for r in rows if r[2].lower() not in blocked_accs
+                and not blocked_text(r[4], blocked_kws)]
+        print("检索页黑名单过滤: {} -> {} 条".format(before, len(rows)))
     total = len(rows)
-    accounts = conn.execute("SELECT COUNT(DISTINCT user) FROM tweets").fetchone()[0]
+    accounts = len(set(r[2] for r in rows))
     cn = conn.execute("SELECT COUNT(*) FROM tweets WHERE text LIKE '%[一-龥]%'").fetchone()[0]
     # 用 Python 精确统计中文
     cjk = re.compile(r"[\u4e00-\u9fff]")
