@@ -1,5 +1,37 @@
 [
  {
+  "id": "2131012003074625636",
+  "time": "Thu Dec 10 13:03:48 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "观看完整纪录片： https://www.youtube.com/watch?v=4QO1Io4IrOE",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 2066,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131012003074625636",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131011872065515660",
+  "time": "Thu Dec 10 13:03:17 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "BBC Eye最新纪录片揭露，中国正出现一个日益壮大的诈骗网络，以能够获得国企稳定工作的虚假承诺为诱饵，向急切寻找工作的人收取数万美元的费用。\n\n卧底记者接触到一名关键的招聘中介，对方声称自己是这项涉及数百万美元生意的核心人物。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 2804,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131008585715044353/vid/avc1/608x1080/QDvqEQyvcxDOs9hI.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131011872065515660",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130998872604656063",
   "time": "Thu Dec 10 12:11:37 +0000 2026",
   "user": "bbcchinese",
@@ -7864,34 +7896,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1746159024066945285",
-  "src": "guest-gql"
- },
- {
-  "id": "1731364532902367401",
-  "time": "Sun Dec 03 17:27:26 +0000 2023",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "目前因牵涉壹传媒创办人黎智英“勾结境外势力危害国家安全”案件，正保释候查的香港民主派活动人士周庭，在社交媒体上宣布自己已在加拿大多伦多升学，预计不会依令于本月返港向警察报到，即“弃保潜逃”。 https://t.co/atYhptq9bw",
-  "reply": 484,
-  "like": 2678,
-  "rt": 420,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1731364532902367401",
-  "src": "guest-gql"
- },
- {
-  "id": "1729724904759517338",
-  "time": "Wed Nov 29 04:52:08 +0000 2023",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在发布了一条“蛋炒饭”教学影片后，拥有千万粉丝的中国网红厨师王刚身陷“侮辱英烈”风波，他被指影射中共前领导人毛泽东长子毛岸英之死。王刚随后发布视频致歉。https://t.co/suVvQLZGoQ",
-  "reply": 487,
-  "like": 2630,
-  "rt": 314,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1729724904759517338",
   "src": "guest-gql"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131009420670967952",
+  "time": "Thu Dec 10 12:53:32 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "不要碰任何贫穷的东西\n\n包括道德绑架、思想内耗。等等",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 994,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2131009420670967952",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130916432741535951",
   "time": "Thu Dec 10 06:44:02 +0000 2026",
   "user": "cnfinancewatch",
@@ -7651,23 +7666,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2125413529134272916",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125399415011864708",
-  "time": "Wed Nov 25 01:21:23 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "阿克曼支持黄仁勋回归\n\n同时认为：\n\n市场见底了",
-  "reply": 2,
-  "like": 2,
-  "rt": 0,
-  "view": 1223,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2125399333805907968/vid/avc1/1920x1080/gdkv1b8nLlbccloc.mp4?tag=29"
-  ],
-  "url": "https://x.com/cnfinancewatch/status/2125399415011864708",
   "src": "fxtwitter-v2"
  }
 ]
