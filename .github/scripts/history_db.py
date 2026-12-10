@@ -53,6 +53,28 @@ CREATE INDEX IF NOT EXISTS idx_ts ON tweets(ts);
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
 
+BLOCKLIST_FILE = "blocked.json"
+
+
+def load_blocklist(root):
+    """返回 (拉黑账号集合小写, 屏蔽关键词列表小写)。"""
+    accs, kws = set(), []
+    fp = os.path.join(root, BLOCKLIST_FILE)
+    try:
+        d = json.load(open(fp, encoding="utf-8"))
+        accs = {str(x).strip().lstrip("@").lower() for x in d.get("accounts", []) if str(x).strip()}
+        kws = [str(x).strip().lower() for x in d.get("keywords", []) if str(x).strip()]
+    except Exception:
+        pass
+    return accs, kws
+
+
+def blocked_text(text, keywords):
+    if not keywords or not text:
+        return False
+    low = str(text).lower()
+    return any(k in low for k in keywords)
+
 
 def parse_ts(t):
     if not t:
@@ -79,13 +101,22 @@ def main():
     db_path = args.db or os.path.join(args.datadir, "history.db")
 
     fresh = not os.path.exists(db_path)
+    root = os.path.dirname(os.path.abspath(__file__))
+    root = os.path.dirname(os.path.dirname(root))  # repo root
+    blocked_accs, blocked_kws = load_blocklist(root)
+
     conn = sqlite3.connect(db_path)
     conn.executescript(SCHEMA)
     before = conn.execute("SELECT COUNT(*) FROM tweets").fetchone()[0]
 
-    # 清理已剔除账号的记录（防止旧 checkout 复活的 JSON 把它们带回库里）
-    for h in REMOVED_ACCOUNTS:
-        conn.execute("DELETE FROM tweets WHERE user=?", (h,))
+    # 清理已剔除/拉黑账号的记录（拉黑后：不入库、从历史库删除）
+    for h in REMOVED_ACCOUNTS | blocked_accs:
+        conn.execute("DELETE FROM tweets WHERE lower(user)=?", (h.lower(),))
+    # 关键词屏蔽：从历史库删除命中正文
+    if blocked_kws:
+        for tid, text in conn.execute("SELECT id, text FROM tweets").fetchall():
+            if blocked_text(text, blocked_kws):
+                conn.execute("DELETE FROM tweets WHERE id=?", (tid,))
 
     inserted = 0
     skipped_bad = 0
@@ -94,7 +125,7 @@ def main():
         if name.startswith("_"):
             continue
         handle = name[:-5]
-        if handle in REMOVED_ACCOUNTS:
+        if handle.lower() in REMOVED_ACCOUNTS or handle.lower() in blocked_accs:
             continue
         try:
             data = json.load(open(fp, encoding="utf-8"))
@@ -109,6 +140,11 @@ def main():
         for t in data:
             tid = str(t.get("id") or "")
             if not tid:
+                continue
+            if blocked_text(t.get("text"), blocked_kws):
+                continue
+            tuser = str(t.get("user") or handle).lower()
+            if tuser in blocked_accs or tuser in REMOVED_ACCOUNTS:
                 continue
             cur = conn.execute(
                 "INSERT OR IGNORE INTO tweets VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
