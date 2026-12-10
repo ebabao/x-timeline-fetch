@@ -1,23 +1,23 @@
 {
- "ran_at": "2026-12-10T01:59:01Z",
+ "ran_at": "2026-12-10T02:27:13Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 4,
+   "new": 6,
    "total": 500,
    "cn": 491,
-   "cn_new": 3
+   "cn_new": 6
   },
   {
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 443,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -59,19 +59,19 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
-   "total": 277,
-   "cn": 277,
-   "cn_new": 2
+   "new": 1,
+   "total": 278,
+   "cn": 278,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 494,
    "cn": 492,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -222,9 +222,9 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 203,
-   "cn": 190,
-   "cn_new": 0
+   "total": 204,
+   "cn": 191,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",

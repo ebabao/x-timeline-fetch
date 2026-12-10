@@ -1,5 +1,22 @@
 [
  {
+  "id": "2130844750723064053",
+  "time": "Thu Dec 10 01:59:12 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "一则不算新闻的快讯引发大乌龙，两分钟内就让英伟达市值波动超过5000亿美元。\n\n彭博终端按照英伟达季度报告的总结性内容，写“黄仁勋于2026年11月11日因违反行为准则而辞职”，但交易员将其解读为新的辞职消息，导致英伟达股价一度插针7%。\n\n神经已经紧绷到连旧消息都能引发踩踏。",
+  "reply": 7,
+  "like": 11,
+  "rt": 1,
+  "view": 5435,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZJHBWraIAAiDDO.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2130844750723064053",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2130843680839991593",
   "time": "Thu Dec 10 01:54:57 +0000 2026",
   "user": "fxtrader",
@@ -8129,23 +8146,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2119792895146574079",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119770176954806746",
-  "time": "Mon Nov 09 12:32:48 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "谷歌据悉将推出两个新版本的张量处理单元（TPU）系统，向英伟达发起挑战。谷歌的新款TPU 8TX和TPU 8I Max将用于处理更多专业化任务。\n\n#行情 谷歌盘前拉升上涨2.3%，英伟达盘前跌近6%。",
-  "reply": 1,
-  "like": 5,
-  "rt": 1,
-  "view": 2246,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWrvu-ZbYAAr0b9.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2119770176954806746",
   "src": "fxtwitter-v2"
  }
 ]
