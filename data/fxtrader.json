@@ -1,5 +1,41 @@
 [
  {
+  "id": "2131207664025960623",
+  "time": "Fri Dec 11 02:01:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "FBI做背景审查，本来是为了找出可能被外国情报机构拿来要挟官员的把柄。\n民主党议员拉斯金披露，现在这些把柄本身被一个黑客勒索团伙偷走。被窃数据包括白宫工作人员、联邦法官和国会幕僚的“安全许可调查材料”，涉及行政、立法、司法三大分支，至少影响10万人。\n\n美国众议院司法委员会首席民主党议员杰米·拉斯金致信FBI局长帕特尔称，黑客组织ShinyHunters今年9月入侵FBI招聘门户网站，窃取了至少10万人的个人信息，最终人数“很可能显著更高”。拉斯金要求帕特尔在年底前到委员会作证。\n\n据报道，ShinyHunters利用了网站一个没有打补丁的漏洞，窃取的数据包括姓名、住址、职位和社会安全号码。该组织9月就声称拿走了2-3TB数据；当时还声称掌握几乎覆盖FBI约3.5万名员工的记录。黑客曾告诉媒体TechCrunch，他们没有向FBI索要赎金，而是要求FBI更正有关他们的“不实信息”。\n\n拉斯金称，11月FBI的国家犯罪信息中心（NCIC）也遭入侵，官员称是中国黑客所为。NCIC存有超过1800万条记录，包括与执法部门合作的线人和家暴受害者的姓名，供警察、检察官和法官使用。拉斯金指控帕特尔指示FBI人员“不要把调查写成书面材料”，还限制了对受影响的州和地方机构以及联邦检察官办公室的通报。\n\n拉斯金把问题归咎于“极端疏忽”，以及联邦网络安全人员被裁减、FBI把网络案件的探员抽调去做移民执法。\n\n#观察 FBI局长最近很忙，先是因为访俄和芯片ETF交易被追问，现在FBI自己的数据安全问题也被追责。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1570,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZOM35_bQAA8kSY.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZOM--KbQAALMxN.png?name=orig",
+   "https://pbs.twimg.com/media/HZONJSmbwAAfWpX.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2131207664025960623",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131199812246950218",
+  "time": "Fri Dec 11 01:30:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 A股周五开盘，上证指数跌0.99%，深证成指跌2.07%，创业板指跌2.78%。光刻机、CPO、MLCC概念跌幅居前。",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 3884,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZOK7RyasAAzZXy.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2131199812246950218",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131162165650567178",
   "time": "Thu Dec 10 23:00:30 +0000 2026",
   "user": "fxtrader",
@@ -8112,39 +8148,6 @@
    "https://pbs.twimg.com/media/HWz45HdaMAA_gpO.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120344663685316749",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120339416568992240",
-  "time": "Wed Nov 11 02:14:45 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "据CNBC报道，在黄仁勋承认出轨的第二天，即返回英伟达总部办公并主持高层闭门晨会，会议开篇就出轨事件向员工致歉。周二依旧到岗办公。目前距离英伟达季度财报发布仅剩一周。\n\n不少员工曾将黄仁勋视作不会犯错的英雄和榜样，在出轨事件后，内部氛围低落，员工普遍感到震惊，难以接受。",
-  "reply": 3,
-  "like": 8,
-  "rt": 1,
-  "view": 2245,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWzzvWIaMAAHlDf.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWz1BssbsAAV5jA.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120339416568992240",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120336102263521694",
-  "time": "Wed Nov 11 02:01:35 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#X热点新闻核实 黄仁勋夫人Lori Huang目前并未对黄仁勋出轨事件发表任何公开声明、采访或回应。\n\n❌视频的开头提到“28年来”——事实上两人婚姻是从1985年开始，至今为41年，为明显错误。",
-  "reply": 1,
-  "like": 17,
-  "rt": 1,
-  "view": 4397,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2120336102263521694",
   "src": "fxtwitter-v2"
  }
 ]

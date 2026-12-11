@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131204134477218202",
+  "time": "Fri Dec 11 01:47:16 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "（路透社）——全球股市周五大幅下跌，因融资担忧重燃冲击 AI 板块，引发科技股抛售，并推动投资者转向债券和美元等避险资产。",
+  "reply": 0,
+  "like": 4,
+  "rt": 2,
+  "view": 1278,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZOO0bTaMAAVY9d.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2131204134477218202",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131182088523338046",
   "time": "Fri Dec 11 00:19:40 +0000 2026",
   "user": "dmjk001",
@@ -8192,23 +8209,6 @@
    "https://pbs.twimg.com/media/HWGAa-GbcAAdulN.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2117114654816403693",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117091470599664021",
-  "time": "Mon Nov 02 03:08:34 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "转，靠谱性未知，市场传闻，谨慎参考",
-  "reply": 0,
-  "like": 6,
-  "rt": 0,
-  "view": 1562,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWFrdK9agAAbwoT.png?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117091470599664021",
   "src": "fxtwitter-v2"
  }
 ]

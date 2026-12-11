@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131191306445848803",
+  "time": "Fri Dec 11 00:56:17 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "哈萨克斯坦阿斯塔纳一栋住宅大楼发生火警，消防员通加托夫与队员合力救出11名居民，当中包括4名儿童。现场画面可见，通加托夫身上的防护衣一度被火焰包围。事后，他接受了医疗协助。\n\n为表扬他在危急情况下展现的勇气、无私精神，以及尽忠职守的表现，哈萨克斯坦总统托卡耶夫签署法令，向通加托夫颁授“勇气勋章”。",
+  "reply": 2,
+  "like": 31,
+  "rt": 2,
+  "view": 7904,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131191012039311360/vid/avc1/608x1080/_M_cw8QCKgLCqo9u.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131191306445848803",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131181591447703862",
   "time": "Fri Dec 11 00:17:41 +0000 2026",
   "user": "bbcchinese",
@@ -7884,20 +7901,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1757809688018850237",
-  "src": "guest-gql"
- },
- {
-  "id": "1756991806238339152",
-  "time": "Mon Feb 12 10:41:04 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "习近平的反腐运动已开展十年，但并没有停止的迹象。尽管一批又一批官员落马或消失，但从未建立真正独立的反腐败机构，提高透明度，改善法治，而是通过自我监督，永无休止地寻找“害群之马”。他的反腐行动更像是失控的斯大林式的清洗运动。https://t.co/EIRUYkCo5J",
-  "reply": 517,
-  "like": 3569,
-  "rt": 441,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1756991806238339152",
   "src": "guest-gql"
  }
 ]
