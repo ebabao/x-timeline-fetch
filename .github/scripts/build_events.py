@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """从 SQLite 历史库生成「重大事件」聚合页 docs/events.html。
 
-筛选口径：正文含中国关键词 AND 重大事件词，按时间倒序排列（最新在前）。
-- 核心条件：命中中国关键词（中国/北京/人民币/中美/A股/港股等）AND 重大词（政策/关税/芯片/降息/IPO 等）
+筛选口径：正文含彭博 AND 中国关键词 AND 重大事件词，按时间倒序排列（最新在前）。
+- 核心条件：彭博/Bloomberg AND 中国关键词（中国/北京/人民币/中美/A股等）AND 重大词（政策/关税/芯片/降息/IPO 等）
 - 汇总/盘前/复盘/评论类长文直接排除（不是单一事件）
 URL、互动、媒体都来自历史库，与主页同源。
 
@@ -85,7 +85,9 @@ def main():
             continue
         if blocked_text(text, blocked_kws):
             continue
-        # 核心条件：中国关键词 AND 重大词
+        # 核心条件：彭博 AND 中国关键词 AND 重大词
+        if not hits(text, BLOOM):
+            continue
         if not hits(text, CHINA):
             continue
         if NOISE.search(text):
