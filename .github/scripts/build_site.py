@@ -198,6 +198,21 @@ def main():
         args.out, os.path.getsize(args.out) / 1024, len(items),
         len(payload["accounts"]), payload["view"]["cn"]))
 
+    # ── 重大事件页（彭博涉华）：复用同一份历史库，构建失败不影响主页 ──
+    try:
+        import subprocess
+        ev_script = os.path.join(HERE, "build_events.py")
+        ev_tpl = os.path.join(SITE, "events_template.html")
+        ev_out = os.path.join(ROOT, "docs", "events.html")
+        db = os.path.join(args.datadir, "history.db")
+        if os.path.exists(ev_script) and os.path.exists(ev_tpl) and os.path.exists(db):
+            r = subprocess.run([sys.executable, ev_script, "--db", db,
+                                "--template", ev_tpl, "--out", ev_out],
+                               capture_output=True, text=True, timeout=120)
+            print(r.stdout.strip() or r.stderr.strip()[:200])
+    except Exception as e:
+        print("重大事件页构建跳过: {}".format(str(e)[:100]))
+
 
 if __name__ == "__main__":
     main()
