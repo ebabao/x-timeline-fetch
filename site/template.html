@@ -384,10 +384,6 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
         <button data-lang="dual">对照</button>
         <button data-lang="en">原文</button>
       </div>
-      <button class="btn-primary" id="transAll">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h10M9 3v2c0 4-2 7-5 9M6 10c1.5 3 4 5 7 6"/><path d="M13 20l4-9 4 9M14.5 17h5"/></svg>
-        <span id="transAllText">一键中译</span>
-      </button>
     </div>
   </div>
 </header>
@@ -614,8 +610,6 @@ function renderKpis(){
   $('#dot').className = 'dot' + (pend>0 ? ' warn' : '');
   $('#statusText').textContent = pend>0 ? `${pend} 条待译`
     : (st.last_sync ? `同步于 ${rel(st.last_sync)}` : '等待首次同步');
-  $('#transAllText').textContent = pend>0 ? `一键中译 · ${pend}` : '已全部中译';
-  $('#transAll').disabled = false;
 }
 
 /* ── 信源 ── */
@@ -820,24 +814,7 @@ $('#feed').addEventListener('click', async e => {
   }
 });
 
-$('#transAll').onclick = async () => {
-  const pend = DATA.items.filter(i=>!i.zh);
-  if (!pend.length){ S.lang='zh'; [...$('#langSeg').children].forEach(x=>x.classList.toggle('on',x.dataset.lang==='zh')); render(); toast('全部条目均已有中文译文'); return; }
-  const btn = $('#transAll'); btn.disabled = true;
-  let ok = 0;
-  for (const it of pend.slice(0,60)){
-    try{
-      const r = await fetch('api/translate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:it.id})});
-      if (!r.ok) throw 0;
-      const j = await r.json(); if (j.zh){ it.zh = j.zh; ok++; }
-    }catch(_){ break; }
-    $('#transAllText').textContent = `翻译中 ${ok}/${Math.min(pend.length,60)}`;
-  }
-  btn.disabled = false;
-  if (ok){ DATA.stats.cn += ok; DATA.stats.pending = Math.max(0, DATA.stats.pending-ok); renderKpis(); render(); toast(`已翻译 ${ok} 条`); }
-  else { toast('当前为静态视图，无法实时翻译；新推文会在下一轮定时任务后带译文入库'); }
-  $('#transAllText').textContent = '一键中译';
-};
+
 
 let toastTimer;
 function toast(msg){
