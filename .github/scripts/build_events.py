@@ -2,11 +2,12 @@
 # -*- coding: utf-8 -*-
 """从 SQLite 历史库生成「重大事件」聚合页 docs/events.html。
 
-筛选口径：彭博信号 × 中国信号 命中，再按重大事件词 + 时间新鲜度排序。
-- 彭博信号：正文含「彭博 / Bloomberg」
-- 中国信号：含 中国/China/北京/人民币/央行/中美 等
-- 重大加权：政策/关税/芯片/降息/危机/首次/IPO 等，命中越多分越高
-- 汇总/盘前类长文降权（不是单一事件）
+筛选口径：分层信源 × 中国信号 × 重大事件词，按权重 + 时间新鲜度排序。
+- 信源分层：权威外媒（路透中文/BBC中文/NYT中文）+ 财经KOL（包叔/cnfinancewatch/dmjk001/fxtrader/bboczeng）
+- 中国信号：含 中国/北京/人民币/央行/中美/A股/港股 等
+- 重大词：政策/关税/芯片/降息/危机/首次/IPO 等，必须命中至少 1 个
+- 汇总/盘前/复盘/评论类长文直接排除（不是单一事件）
+- 权威外媒额外加权 +2，再按时间新鲜度加分
 URL、互动、媒体都来自历史库，与主页同源。
 
 用法：
@@ -21,7 +22,10 @@ import sqlite3
 import argparse
 import datetime
 
-BLOOM = ["彭博", "bloomberg"]
+# 分层信源：权威外媒涉华即纳入；财经KOL需命中重大词（在 main() 中判断）
+AUTH_SOURCES = {"reuterschina", "bbcchinese", "nytchinese"}
+KOL_SOURCES = {"baoshu88", "cnfinancewatch", "dmjk001", "fxtrader", "bboczeng"}
+BLOOM = ["彭博", "bloomberg"]  # 保留：正文提及彭博的仍然加分
 CHINA = ["中国", "中共", "北京", "上海", "人民币", "中美", "中国经济", "中国央行",
          "习近平", "china", "beijing", "yuan", "pboc", "sino", "中国股市", "a股",
          "港股", "恒生", "国务院", "发改委", "财政部", "商务部"]
@@ -32,7 +36,7 @@ WEIGHT = {
     "芯片": 2, "宣布": 2, "发布": 2, "暂停": 2, "恢复": 2, "出台": 2, "反制": 2,
     "介入": 2, "出手": 2, "计划": 1, "预计": 1,
 }
-NOISE = re.compile(r"盘前信息汇总|热点财经新闻综述|二十条|早间|午间|复盘|盘后|散户热议")
+NOISE = re.compile(r"盘前|盘后|午间|早间|复盘|热点财经新闻综述|二十条|散户热议|信息汇总|市场评论|一周|个人观点|仅供参考")
 BLOCKLIST_FILE = "blocked.json"
 
 
@@ -84,11 +88,22 @@ def main():
             continue
         if blocked_text(text, blocked_kws):
             continue
-        if not hits(text, BLOOM) or not hits(text, CHINA):
+        # 分层信源筛选
+        u = (user or "").lower()
+        if u not in AUTH_SOURCES and u not in KOL_SOURCES:
             continue
-        sc = sum(WEIGHT.get(k, 1) for k in set(hits(text, WEIGHT)))
+        if not hits(text, CHINA):
+            continue
         if NOISE.search(text):
-            sc -= 8
+            continue
+        mh = hits(text, WEIGHT)
+        if not mh:
+            continue
+        sc = sum(WEIGHT.get(k, 1) for k in set(mh))
+        if u in AUTH_SOURCES:
+            sc += 2  # 权威外媒加权
+        if hits(text, BLOOM):
+            sc += 1  # 提及彭博额外加权
         age = (now - ts) / 86400 if ts else 9999
         fresh = 3 if age <= 7 else (1 if age <= 30 else 0)
         try:
