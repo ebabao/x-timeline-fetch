@@ -2,12 +2,10 @@
 # -*- coding: utf-8 -*-
 """从 SQLite 历史库生成「重大事件」聚合页 docs/events.html。
 
-筛选口径：分层信源 × 中国信号 × 重大事件词，按权重 + 时间新鲜度排序。
-- 信源分层：权威外媒（路透中文/BBC中文/NYT中文）+ 财经KOL（包叔/cnfinancewatch/dmjk001/fxtrader/bboczeng）
-- 中国信号：含 中国/北京/人民币/央行/中美/A股/港股 等
-- 重大词：政策/关税/芯片/降息/危机/首次/IPO 等，必须命中至少 1 个
+筛选口径：正文含「彭博 / Bloomberg」即纳入，按重大事件词权重 + 时间新鲜度排序。
+- 核心条件：正文提及彭博/Bloomberg（不限信源、不限中国关键词）
+- 重大加权：政策/关税/芯片/降息/危机/首次/IPO 等，命中越多分越高
 - 汇总/盘前/复盘/评论类长文直接排除（不是单一事件）
-- 权威外媒额外加权 +2，再按时间新鲜度加分
 URL、互动、媒体都来自历史库，与主页同源。
 
 用法：
@@ -88,22 +86,13 @@ def main():
             continue
         if blocked_text(text, blocked_kws):
             continue
-        # 分层信源筛选
-        u = (user or "").lower()
-        if u not in AUTH_SOURCES and u not in KOL_SOURCES:
-            continue
-        if not hits(text, CHINA):
+        # 核心条件：正文含彭博/Bloomberg（不限信源、不限中国关键词）
+        if not hits(text, BLOOM):
             continue
         if NOISE.search(text):
             continue
         mh = hits(text, WEIGHT)
-        if not mh:
-            continue
         sc = sum(WEIGHT.get(k, 1) for k in set(mh))
-        if u in AUTH_SOURCES:
-            sc += 2  # 权威外媒加权
-        if hits(text, BLOOM):
-            sc += 1  # 提及彭博额外加权
         age = (now - ts) / 86400 if ts else 9999
         fresh = 3 if age <= 7 else (1 if age <= 30 else 0)
         try:
