@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131237542515380277",
+  "time": "Fri Dec 11 04:00:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "加迪·艾森科特（Gadi Eisenkot）即将成为以色列新任总理，接替班杰明·内塔尼亚胡（Benjamin Netanyahu）。\n\n这位前以色列国防军总参谋长因直言敢言而闻名，其子曾在加沙战争中阵亡。如今，他将接掌领导以色列。\n\n那么，艾森科特是谁？他将如何改变以色列国内政治，以及与国际盟友的关系？",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 457,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131234586822889472/vid/avc1/608x1080/Ge5T8kddp5wEF2_b.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131237542515380277",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131223586639646858",
   "time": "Fri Dec 11 03:04:33 +0000 2026",
   "user": "bbcchinese",
@@ -7888,20 +7905,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1764534122649919788",
-  "src": "guest-gql"
- },
- {
-  "id": "1763557239011598758",
-  "time": "Fri Mar 01 13:29:45 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "同样是《基本法》第23条的立法咨询，相隔21年后香港的社会气氛和舆论有强烈的反差。\n\n2003年，香港政府曾尝试推动有关维护国家安全的《基本法》第23条立法，引发了数十万人上街抗议，是香港主权移交以来最大规模的游行。 https://t.co/lUktjTLH2F",
-  "reply": 469,
-  "like": 3536,
-  "rt": 842,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1763557239011598758",
   "src": "guest-gql"
  }
 ]
