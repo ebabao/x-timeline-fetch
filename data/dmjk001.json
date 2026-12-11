@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131182088523338046",
+  "time": "Fri Dec 11 00:19:40 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "FT：Nscale 董事会正在就紧急融资进行磋商，包括出售其旗舰数据中心园区的选项，原因是市场动荡推迟了这家英国初创公司计划中的 350 亿美元首次公开发行。",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 1416,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZN6m-wbgAAcAS2.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2131182088523338046",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131179668988690623",
   "time": "Fri Dec 11 00:10:03 +0000 2026",
   "user": "dmjk001",
@@ -8192,24 +8209,6 @@
    "https://pbs.twimg.com/media/HWFrdK9agAAbwoT.png?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2117091470599664021",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117054112097513847",
-  "time": "Mon Nov 02 00:40:07 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 445,
-  "lang": null,
-  "media": [
-   "https://pbs.twimg.com/media/HWFJekja8AAngBF.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWFJfMvacAADhaw.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117054112097513847",
   "src": "fxtwitter-v2"
  }
 ]
