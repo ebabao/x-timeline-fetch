@@ -1,5 +1,25 @@
 [
  {
+  "id": "2131397905856827488",
+  "time": "Fri Dec 11 14:37:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "闲鱼社区今日发布关于规范AI相关商品及服务的治理公告，针对包括境外大模型相关商品及服务、境内外大模型API密钥及中转服务、境内外大模型Token相关商品、AI模型越狱/破解、去除AI生成合成内容标识相关商品及服务、AI深度伪造/滥用工具。\n\n闲鱼要求发布者对照上述范围检查已发布的商品及服务，及时删除不符合要求的商品，不得继续发布或交易上述违规商品及服务。平台核实后，将依据相关法律法规和闲鱼平台相关规则处理违规商品或信息，包括删除违规商品、删除违规信息等；视违规情节，平台可对相关账号采取限制发布、冻结账号等措施。",
+  "reply": 7,
+  "like": 23,
+  "rt": 1,
+  "view": 11129,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZQ9-GZbcAAQiie.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZQ-3oDbIAEXslD.png?name=orig",
+   "https://pbs.twimg.com/media/HZQ-4WyaEAAtAOH.png?name=orig",
+   "https://pbs.twimg.com/media/HZQ-7BtakAAz0-X.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2131397905856827488",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131366111111442634",
   "time": "Fri Dec 11 12:30:54 +0000 2026",
   "user": "fxtrader",
@@ -8137,23 +8157,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2120744998450958371",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120725450536481029",
-  "time": "Thu Nov 12 03:48:43 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "百度创始人李彦宏今日推出大模型交易平台词元所。他表示。李彦宏称，词元所是大模型的交易所，希望汇聚好的模型和模型提供商，让企业乃至个人都能便捷地找到、购买和使用可信的模型Token。\n\n#观察 百度开始下场做中转商。",
-  "reply": 14,
-  "like": 35,
-  "rt": 0,
-  "view": 21101,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW5UDZZaIAAGq3z.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120725450536481029",
   "src": "fxtwitter-v2"
  }
 ]

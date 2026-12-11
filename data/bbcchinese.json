@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131412394005922286",
+  "time": "Fri Dec 11 15:34:49 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "案发后，前往悼念的人群中有中国留学生和在日华人，但他们也成为网络谩骂的目标，有人甚至不敢在外说中文。https://bbc.in/3YmEBb0",
+  "reply": 10,
+  "like": 29,
+  "rt": 5,
+  "view": 6615,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131412394005922286",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131358363929706644",
   "time": "Fri Dec 11 12:00:07 +0000 2026",
   "user": "bbcchinese",
@@ -7909,20 +7924,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1804076662025523222",
-  "src": "guest-gql"
- },
- {
-  "id": "1800348379664322964",
-  "time": "Tue Jun 11 02:04:37 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【最新消息】据美国媒体报道，四名美国大学教师在中国东北部吉林省的一家公园被刺伤，目前正在医院康复。目前尚不清楚袭击者的身份和动机。\n\n美国国务院发言人对BBC表示，国务院已获悉“吉林发生持刀伤人事件的报道”，但该发言人没有提供进一步的细节。\n\n敬请关注BBC News 中文后续报道。 https://t.co/Hnx5je4IEs",
-  "reply": 355,
-  "like": 3082,
-  "rt": 666,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1800348379664322964",
   "src": "guest-gql"
  }
 ]
