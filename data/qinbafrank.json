@@ -1,5 +1,23 @@
 [
  {
+  "id": "2131279424742207906",
+  "time": "Fri Dec 11 06:46:26 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "代币化进程的里程碑，今天纳斯达克和纽交所相继宣布其代币化股票市场即将推出，聊聊美股两大交易所代币化模式的差异以及当下代币化股票模式的两条路径。\n1）纳斯达克计划于27年二季度推出其代币化股票市场Latitude ATS，从一开始就内置当日结算和发行人同意机制。BNY和Kraken的母公司Payward是首批结算对手方。\n2）纽交所选定Clear Street为其代币化股票市场NYSE Digital ATS 的清算经纪商，待监管批准后生效。\n\n该 ATS 将结合 NYSE 的 Pillar 交易撮合基础设施与Clear Street的链上清算、结算及托管服务，旨在支持全天候交易代币化美国股票。\n\n1、聊聊纳斯达克和纽交所代币化模式的差异，纳斯达克Latitude ATS与NYSE Digital ATS在代币化股票赛道上采取了截然不同的路径，核心差异集中在控制权归属、技术栈、进度与结算逻辑上。\n1）代币类型与所有权模型\n（1）Nasdaq Latitude ATS是发行人主导模式，只接受发行人赞助代币（Issuer-Sponsored Tokens，如Nasdaq Equity Tokens/NETs）。上市公司自愿选择是否以及如何代币化其股票；代币转移即代表底层证券所有权的实际转移，发行人或其转账代理保持官方股东登记簿，并保留完整股东权利（投票、分红等）。强调与传统证券监管框架的完全等效，避免第三方“包装”产品。\n\n（2）NYSE Digital ATS则更包容。同时支持发行人主导代币（IST）和第三方托管权益（custodial entitlements / third-party）。合作伙伴包括Securitize、tZERO、Broadridge、Computershare等，允许在监管框架下引入非发行人直接发起的代币化形式（部分场景下发行人有通知/反对窗口，但门槛低于Nasdaq的严格opt-in模式）。更侧重市场覆盖速度与灵活性。\n\n2）底层技术与账本\n（1）Nasdaq模式\n通过Nasdaq Eqlipse Digital基础设施连接Canton Network。已与BNY、Payward完成概念验证（PoC），模拟现金移动、链上资产转移和托管方对账，强调与传统市场基础设施的互操作性。\n\n（2）NYSE模式\n由Clear Street运营基于Avalanche构建的许可链，专门用于结算层，支持代币化股票与稳定币之间的原子交割\n\n3）结算伙伴与机制\n（1）纳斯达克初始结算对手方为Payward（Kraken母公司）+ BNY。支持同日结算（T+0，通过日内净额结算周期）。BNY贡献机构级托管、结算与资产服务；Payward贡献数字资产托管、链上结算经验及全球投资者接入。\n\n（2）纽交所：\nClear Street担任清算经纪商。结合NYSE Pillar匹配引擎，提供即时原子结算（卖家代币化股票 ↔ 买家稳定币），并支持24/7资金存取。体验更接近现货加密市场。\n\n在推进节奏上：\n纳斯达克目标27二季度上线，优先确保与现有市场结构的无缝对接。\n而纽交所则希望更快，目标2026年底前，目前仍待监管批准。节奏更快，意在率先抢占24/7交易窗口。\n\n总体而言：\n纳斯达克选择“谨慎集成”路线，把控制权留给发行人、把代币锚定在官方登记簿上；\n纽交所则了选择“速度优先”路线，通过Clear Street和Avalanche实现更接近加密市场的即时结算与更广的代币覆盖。\n模式路径有差异，但目标都一样、就是为了争夺代币化股票市场。\n\n2、至此代币化股票模式已经很清晰了，之前这里https://x.com/qinbafrank/status/2120515516473479431?a=erng3d_4XTqpRgX-mqc&s=46有聊过OKX与ICE合资公司OKXICE的模式，也提到coinbase和robinhood的模式。再加上之前聊到币安和bieget的代币化模式。\n1）能看出来纳斯达克与OKX ICE都选择发行人主导模式，纳斯达克的发行人主导程度更深，OKX是需要发行人同意即可。\n2）而纽交所、Coinbase、robinhood、币安和Bitget则是第三方托管权益模式，这个模式速度更快，例如币安的Bstocks和Bitget的rToken。\n\n然后币安计划中的代币化IPO则是另一种打造新资产模式，之前这里https://x.com/qinbafrank/status/2127014242390094093?a=fwL7HJNHA8Zk9IYr30k&s=46有聊过。\n\n还是很早就一直聊到的加密未来能做的就是下一代金融体系（链上链下逐步完全融合）的基础设施，做不了的则是大家所期待的移动互联网时代各种各样应用场景。链上金融时代，其所能承载的资产应该从外部引入、或者说多年以后绝大部分有实际业务、现金流支撑的优质资产其实都是直接发在链上的。\n\n但代币化只是第一步，而基于代币化资产的“可组合性”应该是未来竞争的核心关键。",
+  "reply": 1,
+  "like": 3,
+  "rt": 2,
+  "view": 3110,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZPSOrXbkAAy75t.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZPSOrcakAATpoY.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2131279424742207906",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131227878599848387",
   "time": "Fri Dec 11 03:21:37 +0000 2026",
   "user": "qinbafrank",
