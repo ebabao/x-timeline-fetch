@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131223586639646858",
+  "time": "Fri Dec 11 03:04:33 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国移民梁杰财在纽约地铁遇袭身亡，让外界再次关注当地公共交通系统的治安问题。纽约的谋杀案总数和整体暴力罪案都比去年下降，但公共交通系统内的谋杀案数目却增加了一倍多。https://bbc.in/4tTNAfR",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 2645,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131223586639646858",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131191306445848803",
   "time": "Fri Dec 11 00:56:17 +0000 2026",
   "user": "bbcchinese",
@@ -7887,20 +7902,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1763557239011598758",
-  "src": "guest-gql"
- },
- {
-  "id": "1757809688018850237",
-  "time": "Wed Feb 14 16:51:02 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "据台湾中央社周三（2月14日）报导，一艘载有四人的中国大陆快艇闯入金门海域，在遭台湾海巡署人员驱离时翻覆，导致两人死亡。\n\n中国国务院台湾事务办公室对该事件表示“强烈谴责”，并称出事的船只是一艘福建渔船，要求台方“立即查明事件真相”。 https://t.co/RxBETdoz3P",
-  "reply": 645,
-  "like": 2605,
-  "rt": 307,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1757809688018850237",
   "src": "guest-gql"
  }
 ]
