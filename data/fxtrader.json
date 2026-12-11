@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131466690999542196",
+  "time": "Fri Dec 11 19:10:34 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "OpenAI发布新的Astra AI模型GPT-6.3 Astra。\n官方介绍，在Terminal-Bench 4.1上，GPT‑6.3 Astra的得分超过Gemini 4 Neon和Claude Fable 5.2，而每项任务的成本仅为 Fable的十分之一。\n\nChatGPT Plus、Pro 和 Business用户的GPT-6.3 Astra的使用量提升至GPT-6.2 Astra 的3倍。\nhttps://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/",
+  "reply": 4,
+  "like": 7,
+  "rt": 1,
+  "view": 4701,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2131466690999542196",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131397905856827488",
   "time": "Fri Dec 11 14:37:14 +0000 2026",
   "user": "fxtrader",
@@ -8142,21 +8157,6 @@
    "https://pbs.twimg.com/media/HW5yfmwb0AA5rUw.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120758386371527104",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120744998450958371",
-  "time": "Thu Nov 12 05:06:23 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "FT：欧盟与英国将推迟对电动汽车征收10%关税。",
-  "reply": 6,
-  "like": 30,
-  "rt": 0,
-  "view": 21594,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2120744998450958371",
   "src": "fxtwitter-v2"
  }
 ]
