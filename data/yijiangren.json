@@ -1,5 +1,23 @@
 [
  {
+  "id": "2131315895960265121",
+  "time": "Fri Dec 11 09:11:22 +0000 2026",
+  "user": "yijiangren",
+  "name": "Metamental | 方外之域 | #rToken体验官",
+  "text": "MINIMAX暴涨 11月25到现在涨了三倍了\n\n比垃圾zhipu强多了\n\n今天，MiniMax 公布了一项值得关注的消息：内部模型 MIM 正式开启小范围内测，仅向受信任的机构、企业和研究人员开放。\n\n消息出来后，MiniMax 再次成为市场焦点。\n\n这次市场兴奋的核心，在于模型展现出的能力已经延伸到一个相当特殊的领域：密码学。\n\n从 11 月 20 日说起。\n\nMiniMax 曾公布一份密码学研究报告，披露其内部模型 MIM 在自动化密码分析中取得了一系列成果。\n\n模型不仅发现了部分密码算法设计和实现中的漏洞，还在若干公开密码学挑战中解决了此前尚未攻克的问题。\n\n其中包括对部分历史 NIST 标准化候选算法的实际攻击，以及对一些后量子密码方案的密钥恢复。\n\n这意味着，大模型的能力正在从语言理解、代码生成和逻辑推理，进一步延伸到数学分析、算法研究和复杂科研任务。",
+  "reply": 1,
+  "like": 6,
+  "rt": 0,
+  "view": 629,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZP0LzGbIAAUcMW.png?name=orig",
+   "https://pbs.twimg.com/media/HZP0bMWaIAAVTOO.png?name=orig"
+  ],
+  "url": "https://x.com/yijiangren/status/2131315895960265121",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131290601379520983",
   "time": "Fri Dec 11 07:30:51 +0000 2026",
   "user": "Gate_zh",
