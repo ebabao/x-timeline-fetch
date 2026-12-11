@@ -421,6 +421,53 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
 
 <div class="toast" id="toast"></div>
 
+<div id="lightbox">
+  <div class="lb-close" onclick="lbClose()">×</div>
+  <div class="lb-nav lb-prev" onclick="lbStep(-1)">‹</div>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-nav lb-next" onclick="lbStep(1)">›</div>
+  <div class="lb-cnt" id="lbCnt"></div>
+</div>
+
+<button id="toTop" title="返回顶部" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div id="mgrModal">
+  <div class="mgr-box">
+    <div class="mgr-hd">
+      <h2>⚙ 屏蔽管理</h2>
+      <span class="x" id="mgrClose">×</span>
+    </div>
+    <div class="mgr-tabs">
+      <button data-tab="acc" class="on">账号拉黑</button>
+      <button data-tab="kw">关键词屏蔽</button>
+    </div>
+    <div class="mgr-body">
+      <div class="mgr-pane on" id="paneAcc">
+        <div class="mgr-hint">拉黑的账号：不再抓取、不再入库、页面不展示。点右侧按钮拉黑/恢复。</div>
+        <div id="mgrAccList"></div>
+      </div>
+      <div class="mgr-pane" id="paneKw">
+        <div class="mgr-hint">含屏蔽关键词的推文：不采集、不入库、不展示（按正文子串匹配，忽略大小写）。</div>
+        <div class="mgr-add">
+          <input id="kwInput" placeholder="输入关键词后回车或点添加" maxlength="40">
+          <button id="kwAdd">添加</button>
+        </div>
+        <div id="mgrKwList"></div>
+      </div>
+    </div>
+    <div class="mgr-token">
+      <input id="ghToken" type="password" placeholder="GitHub Token（填一次，用于同步到云端，仅存本机浏览器）">
+      <button id="ghTokenSave">保存</button>
+    </div>
+    <div class="mgr-ft">
+      <span class="status" id="mgrStatus">改动即时生效于本机；同步云端后才会真正停止采集</span>
+      <button class="sync" id="mgrSync">↑ 同步到云端</button>
+    </div>
+  </div>
+</div>
+
 <script>
 const DATA = __DATA__;
 
@@ -935,51 +982,5 @@ function toast(msg){
 
 renderKpis(); renderSources(); render();
 </script>
-<div id="lightbox">
-  <div class="lb-close" onclick="lbClose()">×</div>
-  <div class="lb-nav lb-prev" onclick="lbStep(-1)">‹</div>
-  <img id="lbImg" src="" alt="">
-  <div class="lb-nav lb-next" onclick="lbStep(1)">›</div>
-  <div class="lb-cnt" id="lbCnt"></div>
-</div>
-
-<button id="toTop" title="返回顶部" aria-label="返回顶部">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-</button>
-
-<div id="mgrModal">
-  <div class="mgr-box">
-    <div class="mgr-hd">
-      <h2>⚙ 屏蔽管理</h2>
-      <span class="x" id="mgrClose">×</span>
-    </div>
-    <div class="mgr-tabs">
-      <button data-tab="acc" class="on">账号拉黑</button>
-      <button data-tab="kw">关键词屏蔽</button>
-    </div>
-    <div class="mgr-body">
-      <div class="mgr-pane on" id="paneAcc">
-        <div class="mgr-hint">拉黑的账号：不再抓取、不再入库、页面不展示。点右侧按钮拉黑/恢复。</div>
-        <div id="mgrAccList"></div>
-      </div>
-      <div class="mgr-pane" id="paneKw">
-        <div class="mgr-hint">含屏蔽关键词的推文：不采集、不入库、不展示（按正文子串匹配，忽略大小写）。</div>
-        <div class="mgr-add">
-          <input id="kwInput" placeholder="输入关键词后回车或点添加" maxlength="40">
-          <button id="kwAdd">添加</button>
-        </div>
-        <div id="mgrKwList"></div>
-      </div>
-    </div>
-    <div class="mgr-token">
-      <input id="ghToken" type="password" placeholder="GitHub Token（填一次，用于同步到云端，仅存本机浏览器）">
-      <button id="ghTokenSave">保存</button>
-    </div>
-    <div class="mgr-ft">
-      <span class="status" id="mgrStatus">改动即时生效于本机；同步云端后才会真正停止采集</span>
-      <button class="sync" id="mgrSync">↑ 同步到云端</button>
-    </div>
-  </div>
-</div>
 </body>
 </html>
