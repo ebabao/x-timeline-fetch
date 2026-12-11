@@ -353,16 +353,41 @@ $('#more').addEventListener('click',renderPage);
 const params=new URLSearchParams(location.search);
 if(params.get('q')){$('#q').value=params.get('q');state.q=params.get('q')}
 $('#genAt').textContent='库更新于 __GEN__';
-/* 异步加载历史数据（外置 JSON，避免 6MB 内联导致超时白屏） */
+/* 分片加载历史数据：先读 manifest，加载首片秒开，其余后台增量 */
 const loading=document.getElementById('loading');
-fetch('./history_data.json?t='+Date.now())
+const TS=Date.now();
+let PARTS=[], loadedParts=0, allLoaded=false;
+function updateLoadHint(){
+  if(loading){
+    if(allLoaded){ loading.style.display='none'; }
+    else { loading.innerHTML='<div class="big">⌛</div>已加载 '+loadedParts+'/'+PARTS.length+' 片（'+(__TOTAL__)+' 条）· 最近推文已可查询，更早数据后台加载中…'; loading.style.display='flex'; }
+  }
+}
+function loadPart(idx){
+  if(idx>=PARTS.length){ allLoaded=true; updateLoadHint(); return; }
+  fetch('./'+PARTS[idx].file+'?t='+TS)
+    .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+    .then(data=>{
+      HISTORY=HISTORY.concat(data);
+      loadedParts++;
+      applyBlocklist();
+      initUserSelect();
+      updateLoadHint();
+      search();
+      loadPart(idx+1);
+    })
+    .catch(err=>{
+      loadedParts++;
+      updateLoadHint();
+      loadPart(idx+1); // 单片失败跳过，继续后续
+    });
+}
+fetch('./history_manifest.json?t='+TS)
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-  .then(data=>{
-    HISTORY=data;
-    applyBlocklist();
-    initUserSelect();
-    if(loading)loading.style.display='none';
-    search();
+  .then(m=>{
+    PARTS=m.parts||[];
+    if(!PARTS.length)throw new Error('无数据分片');
+    loadPart(0);
   })
   .catch(err=>{
     if(loading)loading.innerHTML='<div class="big">!</div>历史数据加载失败：'+String(err)+'<br>请刷新重试或检查网络';
