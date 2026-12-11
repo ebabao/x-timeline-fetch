@@ -4,8 +4,9 @@
 
 为什么独立成页
 --------------
-全量数据约 4 MB，若塞进主页会拖慢首屏。独立页按需加载，
-主页顶栏只放一个入口链接，两边互不干扰。
+全量数据约 6 MB，若内联进 HTML 会导致页面加载超时（尤其慢网）。
+改为数据外置：HTML 只保留框架（约 20KB 秒开），数据写独立 JSON 文件由页面异步 fetch。
+JSON 走 gzip 压缩传输，且可显示加载进度。
 
 用法：
     python3 build_history_search.py --db data/history.db \
@@ -82,8 +83,7 @@ def main():
 
     tpl = open(template, encoding="utf-8").read()
     payload = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
-    html = (tpl.replace("__DATA__", payload)
-               .replace("__TOTAL__", str(total))
+    html = (tpl.replace("__TOTAL__", str(total))
                .replace("__ACCOUNTS__", str(accounts))
                .replace("__CN__", str(cn))
                .replace("__SPAN__", span)
@@ -91,8 +91,12 @@ def main():
 
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
-    print("检索页生成 %s（%.0f KB · %d 条 · %d 账号 · 中文 %d）"
-          % (out, os.path.getsize(out) / 1024, total, accounts, cn))
+    # 数据外置为独立 JSON，页面异步加载，避免大 HTML 超时
+    data_path = os.path.join(os.path.dirname(out), "history_data.json")
+    open(data_path, "w", encoding="utf-8").write(payload)
+    print("检索页生成 %s（%.0f KB 框架 + %.0f KB 数据 · %d 条 · %d 账号 · 中文 %d）"
+          % (out, os.path.getsize(out) / 1024, os.path.getsize(data_path) / 1024,
+             total, accounts, cn))
 
 
 if __name__ == "__main__":
