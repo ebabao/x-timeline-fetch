@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131366111111442634",
+  "time": "Fri Dec 11 12:30:54 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "内塔尼亚胡的X简介改为“以色列的下一任总理”。",
+  "reply": 7,
+  "like": 21,
+  "rt": 2,
+  "view": 8254,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZQiLMfbcAAF1A2.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2131366111111442634",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131341813629976823",
   "time": "Fri Dec 11 10:54:21 +0000 2026",
   "user": "fxtrader",
@@ -8137,21 +8154,6 @@
    "https://pbs.twimg.com/media/HW5UDZZaIAAGq3z.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120725450536481029",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120713004811747806",
-  "time": "Thu Nov 12 02:59:15 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Yorkville Ives：如果没有黄仁勋，将英伟达的目标价从目前的300美元下调约25%至225美元。",
-  "reply": 5,
-  "like": 7,
-  "rt": 0,
-  "view": 4508,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2120713004811747806",
   "src": "fxtwitter-v2"
  }
 ]
