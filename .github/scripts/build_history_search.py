@@ -91,12 +91,30 @@ def main():
 
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
-    # 数据外置为独立 JSON，页面异步加载，避免大 HTML 超时
-    data_path = os.path.join(os.path.dirname(out), "history_data.json")
-    open(data_path, "w", encoding="utf-8").write(payload)
-    print("检索页生成 %s（%.0f KB 框架 + %.0f KB 数据 · %d 条 · %d 账号 · 中文 %d）"
-          % (out, os.path.getsize(out) / 1024, os.path.getsize(data_path) / 1024,
-             total, accounts, cn))
+    # 数据分片外置：每片 CHUNK 条，页面先加载第一片秒开，其余后台增量加载
+    CHUNK = 1200
+    chunks = [rows[i:i + CHUNK] for i in range(0, len(rows), CHUNK)]
+    chunk_dir = os.path.join(os.path.dirname(out), "history_data")
+    os.makedirs(chunk_dir, exist_ok=True)
+    # 清理旧分片
+    import glob
+    for f in glob.glob(os.path.join(chunk_dir, "part*.json")):
+        os.remove(f)
+    manifest = []
+    for idx, ch in enumerate(chunks):
+        fn = "part{:02d}.json".format(idx)
+        fp = os.path.join(chunk_dir, fn)
+        open(fp, "w", encoding="utf-8").write(
+            json.dumps(ch, ensure_ascii=False, separators=(",", ":")))
+        manifest.append({"file": "history_data/" + fn, "n": len(ch),
+                         "bytes": os.path.getsize(fp)})
+    # manifest：首片+统计，页面先读它
+    mf = {"parts": manifest, "total": total, "accounts": accounts, "cn": cn}
+    open(os.path.join(os.path.dirname(out), "history_manifest.json"), "w",
+         encoding="utf-8").write(json.dumps(mf, ensure_ascii=False))
+    size_kb = sum(m["bytes"] for m in manifest) / 1024
+    print("检索页生成 %s（%.0f KB 框架 + %d 分片共 %.0f KB · %d 条 · %d 账号 · 中文 %d）"
+          % (out, os.path.getsize(out) / 1024, len(manifest), size_kb, total, accounts, cn))
 
 
 if __name__ == "__main__":
