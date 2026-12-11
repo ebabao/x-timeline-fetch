@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131266341172851169",
+  "time": "Fri Dec 11 05:54:27 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "这是五岁的拉布拉多犬Coby。它有一份非常特别的工作：利用灵敏的嗅觉，在苏格兰的泥炭地寻找隐藏其中的毒蛇蝰蛇。\n\nCoby被认为是英国唯一一只受过专门训练、能够寻找这种蛇的狗。在当地进行生态修复工程期间，它会协助找出蛇的栖息地，让这些区域得到保护。",
+  "reply": 1,
+  "like": 7,
+  "rt": 0,
+  "view": 4007,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131265930814693376/vid/avc1/608x1080/0Xf_7vOvSmYLn3vn.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131266341172851169",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131237542515380277",
   "time": "Fri Dec 11 04:00:01 +0000 2026",
   "user": "bbcchinese",
@@ -7891,20 +7908,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1765982868491350462",
-  "src": "guest-gql"
- },
- {
-  "id": "1764534122649919788",
-  "time": "Mon Mar 04 06:11:32 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国全国“两会”本周召开，全国人大发言人宣布，国务院总理李强将不会再于人大闭幕后会见传媒代表。维持了30年的中国总理“两会”记者会传统在此告一段落。 https://t.co/jugrHkfLV0",
-  "reply": 617,
-  "like": 3595,
-  "rt": 632,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1764534122649919788",
   "src": "guest-gql"
  }
 ]

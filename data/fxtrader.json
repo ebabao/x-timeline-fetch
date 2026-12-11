@@ -1,5 +1,37 @@
 [
  {
+  "id": "2131268721540833426",
+  "time": "Fri Dec 11 06:03:54 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "ABC：美国国务卿鲁比奥可能在2027年初离开特朗普政府，为参加2028年美国总统大选做准备。团队正在调整2027年的工作日程，将部分原定外交访问提前，以便在可能离开政府之前完成这些任务。\n\n与鲁比奥共事多年的长期顾问Dan Holler也将离开政府职务，身边人士称，他可能在未来竞选活动中发挥重要作用。\n\n消息人士称，工作人员正在完善一套宣传其过去两年政绩的叙事，同时准备至少一场高规格演讲。",
+  "reply": 1,
+  "like": 11,
+  "rt": 1,
+  "view": 3902,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZPItOAbEAAcqwM.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2131268721540833426",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131263357139431475",
+  "time": "Fri Dec 11 05:42:35 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 韩国KOSPI指数跌幅扩大至5%，SK海力士跌近8%，三星电子跌5.4%。",
+  "reply": 0,
+  "like": 13,
+  "rt": 0,
+  "view": 4398,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2131263357139431475",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131229538457960645",
   "time": "Fri Dec 11 03:28:12 +0000 2026",
   "user": "fxtrader",
@@ -8124,40 +8156,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2120486037759856869",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120444056262337010",
-  "time": "Wed Nov 11 09:10:33 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "10月离岸信托收益征税入库超1200亿元，带动个税收入增近九成\n从国家税务总局获悉，目前，离岸信托收益征税政策过渡期已平稳结束，绝大多数纳税人积极配合，累计申报离岸信托个人所得税超1600亿元，其中10月当月入库超1200亿元，带动了全国10月份个人所得税收入增长近90%。（新华社）",
-  "reply": 2,
-  "like": 16,
-  "rt": 4,
-  "view": 4425,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW1UZ-laMAASekz.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120444056262337010",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120417866935943649",
-  "time": "Wed Nov 11 07:26:29 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "中国出口不仅靠直接份额支撑，更靠全球价值链中的“增加值”渗透。全球（包括美国）在贸易壁垒下，依然深度绑定中国供应链，只是贸易路径发生了转移。",
-  "reply": 0,
-  "like": 6,
-  "rt": 1,
-  "view": 3052,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW07DtDaIAAtoQd.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120417866935943649",
   "src": "fxtwitter-v2"
  }
 ]
