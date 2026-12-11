@@ -108,7 +108,7 @@ header{
 /* ───────────── 指标条 ───────────── */
 .kpis{
   max-width:1560px;margin:0 auto;padding:16px 22px 0;
-  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:12px;
 }
 .kpi{
   background:linear-gradient(170deg,var(--panel),var(--kpi));
@@ -258,7 +258,7 @@ aside{position:sticky;top:66px;display:flex;flex-direction:column;gap:12px;max-h
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 @media (max-width:1180px){
-  .kpis{grid-template-columns:repeat(3,1fr)}
+  .kpis{grid-template-columns:repeat(2,1fr)}
   .main{grid-template-columns:1fr}
   aside{position:static;max-height:none;flex-direction:row;flex-wrap:wrap}
   aside .card{flex:1;min-width:210px}
@@ -605,7 +605,6 @@ function renderKpis(){
   const k = [
     ['库内总量', st.total, '条'],
     ['24h 新增', st.today, '条'],
-    ['信源', st.accounts, '个'],
   ];
   $('#kpis').innerHTML = k.map(([n,v,u])=>`
     <div class="kpi"><div class="k">${n}</div>
