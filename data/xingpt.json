@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131301209944609064",
+  "time": "Fri Dec 11 08:13:00 +0000 2026",
+  "user": "xingpt",
+  "name": "XinGPT🐶",
+  "text": "Databricks的调研显示Muse Ember 成为了平均每项任务成本最低的模型，甚至低于开源的 GLM 5.3 。\n\n这里没有统计Deepseek ，让AI估算了一下，在 Databricks 这套编码任务里，V4.1 Flash 大约每项任务 0.2 美元，和 Haiku 5.5（0.16）、GLM 5.3 Flash（0.18）是一个档次。",
+  "reply": 2,
+  "like": 1,
+  "rt": 0,
+  "view": 887,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZPmLBLasAAb5se.jpg?name=orig"
+  ],
+  "url": "https://x.com/xingpt/status/2131301209944609064",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131226745265443233",
   "time": "Fri Dec 11 03:17:07 +0000 2026",
   "user": "xingpt",

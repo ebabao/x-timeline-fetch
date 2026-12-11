@@ -1,5 +1,37 @@
 [
  {
+  "id": "2131313062930002158",
+  "time": "Fri Dec 11 09:00:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英国演员罗伯·派汀森近期获选演出下一任“007”特工，此消息一出，社交媒体上随即出现许多迷因，指他几乎接下了所有好莱坞重要电影项目，把别人的工作都“抢光”。\n\n派汀森周三（12月9日）在伦敦宣传电影《沙丘：第三部》时笑称，“我其实也没接那么多工作，都只是一些小角色而已。”",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 388,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131302874789695488/vid/avc1/720x1280/vRdhr2CXb9SqjHuG.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131313062930002158",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131307102245118202",
+  "time": "Fri Dec 11 08:36:25 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中共中央经济工作会议在北京举行。这场每年岁末召开的高层会议，是观察中国来年经济政策基调的重要窗口。今年的会后通稿中，“就业”出现12次，显示这一问题受到的关注持续提升。https://bbc.in/4BrfRwD",
+  "reply": 2,
+  "like": 1,
+  "rt": 1,
+  "view": 3801,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131307102245118202",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131284875663556930",
   "time": "Fri Dec 11 07:08:06 +0000 2026",
   "user": "bbcchinese",
@@ -7884,34 +7916,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1792431882820579812",
-  "src": "guest-gql"
- },
- {
-  "id": "1792366619114844267",
-  "time": "Mon May 20 01:27:57 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【现场画面】台湾举行新任总统就职典礼。赖清德宣誓就职，接替执政八年的蔡英文。 https://t.co/zFDNuUMMTY",
-  "reply": 303,
-  "like": 3292,
-  "rt": 400,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1792366619114844267",
-  "src": "guest-gql"
- },
- {
-  "id": "1790326892744351983",
-  "time": "Tue May 14 10:22:48 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "朴正浩（音译）26年前从朝鲜叛逃到韩国。得知朝鲜遭受粮食短缺的情况后，他从2015年开始将装满大米的瓶子通过河道送往朝鲜。\n\n朴正浩的行为在韩国一度被禁止，但他却秘密进行。韩国宪法法院去年废除了相关禁令，他的漂流瓶现在不再违法了。 https://t.co/mgO6xvPDEb",
-  "reply": 230,
-  "like": 3249,
-  "rt": 496,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1790326892744351983",
   "src": "guest-gql"
  }
 ]
