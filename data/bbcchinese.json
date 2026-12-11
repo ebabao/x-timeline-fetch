@@ -1,5 +1,37 @@
 [
  {
+  "id": "2131284875663556930",
+  "time": "Fri Dec 11 07:08:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普表示，他日前就中国移民厨师梁杰财遇袭身亡事件与中国国家主席习近平通话。另据报道，纽约市长曼达尼承认自己对梁杰财遭殴打致死一案的回应过慢。\nhttps://bbc.in/3YmfncQ",
+  "reply": 3,
+  "like": 14,
+  "rt": 3,
+  "view": 6871,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131284875663556930",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131283370202259829",
+  "time": "Fri Dec 11 07:02:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普周四（12月10日）表示，他曾就中国移民厨师梁杰财遇害事件，与中国国家主席习近平通话。\n\n特朗普在美国联邦调查局学院发表谈话时称，其政府协助加快审批程序，让梁杰财的家人能够从中国前往美国。\n\n此案中13岁及15岁被告将由家事法庭处理，17岁嫌犯预计下周出庭，在成人法庭受审。",
+  "reply": 2,
+  "like": 8,
+  "rt": 4,
+  "view": 6707,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131283108263866368/vid/avc1/720x1280/DtdUYqEChM4lAwhP.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131283370202259829",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131266341172851169",
   "time": "Fri Dec 11 05:54:27 +0000 2026",
   "user": "bbcchinese",
@@ -7880,34 +7912,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1790326892744351983",
-  "src": "guest-gql"
- },
- {
-  "id": "1775718671127662696",
-  "time": "Thu Apr 04 02:54:57 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "这是发生地震之际，台北几名护理师挺身保护婴儿的瞬间。 https://t.co/v10uxhytK4",
-  "reply": 234,
-  "like": 5259,
-  "rt": 638,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1775718671127662696",
-  "src": "guest-gql"
- },
- {
-  "id": "1765982868491350462",
-  "time": "Fri Mar 08 06:08:20 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "日本漫画家、《龙珠》和《阿拉蕾》作者鸟山明去世，享年68岁。\n\n鸟山明的工作室周五（3月8日）表示，鸟山明死于急性硬脑膜下血肿，这是一种脑部附近的出血病症。\n\n他所创作的《龙珠》是日本最具影响力和最畅销的漫画之一，在世界各地都大受欢迎，该系列漫画也衍生出了卡通和电影版本。 https://t.co/RopUtQXnnU",
-  "reply": 237,
-  "like": 3023,
-  "rt": 478,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1765982868491350462",
   "src": "guest-gql"
  }
 ]
