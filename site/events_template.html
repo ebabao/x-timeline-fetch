@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>重大事件 · 彭博涉华 · 财经资讯工作台</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23d4a24c'/><text x='16' y='23' font-size='19' font-family='system-ui' text-anchor='middle' fill='%230a0d13'>财</text></svg>">
+<style>
+:root{
+  --bg:#0a0d13;--bg2:#0d1119;--panel:#10151f;--panel2:#151b28;--hover:#1a2130;
+  --line:#1d2534;--line2:#28323f;--txt:#e7ebf3;--dim:#8b95a7;--dim2:#5d6779;
+  --gold:#f0b429;--up:#ff4d4f;--down:#2fbf71;--blue:#4ea1ff;--r:10px;--hdr:rgba(10,13,19,.88);
+  --shadow:rgba(0,0,0,.4);--quote:#151c28;--body-zh:#eef2f8;--meta:#7f93ad;
+}
+html[data-theme="light"]{
+  --bg:#f4f6fa;--bg2:#eef1f7;--panel:#ffffff;--panel2:#f0f3f9;--hover:#e8edf5;
+  --line:#dde3ed;--line2:#c8d1e0;--txt:#1a2130;--dim:#5d6779;--dim2:#8893a5;
+  --gold:#b8860b;--up:#e03131;--down:#1a9e56;--blue:#1c6fd4;--hdr:rgba(255,255,255,.92);
+  --shadow:rgba(20,30,50,.12);--quote:#f0f3f9;--body-zh:#2b3342;--meta:#6d7889;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--txt);font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--line2);border-radius:6px;border:2px solid var(--bg)}
+::-webkit-scrollbar-track{background:transparent}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.num{font-variant-numeric:tabular-nums}
+header{position:sticky;top:0;z-index:50;background:var(--hdr);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;padding:12px 22px;max-width:1240px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;color:#151008;font-weight:800;font-size:17px;background:linear-gradient(145deg,#f0b429,#c98a12)}
+.brand h1{font-size:16px;font-weight:650}
+.brand .sub{font-size:11px;color:var(--dim2);letter-spacing:.4px;margin-top:1px}
+.hd-right{display:flex;align-items:center;gap:9px;margin-left:auto}
+.tbtn{display:flex;align-items:center;gap:6px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-size:12.5px;color:var(--dim);transition:.14s}
+.tbtn:hover{color:var(--txt);border-color:var(--line2);background:var(--hover)}
+.tbtn svg{width:15px;height:15px}
+.hero{max-width:1240px;margin:0 auto;padding:26px 22px 4px}
+.hero h2{font-size:25px;font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:10px}
+.hero h2 .fire{font-size:22px}
+.hero p{color:var(--dim);font-size:13px;margin-top:8px;line-height:1.7}
+.hero .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.hero .tags span{font-size:11.5px;padding:3px 10px;border-radius:999px;background:rgba(240,180,41,.1);border:1px solid rgba(240,180,41,.28);color:var(--gold)}
+.wrap{max-width:1240px;margin:0 auto;padding:18px 22px 70px}
+.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.search{flex:1;min-width:220px;position:relative}
+.search input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px 9px 34px;color:var(--txt);font-size:13px;outline:none}
+.search input:focus{border-color:#2f4a6e}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.45}
+.seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:2px}
+.seg button{padding:6px 12px;font-size:12.5px;color:var(--dim);border-radius:6px;transition:.15s}
+.seg button.on{background:var(--panel2);color:var(--txt);font-weight:600}
+.cnt{font-size:12.5px;color:var(--dim2);margin-left:auto}
+.cnt b{color:var(--gold)}
+.feed{display:flex;flex-direction:column;gap:11px}
+.ev{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;position:relative;transition:.15s}
+.ev:hover{border-color:var(--line2);background:var(--hover)}
+.ev::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:2px;background:var(--gold)}
+.ev-hd{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.ev-av{width:28px;height:28px;border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:700;color:#0a0d13;flex-shrink:0}
+.ev-nm{font-size:13.5px;font-weight:620}
+.ev-h{font-size:12px;color:var(--dim2)}
+.ev-t{margin-left:auto;font-size:11.5px;color:var(--dim2);white-space:nowrap}
+.rank{font-size:11px;font-weight:700;color:var(--gold);background:rgba(240,180,41,.1);border:1px solid rgba(240,180,41,.25);border-radius:5px;padding:1px 7px;white-space:nowrap}
+.body{font-size:14px;line-height:1.75;white-space:pre-wrap;word-break:break-word;color:var(--body-zh)}
+.body.clamp{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.media{display:flex;gap:7px;margin-top:11px;flex-wrap:wrap}
+.media img{width:110px;height:82px;object-fit:cover;border-radius:7px;border:1px solid var(--line);cursor:zoom-in;background:var(--panel2)}
+.media img:hover{border-color:var(--gold)}
+.ev-ft{display:flex;align-items:center;gap:14px;margin-top:11px;font-size:11.5px;color:var(--dim2);flex-wrap:wrap}
+.ev-ft a:hover{color:var(--gold)}
+.empty{text-align:center;padding:70px 0;color:var(--dim2)}
+#toTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--panel);border:1px solid var(--line2);color:var(--gold);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:90;box-shadow:0 6px 20px -6px var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);transition:.2s}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop svg{width:20px;height:20px}
+#lightbox{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;padding:32px}
+#lightbox.on{display:flex}
+#lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+#lightbox .lb-close{position:absolute;top:20px;right:24px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer}
+.ft-note{text-align:center;color:var(--dim2);font-size:11.5px;margin-top:30px;line-height:1.8}
+@media(max-width:720px){
+  .hd{flex-wrap:wrap;padding:10px 14px}.hd-right .tbtn span{display:none}
+  .hero{padding:20px 14px 2px}.hero h2{font-size:21px}.wrap{padding:14px 14px 50px}
+  .cnt{margin-left:0}.media img{width:88px;height:66px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <div class="brand">
+      <div class="logo">财</div>
+      <div>
+        <h1>财经资讯工作台</h1>
+        <div class="sub">MAJOR EVENTS · 彭博涉华</div>
+      </div>
+    </div>
+    <div class="hd-right">
+      <a class="tbtn" href="./index.html" title="返回工作台">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 12l6-6M3 12l6 6"/></svg><span>工作台</span>
+      </a>
+      <a class="tbtn" href="./history.html" title="历史检索">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>检索</span>
+      </a>
+      <button class="tbtn" id="themeBtn" title="切换主题">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <h2><span class="fire">🔴</span> 重大事件</h2>
+  <p>聚合全库中<b>彭博（Bloomberg）</b>相关且涉及<b>中国时事、财经、政策</b>的重大资讯，按事件重要性与时间排序。数据来自工作台历史库，每轮抓取后自动更新。</p>
+  <div class="tags"><span>彭博 Bloomberg</span><span>中国 / China</span><span>政策 · 关税 · 芯片 · 央行</span><span>自动生成 __GEN__</span></div>
+</div>
+
+<div class="wrap">
+  <div class="bar">
+    <div class="search">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" placeholder="搜索事件关键词（如 芯片、关税、中美）">
+    </div>
+    <div class="seg" id="rangeSeg">
+      <button data-range="7" class="on">7 天</button>
+      <button data-range="30">30 天</button>
+      <button data-range="0">全部</button>
+    </div>
+    <div class="cnt"><b id="cnt">0</b> 条事件</div>
+  </div>
+  <div class="feed" id="feed"></div>
+  <div class="ft-note">筛选口径：正文含「彭博 / Bloomberg」且命中中国相关关键词，按重大事件词权重 + 时间新鲜度排序。<br>内容为历史库快照，点「原帖」前往 X 查看最新进展。</div>
+</div>
+
+<div id="lightbox"><div class="lb-close" onclick="lbClose()">×</div><img id="lbImg" src="" alt=""></div>
+<button id="toTop" title="返回顶部" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+const DATA = __DATA__;
+
+/* 主题（与主页共用 localStorage） */
+const THEME_KEY='finance-hub-theme';
+(function(){
+  let t=localStorage.getItem(THEME_KEY);
+  if(t!=='light'&&t!=='dark')t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';
+  document.documentElement.setAttribute('data-theme',t);
+})();
+function applyThemeIcon(){
+  const light=document.documentElement.getAttribute('data-theme')==='light';
+  const ic=document.getElementById('themeIcon');
+  if(ic)ic.innerHTML=light?'<circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>':'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>';
+}
+const $=s=>document.querySelector(s);
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':String(n||0);
+function proxied(u){if(!u)return'';if(/^https?:\/\/(pbs|video)\.twimg\.com\//.test(u))return'https://images.weserv.nl/?url='+encodeURIComponent(u)+'&w=1000&output=jpg&q=85';return u;}
+function rel(ts){const d=Math.floor(Date.now()/1000)-ts;if(d<3600)return Math.floor(d/60)+'分钟前';if(d<86400)return Math.floor(d/3600)+'小时前';if(d<86400*7)return Math.floor(d/86400)+'天前';return new Date(ts*1000).toLocaleDateString('zh-CN',{month:'2-digit',day:'2-digit'});}
+function full(t){return new Date(t*1000).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});}
+
+const S={range:7,q:''};
+function filtered(){
+  const now=Date.now()/1000;
+  return DATA.filter(i=>{
+    if(S.range&&now-i.ts>S.range*86400)return false;
+    if(S.q&&!(i.text||'').toLowerCase().includes(S.q.toLowerCase()))return false;
+    return true;
+  });
+}
+function card(i,rank){
+  const med=(i.m||[]).slice(0,3).map(u=>`<img src="${esc(proxied(u))}" loading="lazy" onerror="this.style.display='none'">`).join('');
+  return `<article class="ev">
+    <div class="ev-hd">
+      <span class="rank">#${rank}</span>
+      <div class="ev-av" style="background:#5b8def">${esc((i.name||i.user||'彭').slice(0,1))}</div>
+      <span class="ev-nm">${esc(i.name||i.user)}</span>
+      <span class="ev-h">@${esc(i.user)}</span>
+      <span class="ev-t" title="${full(i.ts)}">${rel(i.ts)}</span>
+    </div>
+    <div class="body clamp" data-exp>${esc(i.text)}</div>
+    ${med?`<div class="media">${med}</div>`:''}
+    <div class="ev-ft">
+      <span>♥ ${fmt(i.lk)}</span><span>⇄ ${fmt(i.rt)}</span>
+      <span class="sp" style="flex:1"></span>
+      <a href="${esc(i.url)}" target="_blank" rel="noopener">原帖 ↗</a>
+    </div>
+  </article>`;
+}
+function render(){
+  const arr=filtered();
+  $('#cnt').textContent=arr.length;
+  $('#feed').innerHTML=arr.length?arr.map((i,idx)=>card(i,idx+1)).join('')
+    :'<div class="empty">该时间范围暂无事件，试试切换到「全部」</div>';
+}
+function lbClose(){document.getElementById('lightbox').classList.remove('on');document.getElementById('lbImg').src='';}
+
+document.addEventListener('DOMContentLoaded',function(){
+  applyThemeIcon();
+  const tb=document.getElementById('themeBtn');
+  if(tb)tb.onclick=function(){
+    const cur=document.documentElement.getAttribute('data-theme');
+    const next=cur==='light'?'dark':'light';
+    document.documentElement.setAttribute('data-theme',next);
+    localStorage.setItem(THEME_KEY,next);applyThemeIcon();
+  };
+  const q=document.getElementById('q');
+  if(q)q.addEventListener('input',e=>{S.q=e.target.value.trim();render();});
+  const rs=document.getElementById('rangeSeg');
+  if(rs)rs.onclick=e=>{
+    const b=e.target.closest('button');if(!b)return;
+    [...rs.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    S.range=+b.dataset.range;render();
+  };
+  // 展开长文
+  const feed=document.getElementById('feed');
+  if(feed)feed.addEventListener('click',e=>{
+    const ex=e.target.closest('.body.clamp[data-exp]');if(ex){ex.classList.remove('clamp');return;}
+    const im=e.target.closest('.media img');
+    if(im){const box=document.getElementById('lightbox');document.getElementById('lbImg').src=im.src;box.classList.add('on');}
+  });
+  const lb=document.getElementById('lightbox');
+  if(lb)lb.addEventListener('click',e=>{if(e.target===lb)lbClose();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')lbClose();});
+  // 返回顶部
+  const top=document.getElementById('toTop');
+  if(top){
+    const on=()=>{if(window.scrollY>400)top.classList.add('show');else top.classList.remove('show');};
+    window.addEventListener('scroll',on,{passive:true});on();
+    top.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+  }
+  render();
+});
+</script>
+</body>
+</html>
