@@ -36,13 +36,17 @@ CJK = re.compile(r"[\u4e00-\u9fff]")
 # 按账号设置累计保留上限（默认 500）；发推稀疏的重点账号放宽
 KEEP_LIMIT = {"baoshu88": 2000}
 
+# 最新时间线每轮抓取页数：发推稀疏的重点账号多翻几页，避免"新增0条"。
+# 每页约20条，3页 ≈ 60条最新推文。
+LATEST_PAGES_ACCOUNTS = {"baoshu88": 3}
+
 # 需要多页翻页的账号：每页约20条，页数×20 ≈ 单轮可抓条数
 PAGED_ACCOUNTS = {"baoshu88": 7}
 
 # 需要逐轮回抓历史的账号：每轮从持久化的 cursor 继续往更早翻 pages 页。
 # 游标存 data/_cursors.json，跨轮推进，直到 FxTwitter 返回到底（标记 DONE）。
 # 这样避免每轮都从 None 重翻同样的最近几页（表现为"新增0条"）。
-HISTORY_CURSOR_ACCOUNTS = {"baoshu88": 5}
+HISTORY_CURSOR_ACCOUNTS = {"baoshu88": 8}
 CURSOR_FILE = "_cursors.json"
 
 # 已剔除账号：若旧 checkout 残留其数据文件，主动删除，防止被 git add 推回
@@ -537,7 +541,9 @@ def main():
     for h in accs:
         try:
             log("=== @{}".format(h))
-            items, src = fetch(h, args.limit, 1 if h in HISTORY_CURSOR_ACCOUNTS else PAGED_ACCOUNTS.get(h, 1))
+            latest_pages = LATEST_PAGES_ACCOUNTS.get(h,
+                    1 if h in HISTORY_CURSOR_ACCOUNTS else PAGED_ACCOUNTS.get(h, 1))
+            items, src = fetch(h, args.limit, latest_pages)
             if not items:
                 log("   失败: {}".format(src))
                 summary.append({"handle": h, "ok": False, "src": src,
