@@ -1,5 +1,39 @@
 [
  {
+  "id": "2131336653830812111",
+  "time": "Fri Dec 11 10:33:51 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "日本市川市动物园发表声明证实，人气小猕猴“Punch”已于周五（12月11日）死亡。\n\n一岁多的Punch今年成为国际网路红星，不仅衍生出大量迷因，其充满戏剧性的成长故事更引发全球关注。市川市长田中甲表示，目前Punch的死因仍在调查中。\n\n2025年夏天，Punch出生于市川市动物园后遭母猴遗弃，成为猴舍中孤零零的新生儿。在游客通报下，园方介入照顾，工作人员更特地为它挑选了一只来自IKEA的猩猩玩偶作伴。\n\n此后，Punch几乎总是抱着这只玩偶，形影不离的模样迅速在社群媒体走红，使它成为动物园最受欢迎的明星之一。\n\nPunch去世消息传出后，不少网友纷纷表达不舍与震惊。",
+  "reply": 1,
+  "like": 49,
+  "rt": 10,
+  "view": 7944,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131336166142365696/vid/avc1/720x1280/Fea5agDuHN4y4pB9.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131336653830812111",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131326180129480791",
+  "time": "Fri Dec 11 09:52:14 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国移民厨师梁杰财在纽约遇袭身亡，不仅引发美国亚裔社群抗议，更在中国掀起一场要求艺人公开表态的舆论风波。网民的焦点也从暴力案件本身，转移到对名人社会责任、族裔认同和舆论压力的讨论。\n\n从谷爱凌到王力宏，为何名人被追问是否声援？这场风波背后，又反映了中国网民怎样的情绪？",
+  "reply": 10,
+  "like": 29,
+  "rt": 3,
+  "view": 10753,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131319614479241216/vid/avc1/1080x1920/uM9uJEdx3ThbBXol.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131326180129480791",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131313062930002158",
   "time": "Fri Dec 11 09:00:06 +0000 2026",
   "user": "bbcchinese",
@@ -7888,34 +7922,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1797887649493164076",
-  "src": "guest-gql"
- },
- {
-  "id": "1792900902669729919",
-  "time": "Tue May 21 12:51:00 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "台湾立法院继上周发生激烈冲突后，周二（5月21日）恢复开会，处理引起争议的“国会改革法案”，事件被指有可能演变成“太阳花运动2.0”。 https://t.co/S4vEmajxyq",
-  "reply": 268,
-  "like": 4807,
-  "rt": 707,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1792900902669729919",
-  "src": "guest-gql"
- },
- {
-  "id": "1792431882820579812",
-  "time": "Mon May 20 05:47:17 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "赖清德周一（5月20日）就职台湾新一任总统。他在就职演说上强调两岸“互不隶属”，称新政府将“不卑不亢，维持现状”。他又说，每个人都要团结爱护国家，任何一个政党都应该反并吞、护主权、不可为了政权而牺牲国家主权。 https://t.co/yjlsLzXgtZ",
-  "reply": 362,
-  "like": 2734,
-  "rt": 335,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1792431882820579812",
   "src": "guest-gql"
  }
 ]
