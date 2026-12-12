@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131799433734193181",
+  "time": "Sat Dec 12 17:12:46 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "塞尔维亚一间炸药工厂周六发生猛烈爆炸。该国总理表示，事件已造成11人死亡、近1800人受伤。涉事工厂位于住宅区，当局担心会发生更多爆炸，已疏散数千名居民。\n\n爆炸发生在首都贝尔格莱德附近城镇巴里奇。当地居民告诉BBC，爆炸威力惊人，窗户都被震得脱离窗框。 科学家表示，他们在15分钟内记录到10次爆炸，并观测到一次小型地震。\n\n爆炸原因仍有待调查，但塞尔维亚代理国防部长表示，不排除事件涉及“蓄意破坏”。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1992,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131798922293387265/vid/avc1/1080x1920/rTRvUmgzKmhmFm0N.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131799433734193181",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131701632362516745",
   "time": "Sat Dec 12 10:44:08 +0000 2026",
   "user": "bbcchinese",
@@ -7920,20 +7937,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1836610671519371766",
-  "src": "guest-gql"
- },
- {
-  "id": "1821799777643983140",
-  "time": "Fri Aug 09 06:44:49 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国太原警方指控逾70多人卷入一起大规模倒卖尸体案。他们被指将数千具本应火化的尸体肢解用于制作生物材料，该事件引发舆论哗然。\n\n该案的两家主要涉事公司——山西奥瑞生物材料公司与四川恒普科技公司——被指通过勾结医院和殡仪馆等方式接收了超过4000具尸体。 https://t.co/9GSBMVF1MQ",
-  "reply": 495,
-  "like": 4961,
-  "rt": 1055,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1821799777643983140",
   "src": "guest-gql"
  }
 ]
