@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-12T08:55:03Z",
+ "ran_at": "2026-12-12T09:25:45Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 11,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 493,
-   "cn_new": 11
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
@@ -38,12 +38,11 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 261,
-   "cn": 228,
-   "cn_new": 1
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "new": 0,
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "ReutersChina",
@@ -67,10 +66,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 498,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -210,7 +209,7 @@
   {
    "handle": "darrencao2024",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 228,
    "cn": 215,
