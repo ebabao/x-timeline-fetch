@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131677152190038158",
+  "time": "Sat Dec 12 09:06:52 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#观察 甲亢哥（IShowSpeed）对中国旅游的海外宣传功不可没。👍",
+  "reply": 8,
+  "like": 56,
+  "rt": 1,
+  "view": 11155,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2131677152190038158",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131631807972208797",
   "time": "Sat Dec 12 06:06:41 +0000 2026",
   "user": "fxtrader",
@@ -8138,23 +8153,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2120776156752605576",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120768234379194674",
-  "time": "Thu Nov 12 06:38:43 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "彭博社消息称，黄乐（Alice Huang）目前居住在北京。报道对黄乐的定性为“向中国头部企业出租高端芯片的半导体权力掮客”。",
-  "reply": 14,
-  "like": 129,
-  "rt": 8,
-  "view": 30926,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW56296asAA1A7R.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120768234379194674",
   "src": "fxtwitter-v2"
  }
 ]
