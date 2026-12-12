@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131701632362516745",
+  "time": "Sat Dec 12 10:44:08 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "这名处于此次资料外泄事件核心的安全研究员表示，他揭露了六个国家出入境与移民管理系统中的漏洞，这些漏洞让他能够存取数百万本护照和签证资料。https://bbc.in/4jK8Z6u",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 1528,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131701632362516745",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131671025788363131",
   "time": "Sat Dec 12 08:42:31 +0000 2026",
   "user": "bbcchinese",
@@ -7919,20 +7934,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1821799777643983140",
-  "src": "guest-gql"
- },
- {
-  "id": "1818851839296860557",
-  "time": "Thu Aug 01 03:30:45 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在巴黎奥运会男子100米自由泳决赛，中国游泳选手潘展乐打破世界纪录夺冠，这是本届奥运会第一项游泳世界纪录。\n\n潘展乐打破了他二月在世界泳联世锦赛创下的46秒80的世界纪录，以46秒40刷新纪录。\n\n澳大利亚选手凯尔·查默斯（Kyle Chalmers）以47秒48夺银，罗马尼亚选手大卫·波波维奇（David https://t.co/TqRpH2lEaY",
-  "reply": 391,
-  "like": 2918,
-  "rt": 96,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1818851839296860557",
   "src": "guest-gql"
  }
 ]
