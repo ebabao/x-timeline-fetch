@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131657880185237930",
+  "time": "Sat Dec 12 07:50:17 +0000 2026",
+  "user": "CrushTheShorts",
+  "name": "AAA建材批发鱼哥",
+  "text": "专家电话会议：OpenAI 的 ARR 持平及其对 Azure 意味着什么\n\n1. OpenAI 年度经常性收入（ARR）持平的原因：GPT-6.2 ULTRA 未能触发预期中的使用量激增；企业年底预算耗尽，加上 Anthropic 和 Google 抢占 B2B API 支出\n\n2. 旧的飞轮——发布模型、跑分领先、使用量跃升、token 定价维持——正承受压力。GPT-6.2 在质量上落后于自回归同行和 Google；降价、企业预算趋于谨慎，以及由高管层出于供应链安全推动的“多模型策略”（开源 + 闭源），正在将份额转向 Anthropic 和 Google。OpenAI 还带有面向消费者流量的基因，这使其在企业渗透率上结构性落后于 Anthropic。\n\n3. Azure 的风险敞口分为两类：合同保底 vs. 增量上行。保底部分（承诺容量）相对安全，因为 OpenAI 超过 80% 的负载跑在 Azure 上；即便出现恶化情景，也需要 6–12 个月的缓冲才会真正出问题。\n\n4. 增量增长层不再有保障：OpenAI 已采用多 CSP 策略（AWS、Oracle，以及新兴算力云），~10%+ 在 AWS Bedrock 上，且可能继续走高，因此增量机架订单不再自动流向微软。\n\n5. Azure OpenAI Service（通过 Foundry / EA 提供的 MaaS）韧性很强。大型企业购买的是三年期 EA，捆绑 IaaS、PaaS、SaaS、MaaS 和 Copilot；切换成本极高。要造成实质性损害，需要出现相对于 Anthropic/Google 的代际能力差距，或 GPT 发生灾难性的合规/隐私事件——而非 OpenAI 普通的估值或财务波动。\n\n6. 收入分成机制在 FY0,426/0,427 边界发生了变化。边界之前：在 EA 下，通过 Azure AI Foundation 销售的 GPT 每收取 100 美元，Microsoft 计入 80 美元，并向 OpenAI 汇出 20 美元。边界之后，旧的分成结束，保留两条流：(a) 对 OpenAI 在 Azure 托管的 product revenue 实行累计上限收入分成，一旦达到上限即停止；(b) OpenAI 在 Azure 计算、其他云服务和 SaaS 堆栈上的云消费支出。真正的问题不是 OpenAI 是否继续贡献 RPU，而是履约是否达到 >$200B 的承诺阈值。\n\n7. Copilot 竞争力是一种间接、可管理的风险，而非即时风险。M365 Copilot 及其 Research/Analytics 预构建代理大量调用 GPT；如果 GPT 迭代放缓或失去领先地位，席位购买和渗透率会被重新评估，但未来 1–2 年未建模到大幅下行。缓解措施：内部 MAI 模型加上在 Azure 上的进一步接入。\n\n8. Foundry 是完整平台；MaaS 只是 token 层。Foundry 捆绑 MaaS API Tokens、Agent Runtime、IQ 检索、供应链/调用链工具、Machine Learning 及其他服务；按 Azure 细分，MaaS API Tokens + ML & Other Services 合计等于 Foundry。更广泛的 AI 堆栈分层为 Azure Foundry（模型调用）、Copilot Studio（代理构建）、Agent 365（治理），底层可自由选择 1P/3P 模型，顶层为付费微调/自定义 Copilot/Agent Flow。\n\n9. MAI-Base 策略有意放弃旗舰竞赛。MAI-Base 2（零蒸馏、自供训练数据）落后于 GPT-6，在复杂多模态和深度推理方面弱于 GPT-6.2 和新的 Claude Opus；MAI-Base 3 计划于 FY27 下半年就绪。MAI-Think（MoE，激活参数 35B，256K 上下文）等衍生模型，加上垂直领域的代码/安全/图像/语音/决策模型，面向对成本敏感的中小企业、消费者以及 FDE 中的后训练补充。仅 ~10% 的总算力用于自训练。M365 Copilot Essential/C 端将在 Maia 芯片上运行 MAI-Base + MAI-Think；Premium 则在 NVIDIA 上保留外部旗舰模型。\n\n10. Maia 300 / Maia 400 节奏：Maia 300 必须在 2027 日历年初完成大规模集群测试部署；最早可能在 2027 年 Q3 对外销售（路线图曾推迟到 2027 年底），以缩小与谷歌对外销售 TPU 的差距。它在训练方面落后于 Ruby/B300，但在 M365 Copilot 栈内每芯片推理效率提升 30–40%（该优势在异构/定制环境中会被削弱）。Maia 400 的开发进度 ~30%+，Alpha/Beta 约在 2027 年中。FDE 放量预计不会早于 FY28；在 2026 年至 2027 年中期间无法规模化，因为定制部署过于复杂、自研芯片/模型还不够便宜，且按人头/时间收费把除最大客户外的所有客户都挡在门外。",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 133,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/CrushTheShorts/status/2131657880185237930",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131314294583357618",
   "time": "Fri Dec 11 09:05:00 +0000 2026",
   "user": "CrushTheShorts",
