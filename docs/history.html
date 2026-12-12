@@ -352,7 +352,7 @@ $('#more').addEventListener('click',renderPage);
 /* 支持首页搜索框带参数跳转：history.html?q=关键词 */
 const params=new URLSearchParams(location.search);
 if(params.get('q')){$('#q').value=params.get('q');state.q=params.get('q')}
-$('#genAt').textContent='库更新于 12-12 15:55';
+$('#genAt').textContent='库更新于 12-12 16:25';
 /* 分片加载历史数据：先读 manifest，加载首片秒开，其余后台增量 */
 const loading=document.getElementById('loading');
 const TS=Date.now();
