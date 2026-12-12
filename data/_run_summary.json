@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T23:10:33Z",
+ "ran_at": "2026-12-12T23:39:52Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -30,19 +30,20 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 0,
    "total": 500,
    "cn": 486,
-   "cn_new": 36
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 268,
+   "cn": 235,
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -210,10 +211,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 235,
-   "cn": 222,
-   "cn_new": 0
+   "new": 1,
+   "total": 236,
+   "cn": 223,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
