@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T22:10:43Z",
+ "ran_at": "2026-12-12T22:40:00Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -38,11 +38,12 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 268,
+   "cn": 235,
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -209,7 +210,7 @@
   {
    "handle": "darrencao2024",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 235,
    "cn": 222,
