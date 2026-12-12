@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131671025788363131",
+  "time": "Sat Dec 12 08:42:31 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "塞尔维亚首都贝尔格莱德附近巴里奇的一间炸药工厂发生大规模爆炸。卫生部表示，爆炸造成多人死亡，超过700人受伤。\n\n官员表示，这家军火工厂在星期六清晨发生“威力异常巨大”的爆炸。工厂位于住宅区。当局担心可能发生进一步爆炸，已敦促数以千计居民撤离。",
+  "reply": 3,
+  "like": 3,
+  "rt": 0,
+  "view": 2049,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131670512367763456/vid/avc1/1080x1920/07EKOSi8cJrOkMTX.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131671025788363131",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131653185001373896",
   "time": "Sat Dec 12 07:31:38 +0000 2026",
   "user": "bbcchinese",
@@ -7916,20 +7933,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1818851839296860557",
-  "src": "guest-gql"
- },
- {
-  "id": "1817777404691275889",
-  "time": "Mon Jul 29 04:21:20 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国当局正计划向该国的逾10亿网民提供“网号”和“网证”，以进行上网身份核验。\n\n中国公安部和国家互联网信息办公室上周五（7月26日）在一份公告中称，推广“网号”和“网证”是为了“加快实施网络可信身份战略”。 https://t.co/SzVHI3orPD",
-  "reply": 641,
-  "like": 2537,
-  "rt": 496,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1817777404691275889",
   "src": "guest-gql"
  }
 ]
