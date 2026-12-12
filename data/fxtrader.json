@@ -1,5 +1,23 @@
 [
  {
+  "id": "2131776327250542689",
+  "time": "Sat Dec 12 15:40:57 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "路透社报道，黄乐Alice Huang虽然在2025年8月正式离开Megaspeed，但此后几个月仍通过上海关联公司龙腾智算实际操盘Megaspeed业务，包括服务器运输、客户订单以及英伟达GPU在中国市场的销售。直到2026年5月被高管王楚（音译）夺权后，向英伟达求职。\n\n路透还查到至少45家与她本人、丈夫康伟和姐妹黄宇（音译）有关联的中国投资公司和数据中心运营商，其中很多用了代持或空壳结构。\n\n龙腾智算只有15名员工缴社保，他们在上海法租界一栋租来的高档殖民风格别墅里办公，大部分时间都在协调东南亚地区计算设备、服务器的运输，并支持Megaspeed在东南亚的日常运营。一名员工曾在微信朋友圈发了“新到一批B300，现货可提”。\n\n5月10日，黄乐在员工群里指控王楚派三人强行抢走公章，称自己才是公司真正的实际控制人。而王楚则称股东已经授权他管理公司，反而指责外部人员试图非法夺取公司文件和公章。。路透称多数员工站在王楚一边。\n\n在被赶出龙腾几天后，黄乐还向英伟达求职，这一点黄仁勋和英伟达总法律顾问Tim Teter在国会上的证词。黄乐现在据称住在北京。\n\n还有一个细节，美国司法部起诉书没有直接公开黄乐的名字，而是将Megaspeed原实际控制人称为“Owner-1”，此人退出这些正式职务，后仍然保留公司领导角色。路透社认为Owner-1就是黄乐，而离职后所做的工作与Megaspeed声明相违背，削弱了Megaspeed试图与黄乐以及相关中国业务网络切割的可信度。",
+  "reply": 3,
+  "like": 15,
+  "rt": 2,
+  "view": 9710,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZWQx0jaEAA0FJN.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZWVu4XbUAA4kYD.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2131776327250542689",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131677152190038158",
   "time": "Sat Dec 12 09:06:52 +0000 2026",
   "user": "fxtrader",
@@ -8138,21 +8156,6 @@
    "https://pbs.twimg.com/media/HW6NZhRaUAAmMTq.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120787958362153401",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120776156752605576",
-  "time": "Thu Nov 12 07:10:12 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "商务部：中美正就降税、贸易、投资等问题保持密切沟通。",
-  "reply": 5,
-  "like": 34,
-  "rt": 1,
-  "view": 15268,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2120776156752605576",
   "src": "fxtwitter-v2"
  }
 ]
