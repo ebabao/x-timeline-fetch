@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T22:40:00Z",
+ "ran_at": "2026-12-12T23:10:33Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -38,12 +38,11 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 268,
-   "cn": 235,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "ReutersChina",
