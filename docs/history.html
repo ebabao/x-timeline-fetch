@@ -139,7 +139,7 @@ footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
   <div class="hd">
     <div class="brand">
       <div class="logo">史</div>
-      <div><h1>历史检索</h1><div class="sub">FULL ARCHIVE · 8497 条 · 134 信源</div></div>
+      <div><h1>历史检索</h1><div class="sub">FULL ARCHIVE · 8501 条 · 134 信源</div></div>
     </div>
     <div class="hd-right">
       <a class="back" href="./"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg><span>返回工作台</span></a>
@@ -152,9 +152,9 @@ footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
 
 <div class="wrap">
   <div class="stats">
-    <div class="stat"><b class="num">8497</b><span>历史总库</span></div>
+    <div class="stat"><b class="num">8501</b><span>历史总库</span></div>
     <div class="stat"><b class="num">134</b><span>信源账号</span></div>
-    <div class="stat"><b class="num">7680</b><span>中文推文</span></div>
+    <div class="stat"><b class="num">7684</b><span>中文推文</span></div>
     <div class="stat"><b class="num">2017-09 ~ 2026-12</b><span>时间跨度</span></div>
   </div>
 
@@ -177,7 +177,7 @@ footer{text-align:center;color:var(--dim2);font-size:11.5px;padding:24px 0 0}
     <div id="genAt"></div>
   </div>
 
-  <div class="empty" id="loading" style="display:flex"><div class="big">⌛</div>正在加载 8497 条历史数据…</div>
+  <div class="empty" id="loading" style="display:flex"><div class="big">⌛</div>正在加载 8501 条历史数据…</div>
   <div class="list" id="list"></div>
   <button class="more" id="more" style="display:none">加载更多</button>
   <div class="empty" id="empty" style="display:none"><div class="big">⌕</div>没有找到匹配的推文，换个关键词试试</div>
@@ -352,7 +352,7 @@ $('#more').addEventListener('click',renderPage);
 /* 支持首页搜索框带参数跳转：history.html?q=关键词 */
 const params=new URLSearchParams(location.search);
 if(params.get('q')){$('#q').value=params.get('q');state.q=params.get('q')}
-$('#genAt').textContent='库更新于 12-12 13:55';
+$('#genAt').textContent='库更新于 12-12 14:25';
 /* 分片加载历史数据：先读 manifest，加载首片秒开，其余后台增量 */
 const loading=document.getElementById('loading');
 const TS=Date.now();
@@ -360,7 +360,7 @@ let PARTS=[], loadedParts=0, allLoaded=false;
 function updateLoadHint(){
   if(loading){
     if(allLoaded){ loading.style.display='none'; }
-    else { loading.innerHTML='<div class="big">⌛</div>已加载 '+loadedParts+'/'+PARTS.length+' 片（'+(8497)+' 条）· 最近推文已可查询，更早数据后台加载中…'; loading.style.display='flex'; }
+    else { loading.innerHTML='<div class="big">⌛</div>已加载 '+loadedParts+'/'+PARTS.length+' 片（'+(8501)+' 条）· 最近推文已可查询，更早数据后台加载中…'; loading.style.display='flex'; }
   }
 }
 function loadPart(idx){

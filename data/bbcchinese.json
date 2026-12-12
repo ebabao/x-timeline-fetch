@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131634076591219065",
+  "time": "Sat Dec 12 06:15:42 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "吉内特·科林卡是奥斯威辛-比克瑙集中营最后几位幸存者之一，她将人生后半段投入向年轻一代讲述大屠杀历史。法国总统马克龙称她是“跨越一个世纪的良知”。https://bbc.in/4jN6ekU",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1576,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131634076591219065",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131618000461574193",
   "time": "Sat Dec 12 05:11:49 +0000 2026",
   "user": "bbcchinese",
@@ -7914,20 +7929,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1808771738953822384",
-  "src": "guest-gql"
- },
- {
-  "id": "1806556658069615063",
-  "time": "Fri Jun 28 05:14:06 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "据中国官方媒体报道，在苏州日本人学校校车持刀袭击案中被刺伤的中国籍女子周三（6月26日）因伤重去世。\n\n周一（6月24日）下午，一辆载有放学回家的日本孩子的校车抵达距学校近一公里外的车站时，遭一名中国男子袭击，导致一名中国女子受重伤，另有一对日本籍母子受伤，但没有生命危险。 https://t.co/NnQZflRXDc",
-  "reply": 532,
-  "like": 4606,
-  "rt": 519,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1806556658069615063",
   "src": "guest-gql"
  }
 ]

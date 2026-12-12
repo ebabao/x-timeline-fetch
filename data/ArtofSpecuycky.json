@@ -1,5 +1,60 @@
 [
  {
+  "id": "2131634625931776179",
+  "time": "Sat Dec 12 06:17:53 +0000 2026",
+  "user": "ArtofSpecuycky",
+  "name": "Art of Speculation",
+  "text": "SOXX分析\n周四34的soxl保本走了，今天又涨回来了，原价买回来了卖掉的仓位。\n\n本来是在箱体130-135震荡的，周四开盘后假突破到137后骗了一波后下杀，然后夜盘再假跌破130到126最后收回来了，一般来说主力洗盘第一波假突破后下杀不一定是真方向，一般第二次假跌破后收回来算是真的方向，所以这里判断下周会接着反弹，唯一不太确定的点是，标普最低到了7000，预期是这个月7000-7400震荡，但是7000是链上到的（不确定链上算不算，），收盘今天收长上影线，总觉得最好spx能再来次7000然后收长下影线会更好。\n\n期权GEX来看，145和150是下周的两个目标位，145是下周的call wall，然后150如果能来下最好，假突破一下11月19号和12月3号的高点到150 拿掉流动性后跌回来。\n\n事件来看，MU下周财报，财报前涨，财报后回调。MU下周call wall目前在800，极限看到之前的支撑阻力互换位860。AVGO非常好的财报，今天反应也不错，期权目标看370 380 400。NVDA今天也假跌破124.5后反弹了，短期有1 4小时底背离就接着看反弹。\n\n技术面来看，突破回踩下跌趋势线，夜盘短暂跌破过，but never confirmed below that. 再加上今天带量涨回来，短期半导体走的比qqq spy dia都要强很多。\n\n波浪理论来看，目前一浪下跌，二浪反弹，三浪下跌都结束了，现在在进行四浪反弹，反弹目标150，ema 200 154，最多缺口170，170有点难，如果能来，那就是终极诱多。震荡反弹时间是到12月底之前。明年再来五浪下杀。\n\n短期唯一的顾虑就是QQQ和SPY感觉还差个一跌收长下影线，所以目前买的仓位不多，下周一如果再下来点接着加仓。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 747,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZUSnQdbAAE4QRG.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZUUADwakAAS0IZ.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZUULzkbQAAx7C6.jpg?name=orig"
+  ],
+  "url": "https://x.com/ArtofSpecuycky/status/2131634625931776179",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131630147929588026",
+  "time": "Sat Dec 12 06:00:05 +0000 2026",
+  "user": "ArtofSpecuycky",
+  "name": "Art of Speculation",
+  "text": "NVDA分析\n自从10月29号说nvda要开启大回调，rising wedge破位就要走。现在已经跌了不少了。\n\n那接下来怎么走呢？\n\n目前已经10连阴，比btc还要离谱。这里大级别趋势线（连接2023年10月份和2025年4月份低点跌破，本来预计站回趋势线能在130-170走个箱体震荡，跟大盘QQQ 600-660一样，现在看来走的比大盘还弱，所以预期就是能有个跌破回踩反弹到140-145就很好了，再强一点看能不能摸到日线ema 20 148。\n\n为什么觉得短期会反弹呢？因为日线把11月20号低点124.5假跌破收回来了，1和4小时确认底背离，日线还没，需要周一走一根阳线。10连阴，下周opex周，我觉得可能收个阳线，毕竟连续阴线也不可持续，会有个反抽。短期看个反弹（这个跟我觉得12月份是大盘走震荡标普7000-7400，QQQ 600-660重合）。然后1月份反弹蓄力到位后再下杀。\n\n后面下杀原因是月线三重顶背离，一般来说调整时间短的是3-6个月，长的深熊的话是6-18个月，取决于下杀幅度和速度。\n\n下杀目标呢？第一个115缺口，第二个100整数关口，第三个2025年4月份低点86，要开启像样的反弹，估计得去拿掉86的流动性后续才会有个大反弹，不过这也是2027年的事了。一个波段一个波段做。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 1430,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZUNW8jbkAINHjL.png?name=orig"
+  ],
+  "url": "https://x.com/ArtofSpecuycky/status/2131630147929588026",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131629209814483398",
+  "time": "Sat Dec 12 05:56:22 +0000 2026",
+  "user": "ArtofSpecuycky",
+  "name": "Art of Speculation",
+  "text": "TSLA分析\n之前判断的430的目标到了，450没到。在合并失败后gap down走势很疲软。\n\n日线RSI顶背离加均线空头排列。\n\n假设确认跌破340，那就是确认跌破趋势线，下跌目标就看到周线ema 200 318，这里可能有个跌破回踩过不去，然后接着跌，2026年最终目标230。\n\n假设这个趋势线hold住，然后再重新突破趋势线可以破解这个下跌趋势。由于对大盘明年上半年判断很不乐观，我倾向于明年看230。\n\n12月份月线如果收一个这个大阴线也很难看了。\n\n客观技术分析，如果后续到230，2019年连接2023年1月份低点连接2024年4月份低点的支撑位置，我觉得在有效跌破340后明年某个时候会来测试",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 1418,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZUPfTubIAATLrw.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZUPwv9aEAEk_3e.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZURBcXaMAEaNTl.png?name=orig"
+  ],
+  "url": "https://x.com/ArtofSpecuycky/status/2131629209814483398",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131626811054231720",
   "time": "Sat Dec 12 05:46:50 +0000 2026",
   "user": "ArtofSpecuycky",
