@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T06:55:46Z",
+ "ran_at": "2026-12-12T07:25:53Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -30,11 +30,11 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 1,
    "total": 500,
    "cn": 486,
-   "cn_new": 36
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
@@ -193,10 +193,10 @@
    "handle": "ArtofSpecuycky",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 55,
-   "cn": 53,
-   "cn_new": 0
+   "new": 1,
+   "total": 56,
+   "cn": 54,
+   "cn_new": 1
   },
   {
    "handle": "tig88411109",
