@@ -1,19 +1,19 @@
 {
- "ran_at": "2026-12-12T04:55:03Z",
+ "ran_at": "2026-12-12T05:25:46Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 2,
    "total": 500,
    "cn": 493,
-   "cn_new": 34
+   "cn_new": 2
   },
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -30,25 +30,24 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 0,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 486,
-   "cn_new": 0
+   "cn_new": 36
   },
   {
    "handle": "CrushTheShorts",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 259,
-   "cn": 226,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 498,
    "cn": 0,
@@ -67,10 +66,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -103,10 +102,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 198,
-   "cn": 195,
-   "cn_new": 0
+   "new": 1,
+   "total": 199,
+   "cn": 196,
+   "cn_new": 1
   },
   {
    "handle": "tychozzz",
@@ -166,10 +165,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
-   "total": 241,
-   "cn": 210,
-   "cn_new": 3
+   "new": 2,
+   "total": 243,
+   "cn": 212,
+   "cn_new": 2
   },
   {
    "handle": "Balder13946731",
@@ -210,7 +209,7 @@
   {
    "handle": "darrencao2024",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 228,
    "cn": 215,

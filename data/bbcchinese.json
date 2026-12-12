@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131618000461574193",
+  "time": "Sat Dec 12 05:11:49 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国科技公司Meta近日于香港、台湾推出名为“Muse”的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。\nhttps://bbc.in/4fsMdi7",
+  "reply": 2,
+  "like": 4,
+  "rt": 1,
+  "view": 2252,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131618000461574193",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131587431434690817",
   "time": "Sat Dec 12 03:10:21 +0000 2026",
   "user": "bbcchinese",
@@ -7913,20 +7928,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1806556658069615063",
-  "src": "guest-gql"
- },
- {
-  "id": "1805118989779263956",
-  "time": "Mon Jun 24 06:01:19 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "“民主不是犯罪，专制才是罪恶。中国没有任何权利可以制裁台湾人民，只因为台湾人民的主张。”\n\n在北京上周五（6月21日）发布指导文件，警告将对“顽固”的“台独”分子判处死刑后，台湾总统赖清德周一（6月24日）进行回应。 https://t.co/fcJwlsiyS8",
-  "reply": 1169,
-  "like": 7963,
-  "rt": 1054,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1805118989779263956",
   "src": "guest-gql"
  }
 ]

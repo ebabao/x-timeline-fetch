@@ -1,5 +1,35 @@
 [
  {
+  "id": "2131618037988294833",
+  "time": "Sat Dec 12 05:11:58 +0000 2026",
+  "user": "ShanghaoJin",
+  "name": "Herman Jin",
+  "text": "但是ANT没事，因为Dario够没有底线\n\n他届时会用你们数据做你们的business",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 390,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/ShanghaoJin/status/2131618037988294833",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131614558561481111",
+  "time": "Sat Dec 12 04:58:08 +0000 2026",
+  "user": "ShanghaoJin",
+  "name": "Herman Jin",
+  "text": "市场甚至有担心OpenAI要出问题。未来2年某个时点，ANT会面临一样命运\n\nwhy?\n\n1. frontier大参数模型投入编辑效应下降\n\n2.更精细数据带动的loss曲线，可由大型精细数据模型推动；也可以用数据后训开源小模型\n\n工业革命没错～但工业革命中真正看的是投入产出比。不是比最大最聪明，而比智力性价比",
+  "reply": 5,
+  "like": 17,
+  "rt": 3,
+  "view": 3305,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/ShanghaoJin/status/2131614558561481111",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131611897619448079",
   "time": "Sat Dec 12 04:47:34 +0000 2026",
   "user": "ShanghaoJin",
