@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-13T17:25:12Z",
+ "ran_at": "2026-12-13T17:58:11Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 5,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 494,
-   "cn_new": 5
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
@@ -38,11 +38,12 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 273,
+   "cn": 240,
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -235,12 +236,11 @@
   },
   {
    "handle": "yijiangren",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 250,
-   "cn": 228,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "octopusycc",
@@ -255,10 +255,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 247,
    "cn": 237,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
@@ -335,7 +335,7 @@
   {
    "handle": "BloombergAsia",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 60,
    "cn": 0,
@@ -343,30 +343,27 @@
   },
   {
    "handle": "WallstreetCN",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 20,
-   "cn": 20,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "investingcn",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 20,
-   "cn": 20,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "fx678",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 20,
-   "cn": 20,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   }
  ]
 }
