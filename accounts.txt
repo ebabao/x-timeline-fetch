@@ -61,3 +61,11 @@ LeoYuen13            # Leo_Yuen
 AntonLaVay           # Manchurius Hao
 xingpt               # XinGPT
 brantchinesefn       # Brant
+
+# ─────────────────────────────────────────────────────────
+# 六、2026-12-13 新增：彭博/财经快讯信源（事件页正文含 Bloomberg 即收录）
+# ─────────────────────────────────────────────────────────
+DeItaone             # *Walter Bloomberg · 199万粉 · 顶级市场快讯搬运号(非官方),高频转发彭博
+markets              # Bloomberg Markets 官方 · 204万粉 · 全球市场新闻
+economics            # Bloomberg Economics 官方 · 80万粉 · 宏观经济分析,涉华议题多
+BloombergAsia        # Bloomberg Asia 官方 · 19万粉 · 亚太/涉华财经
