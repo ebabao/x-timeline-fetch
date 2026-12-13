@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132204960242868579",
+  "time": "Sun Dec 13 20:04:11 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国国家主席习近平当地时间周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）领导人峰会。\n\n这是习近平继9月对美国进行国事访问之后第二次访美，也是中美元首今年的第四次会晤。\n\n白宫确认特朗普将在G20会后与习近平进行小规模双边晚宴，预期不会有重大事宜宣布。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1346,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132204545879212033/vid/avc1/1080x1920/tja0BjTeshFiGxW1.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132204960242868579",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132063199855870113",
   "time": "Sun Dec 13 10:40:53 +0000 2026",
   "user": "bbcchinese",
@@ -7935,20 +7952,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1945783537824862395",
-  "src": "guest-gql"
- },
- {
-  "id": "1910608635723456727",
-  "time": "Fri Apr 11 08:19:30 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【最新消息】中国宣布从周六（4月12日）起，将所有美国商品的关税从84%提高至125%，与特朗普政府宣布的水平一致。\n\n中国财政部还在声明中表示，鉴于在目前关税水平下，美国输华商品“已无市场接受可能性”，因此如果华盛顿后续对中国输美商品继续加征关税，北京将“不予理会”。 https://t.co/6QbW4TGXwp",
-  "reply": 1108,
-  "like": 4185,
-  "rt": 398,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1910608635723456727",
   "src": "guest-gql"
  }
 ]
