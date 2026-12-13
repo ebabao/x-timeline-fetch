@@ -25,6 +25,10 @@ on:
         description: "跑完后自动排下一轮（on/off）"
         required: false
         default: "off"
+      mode:
+        description: "模式：full=抓取+发现(默认) / discover=只跑账号发现 / fetch=只抓取"
+        required: false
+        default: "full"
   schedule:
     - cron: "7,37 * * * *"      # 每小时 2 次（:07 / :37），schedule 偶发跳过也能兜住
 
@@ -51,6 +55,7 @@ jobs:
         run: pip install -q requests
 
       - name: Fetch timelines
+        if: github.event.inputs.mode != 'discover'
         env:
           INPUT_ACCOUNTS: ${{ github.event.inputs.accounts }}
           INPUT_LIMIT: ${{ github.event.inputs.limit }}
@@ -60,6 +65,12 @@ jobs:
             --accounts-file accounts.txt \
             --limit "${INPUT_LIMIT:-40}" \
             --outdir data
+
+      # ── 进化学习：自动发现并加入中文彭博搬运号 ──
+      - name: Discover new accounts
+        if: github.event.inputs.mode != 'fetch'
+        run: |
+          python3 .github/scripts/discover.py --root . --limit 30 --max-add 6
 
       - name: Sync history DB
         run: |
@@ -107,7 +118,7 @@ jobs:
           # data/（资讯源 + history.db 历史库）、site/translations.json（译文缓存）、docs/index.html（页面）
           # 必须同一批提交 —— 页面和数据永远同源，Pages 也跟着这一次 push 自动部署。
           if [ -n "$(git status --porcelain data site docs)" ]; then
-            git add data site/translations.json docs
+            git add data site/translations.json docs candidates.json discovered.json accounts.txt
             git commit -m "chore: update timelines + site $(date -u +%Y-%m-%dT%H:%MZ)"
             git push origin HEAD:${{ github.ref_name }}
           else
