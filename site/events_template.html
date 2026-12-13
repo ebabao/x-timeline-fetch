@@ -160,7 +160,27 @@ function applyThemeIcon(){
 const $=s=>document.querySelector(s);
 const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':String(n||0);
-function proxied(u){if(!u)return'';if(/^https?:\/\/(pbs|video)\.twimg\.com\//.test(u))return'https://images.weserv.nl/?url='+encodeURIComponent(u)+'&w=1000&output=jpg&q=85';return u;}
+function imgUrls(u){
+  if(!u)return[];
+  if(/\.mp4(\?|$)/i.test(u))return[];  // 视频跳过(img 显示不了)
+  if(/twimg\.com\//.test(u)){
+    var clean=u.replace(/([?&]name=)orig/,'$1medium');  // 原图体积大,易触发代理限流
+    if(!/[?&]name=/.test(clean))clean+=(clean.indexOf('?')>=0?'&':'?')+'name=medium';
+    var enc=encodeURIComponent(clean);
+    return [
+      'https://wsrv.nl/?url='+enc+'&w=680&output=jpg&q=80',
+      'https://images.weserv.nl/?url='+enc+'&w=680&output=jpg&q=80'
+    ];
+  }
+  return [u];
+}
+function proxied(u){var a=imgUrls(u);return a.length?a[0]:'';}
+function imgFallback(el,u){
+  el.dataset.try=(+(el.dataset.try||0))+1;
+  var a=imgUrls(u);
+  if(el.dataset.try<a.length){el.src=a[el.dataset.try];}
+  else{el.style.display='none';}
+}
 function rel(ts){const d=Math.floor(Date.now()/1000)-ts;if(d<3600)return Math.floor(d/60)+'分钟前';if(d<86400)return Math.floor(d/3600)+'小时前';if(d<86400*7)return Math.floor(d/86400)+'天前';return new Date(ts*1000).toLocaleDateString('zh-CN',{month:'2-digit',day:'2-digit'});}
 function full(t){return new Date(t*1000).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});}
 
@@ -174,7 +194,7 @@ function filtered(){
   });
 }
 function card(i,rank){
-  const med=(i.m||[]).slice(0,3).map(u=>`<img src="${esc(proxied(u))}" loading="lazy" onerror="this.style.display='none'">`).join('');
+  const med=(i.m||[]).map(u=>imgUrls(u).length?`<img src="${esc(proxied(u))}" data-u="${esc(u)}" loading="lazy" onerror="imgFallback(this,this.dataset.u)">`:'').filter(Boolean).slice(0,3).join('');
   return `<article class="ev">
     <div class="ev-hd">
       <span class="rank">#${rank}</span>
