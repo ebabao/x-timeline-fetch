@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132143655355810093",
+  "time": "Sun Dec 13 16:00:35 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Since the Republicans' midterm defeat, some foreign leaders appear more willing to challenge the president, critiquing his war against Iran and dismissing his efforts to force Ukraine to cede territory to Russia to end the war it launched in 2022. https://www.reuters.com/world/us/weakened-trump-goes-g20-florida-search-win-2026-12-13/?taid=6b1ec123dc617b000152de88&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 624,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132143655355810093",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131947243196371167",
   "time": "Sun Dec 13 03:00:07 +0000 2026",
   "user": "ReutersChina",
@@ -7445,20 +7460,6 @@
   "view": null,
   "lang": "et",
   "url": "https://x.com/ReutersChina/status/1291273095840329730",
-  "src": "guest-gql"
- },
- {
-  "id": "1290446894196547586",
-  "time": "Tue Aug 04 00:38:09 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "France says it will not ratify extradition treaty with Hong Kong https://t.co/79GgIB9XUc https://t.co/z7vQAn9xGp",
-  "reply": 35,
-  "like": 626,
-  "rt": 519,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1290446894196547586",
   "src": "guest-gql"
  }
 ]
