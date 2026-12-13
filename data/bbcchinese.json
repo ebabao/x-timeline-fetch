@@ -1,5 +1,35 @@
 [
  {
+  "id": "2131956915521417541",
+  "time": "Sun Dec 13 03:38:33 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "至少84个城市在周六（12月12日）举行了集会，共超过100场，示威者要求追究杀害梁杰财的责任，并改善公共安全。\nhttps://bbc.in/4gpKdr9",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": null,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131956915521417541",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2131950671997923500",
+  "time": "Sun Dec 13 03:13:44 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国国家主席习近平周日（12月13日）上午乘专机离开北京，赴美国迈阿密出席二十国集团（G20）领导人峰会。这是习近平今年第二次访美，也是中美元首今年的第四次会晤。\nhttps://bbc.in/4ADx4mt",
+  "reply": 1,
+  "like": 9,
+  "rt": 1,
+  "view": 5734,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131950671997923500",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131799433734193181",
   "time": "Sat Dec 12 17:12:46 +0000 2026",
   "user": "bbcchinese",
@@ -7909,34 +7939,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1850208875271930338",
-  "src": "guest-gql"
- },
- {
-  "id": "1837056306894754245",
-  "time": "Fri Sep 20 09:08:49 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "发表在《细胞》（Cell）杂志上的一份新研究称，新冠疫情非常可能始于武汉华南海鲜市场上出售的受感染动物，而非来自实验室泄漏。\n\n从事该研究的科学家分析了2020年1月从中国武汉收集的数百个样本。研究结果将新冠病毒的潜在传染源缩小到多种动物上，包括貉、果子狸和竹鼠。 https://t.co/Vu10OTA47d",
-  "reply": 649,
-  "like": 2645,
-  "rt": 500,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1837056306894754245",
-  "src": "guest-gql"
- },
- {
-  "id": "1836610671519371766",
-  "time": "Thu Sep 19 03:38:01 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国南部深圳市日本人学校的一名儿童周三（9月18日）遭一名男子刺伤，经抢救无效后于次日身亡。\n\n据日本媒体报道，这名男童当时正在和家人一起上学，但在距离学校约两百米的人行道上遭到袭击。\n\n据报道，这名10岁儿童的腹部被刀刺伤，随后被送往医院抢救。 https://t.co/va9YXZ3wII",
-  "reply": 715,
-  "like": 3920,
-  "rt": 828,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1836610671519371766",
   "src": "guest-gql"
  }
 ]
