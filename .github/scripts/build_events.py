@@ -79,10 +79,16 @@ def main():
             med = []
         if isinstance(med, dict):
             med = med.get("all", [])
+        # media 可能是纯 URL 字符串数组，也可能是 [{"url": ...}, ...]，两种都兼容
+        pics = []
+        for m in (med or []):
+            if isinstance(m, str) and m.strip():
+                pics.append(m.strip())
+            elif isinstance(m, dict) and (m.get("url") or m.get("media_url")):
+                pics.append(m.get("url") or m.get("media_url"))
         rows.append({
             "id": str(rid), "ts": ts or 0, "user": user or "", "name": name or user or "",
-            "text": text, "url": url or "", "m": [m.get("url") for m in med
-                if isinstance(m, dict) and m.get("url")][:3],
+            "text": text, "url": url or "", "m": pics[:3],
             "lk": like or 0, "rt": rt or 0,
         })
     conn.close()
