@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131978897956688068",
+  "time": "Sun Dec 13 05:05:54 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国车的全球化，看似在重复四十多年前日本车的剧本，但面对的已是另一个时代。12月9日，美国众议院通过法案，拟禁止中国汽车在美国进口、销售甚至生产，禁令至少持续至2042年。一边是市场份额的历史性易位，一边是愈加密集的政策壁垒。中国车企会复制日本的成功路径吗？\nhttps://bbc.in/3XFlbOr",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 805,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2131978897956688068",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131970458019066219",
   "time": "Sun Dec 13 04:32:21 +0000 2026",
   "user": "bbcchinese",
@@ -7931,20 +7946,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1857813153238892615",
-  "src": "guest-gql"
- },
- {
-  "id": "1856532446755664313",
-  "time": "Wed Nov 13 03:00:02 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国珠海的一座体育中心发生汽车冲撞人群事件，导致35人死亡、43人受伤，这是近年来该国发生的最严重的袭击案件之一。\n\n警察通报称，嫌疑人在自残后仍然昏迷，调查显示其因为离婚后对财产分割结果不满，继而犯案。\n\nBBC驻中国记者麦笛文（Stephen McDonell）来到现场报导，遭遇不明身份男子阻挠采访。 https://t.co/2G2HqJDFWN",
-  "reply": 849,
-  "like": 5130,
-  "rt": 836,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1856532446755664313",
   "src": "guest-gql"
  }
 ]
