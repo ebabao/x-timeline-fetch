@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132055363532787946",
+  "time": "Sun Dec 13 10:09:44 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "“孤独网红”推崇独处时与思绪相伴的时光。科学显示，他们的观点或许有其道理——前提是你抱持着正确的心态。\nhttps://bbc.in/3VxjPES",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 3611,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132055363532787946",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132027962849391093",
   "time": "Sun Dec 13 08:20:52 +0000 2026",
   "user": "bbcchinese",
@@ -7933,20 +7948,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1909269705421881787",
-  "src": "guest-gql"
- },
- {
-  "id": "1895619836748972309",
-  "time": "Fri Feb 28 23:39:22 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【完整片段：特朗普与泽连斯基在白宫激烈争执】\n\n美国总统特朗普（Donald Trump）和乌克兰总统泽连斯基（Volodymyr Zelensky）周五（2月28日）在白宫进行会晤时激烈交锋。\n\n特朗普指责泽连斯基对美国的支持缺乏感激之情，并警告他正在“拿第三次世界大战做赌博”。 https://t.co/VmZZ326Hg8",
-  "reply": 608,
-  "like": 2744,
-  "rt": 586,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1895619836748972309",
   "src": "guest-gql"
  }
 ]
