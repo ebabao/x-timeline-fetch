@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131982977106358489",
+  "time": "Sun Dec 13 05:22:06 +0000 2026",
+  "user": "CrushTheShorts",
+  "name": "AAA建材批发鱼哥",
+  "text": "NPO 需求专家：\n\n> 尽管客户对明年需求的指引达到 2,000 万个 NPO 单元，但受测试和开发周期影响，预计实际出货量约为 500 万个，且出货量将在下半年逐步攀升。\n\n> NVIDIA 是最大的需求推动方，订单量达 500 万个——高于此前预期，因为共封装光学（CPO）量产爬坡遇阻，促使更多订单转向 NPO。\n\n> Rubin Ultra 要到明年下半年才开始出货，届时出货量约为 100 万个（需要约 150 万个 NPO 单元），因此 NVIDIA 的 500 万个订单不会一次性全部出货。\n\n> 其次是 Google 和 AWS，明年各约 400 万个；Meta 约 200 万个，Oracle 约 150 万个，Microsoft 约 100 万至 150 万个（受内部 ASIC 研发进展较慢拖累）。\n\n> 预计 NPO 将于 2028 年在行业内大规模应用，届时 Rubin、TPU V9、Trainium 以及 Meta/Microsoft ASIC 等下一代平台的年出货量有望达到 1,500 万至 2,000 万个。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 372,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZZTNxwawAAscce.jpg?name=orig"
+  ],
+  "url": "https://x.com/CrushTheShorts/status/2131982977106358489",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131788673016377401",
   "time": "Sat Dec 12 16:30:01 +0000 2026",
   "user": "CrushTheShorts",
