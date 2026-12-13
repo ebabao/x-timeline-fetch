@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132063199855870113",
+  "time": "Sun Dec 13 10:40:53 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "随着中国经济增长放缓，对大学毕业生来说，学历能带来更好生活的信念正逐渐瓦解。\nhttps://bbc.in/4kdJJXq",
+  "reply": 9,
+  "like": 54,
+  "rt": 2,
+  "view": 6603,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132063199855870113",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132055363532787946",
   "time": "Sun Dec 13 10:09:44 +0000 2026",
   "user": "bbcchinese",
@@ -7934,20 +7949,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1910608635723456727",
-  "src": "guest-gql"
- },
- {
-  "id": "1909269705421881787",
-  "time": "Mon Apr 07 15:39:04 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【最新消息】美国总统特朗普表示，如果中国不在周二（4月8日）之前撤回对美商品征收的34%关税报复，美国将额外对中国实施50%的关税。他还威胁称，北京提出的会谈请求“将全部终止”。 https://t.co/bic0qCfzYo",
-  "reply": 1107,
-  "like": 3383,
-  "rt": 442,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1909269705421881787",
   "src": "guest-gql"
  }
 ]
