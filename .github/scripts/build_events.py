@@ -8,11 +8,17 @@
 - 不再限制是否涉华、是否命中重大词、是否为盘前/复盘长文
 URL、互动、媒体都来自历史库，与主页同源。
 
+中文译文（2026-12-13 起）：
+- 英文推文从 site/translations.json 按推文 id 取回首页已生成好的中文译文，
+  以 zh 字段注入；前端优先显示译文，可切换查看英文原文。
+- 不调用任何翻译接口，纯复用缓存，零额外成本。
+
 用法：
     python3 build_events.py --db data/history.db --template site/events_template.html \
         --out docs/events.html
 """
 import os
+import re
 import json
 import time
 import sqlite3
@@ -21,6 +27,7 @@ import datetime
 
 BLOOM = ["彭博", "bloomberg"]  # 唯一硬性关键词
 BLOCKLIST_FILE = "blocked.json"
+CJK = re.compile(r"[\u4e00-\u9fff]")
 
 
 def load_blocklist(root):
@@ -58,10 +65,20 @@ def main():
     root = os.path.dirname(os.path.dirname(here))
     template = args.template or os.path.join(root, "site", "events_template.html")
     out = args.out or os.path.join(root, "docs", "events.html")
+    trans_path = os.path.join(root, "site", "translations.json")
+
+    # 复用首页译文缓存：{推文id: 中文}，不额外调用翻译接口
+    trans = {}
+    if os.path.exists(trans_path):
+        try:
+            trans = json.load(open(trans_path, encoding="utf-8"))
+        except Exception:
+            trans = {}
 
     blocked_accs, blocked_kws = load_blocklist(root)
     conn = sqlite3.connect(args.db)
     rows = []
+    zh_count = 0
     for rid, ts, user, name, text, url, media, like, rt in conn.execute(
             "SELECT id,ts,user,name,text,url,media,like,rt FROM tweets ORDER BY ts DESC"):
         if not text:
@@ -86,9 +103,15 @@ def main():
                 pics.append(m.strip())
             elif isinstance(m, dict) and (m.get("url") or m.get("media_url")):
                 pics.append(m.get("url") or m.get("media_url"))
+        # 英文推文挂中文译文（仅当原文无中文且缓存里有）
+        zh = ""
+        if not CJK.search(text) and str(rid) in trans:
+            zh = trans[str(rid)] or ""
+        if zh:
+            zh_count += 1
         rows.append({
             "id": str(rid), "ts": ts or 0, "user": user or "", "name": name or user or "",
-            "text": text, "url": url or "", "m": pics[:3],
+            "text": text, "zh": zh, "url": url or "", "m": pics[:3],
             "lk": like or 0, "rt": rt or 0,
         })
     conn.close()
@@ -104,8 +127,8 @@ def main():
                .replace("__GEN__", gen))
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
-    print("重大事件页生成 %s（%.0f KB · %d 条）" %
-          (out, os.path.getsize(out) / 1024, len(rows)))
+    print("重大事件页生成 %s（%.0f KB · %d 条 · %d 条附中文译文 · 缓存%d条）" %
+          (out, os.path.getsize(out) / 1024, len(rows), zh_count, len(trans)))
 
 
 if __name__ == "__main__":
