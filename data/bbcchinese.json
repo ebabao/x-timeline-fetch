@@ -1,5 +1,25 @@
 [
  {
+  "id": "2131970458019066219",
+  "time": "Sun Dec 13 04:32:21 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "数十万人周六（12月12日）走上美国各地街头，抗议一名中国移民厨师在纽约地铁袭击事件中遇害。\n\n在布鲁克林举行的一场悼念活动上，遇害者梁杰财（昵称Jacky）的家人呼吁团结起来。支持者高喊“我们都是梁杰财”（We are Jacky）的口号，要求改善公共安全、追究责任、加强对亚裔美国人的保护。\n\n有社区组织者将12月12日定为“全美梁杰财纪念日”（National Jacky Liang Day），并举行悼念活动和集会。\n\n致力维护华裔人士权益的非牟利组织“美国华人联合会”，在美国45个州及加拿大至少84个城市组织了超过100场集会。\n\n上个月发生的袭击事件在美国和中国引发广泛的愤怒。两名年龄分别为17岁和13岁（案发时为12岁）的男性青少年均被控二级谋杀罪。一名15岁少女亦被控与袭击有关的罪名，但检察官并未以仇恨罪起诉他们。\n\n包括美国总统特朗普在内的批评者认为，年纪最小的青少年可能面临的刑罚过轻。\n\n特朗普政府向梁杰财的家人批出签证，让他们前往纽约。他们预计将出席下周五为梁杰财举行的葬礼。家属代表律师证实，梁杰财的姐姐、儿子及前妻均已抵达美国。 \n\n阅读报导：https://bbc.in/4frRgiU",
+  "reply": 2,
+  "like": 4,
+  "rt": 1,
+  "view": 1521,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZZHX6_a4AAHGb_.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZZHZV9bEAACBYy.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZZHaCya4AIlgbe.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZZHargboAEtJLb.jpg?name=orig"
+  ],
+  "url": "https://x.com/bbcchinese/status/2131970458019066219",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131956915521417541",
   "time": "Sun Dec 13 03:38:33 +0000 2026",
   "user": "bbcchinese",
@@ -7925,20 +7945,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1856532446755664313",
-  "src": "guest-gql"
- },
- {
-  "id": "1850208875271930338",
-  "time": "Sat Oct 26 16:12:25 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "台湾于本周六（26日）举办第22届同志游行。主办方表示，参加人数超过18万，创下自2019年同婚法案通过以来的最高纪录。\n\n现场聚集了众多来自海内外的民众和团体。BBC中文在现场采访了来自世界各地的参加者，了解他们对台湾平权运动的看法。 https://t.co/KuyWQPON1T",
-  "reply": 460,
-  "like": 3687,
-  "rt": 374,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1850208875271930338",
   "src": "guest-gql"
  }
 ]
