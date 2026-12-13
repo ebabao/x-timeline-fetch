@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132027962849391093",
+  "time": "Sun Dec 13 08:20:52 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "随着中国经济增长放缓，对大学毕业生来说，学历能带来更好生活的信念正逐渐瓦解。\nhttps://bbc.in/3WqYL36",
+  "reply": 5,
+  "like": 51,
+  "rt": 5,
+  "view": 5035,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132027962849391093",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131978897956688068",
   "time": "Sun Dec 13 05:05:54 +0000 2026",
   "user": "bbcchinese",
@@ -7932,20 +7947,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1895619836748972309",
-  "src": "guest-gql"
- },
- {
-  "id": "1857813153238892615",
-  "time": "Sat Nov 16 15:49:06 +0000 2024",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【最新消息】据中国官方媒体报道，东部江苏省宜兴市一所学校发生持刀袭击案，造成8人死亡，17人受伤。警方称，嫌疑人是一名21岁的男子，已被拘捕。 https://t.co/Mey2qoG6sv",
-  "reply": 436,
-  "like": 3219,
-  "rt": 397,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1857813153238892615",
   "src": "guest-gql"
  }
 ]
