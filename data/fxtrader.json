@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132129183350530469",
+  "time": "Sun Dec 13 15:03:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国贸易代表格里尔：我们已为G20峰会敲定了一些贸易协议。越南将把所有美国商品的关税降至零。",
+  "reply": 3,
+  "like": 7,
+  "rt": 0,
+  "view": 3489,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2132129183350530469",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131944403837300919",
   "time": "Sun Dec 13 02:48:50 +0000 2026",
   "user": "fxtrader",
@@ -8136,24 +8151,6 @@
    "https://pbs.twimg.com/media/HW7H2dibEAAO1du.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120852231318917548",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120795763030819187",
-  "time": "Thu Nov 12 08:28:07 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 腾讯在28周年当天全量上线了“元宝搜索”，替代了腾讯搜索。\n\n不过这个AI模式的等待UI，应该是像素级“致敬”了Google吧。",
-  "reply": 8,
-  "like": 29,
-  "rt": 0,
-  "view": 16788,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW6UH5ebcAAVVv-.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW6UJa4bYAAMeTd.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120795763030819187",
   "src": "fxtwitter-v2"
  }
 ]
