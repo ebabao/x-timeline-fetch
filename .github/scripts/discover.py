@@ -35,6 +35,8 @@ CJK = re.compile(r"[\u4e00-\u9fff]")
 BLOOM = re.compile(r"彭博|bloomberg", re.I)
 # 币圈/交易噪声号：即使中文率高也不纳入
 NOISE = re.compile(r"binance|okx|bitget|bybit|coinbase|crypto|bitcoin|eth|usdt|合约|喊单", re.I)
+# 永久剔除的号（与 fetch_timelines.py 的 REMOVED_ACCOUNTS 保持一致）：discover 不得加回
+REMOVED = {"rfi_cn", "scmpnews", "business", "scmpchinese"}
 
 
 def log(msg):
@@ -146,6 +148,10 @@ def main():
         if low in monitored:
             continue
         if low in blocked:
+            continue
+        if low in REMOVED:
+            log("  ⛔ @{} 在永久剔除名单，跳过".format(h))
+            discovered[low] = {"verdict": "skip", "stats": {"reason": "removed"}, "checked_at": now}
             continue
         if low in discovered:
             continue
