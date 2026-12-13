@@ -1,0 +1,62 @@
+name: Discover Chinese Bloomberg Accounts
+
+# 进化学习：每 6 小时扫描候选池，用实际抓取数据验证，自动加入中文彭博搬运号。
+# 独立并发组，不受抓取链（x-fetch）的 chain sleep 阻塞。
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"     # 每 6 小时一次（02:23 / 08:23 / 14:23 / 20:23 UTC）
+
+concurrency:
+  group: discover-accounts
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: pip install -q requests
+
+      - name: Discover & verify candidates
+        run: |
+          python3 .github/scripts/discover.py --root . --limit 30 --max-add 6
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "discover-bot"
+          git config user.email "bot@noreply"
+          git pull --rebase --autostash origin ${{ github.ref_name }} || true
+          if [ -n "$(git status --porcelain accounts.txt discovered.json)" ]; then
+            git add accounts.txt discovered.json
+            git commit -m "chore(discover): 自动发现验证账号 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push origin HEAD:${{ github.ref_name }}
+          else
+            echo "无新增账号，跳过提交"
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f discovered.json ]; then
+            python3 - <<'PY'
+          import json
+          d = json.load(open('discovered.json'))
+          add = [k for k,v in d.items() if v.get('verdict')=='add']
+          skip = [k for k,v in d.items() if v.get('verdict')=='skip']
+          bad = [k for k,v in d.items() if v.get('verdict')=='invalid']
+          print("累计验证 {} 个 · 加入 {} · 跳过 {} · 无效 {}".format(len(d),len(add),len(skip),len(bad)))
+          print("已加入:", ", ".join("@"+x for x in add))
+          PY
+          fi
