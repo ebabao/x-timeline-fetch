@@ -1,5 +1,20 @@
 [
  {
+  "id": "2131947243196371167",
+  "time": "Sun Dec 13 03:00:07 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The woman at the center of the Nvidia scandal stayed deeply involved in Megaspeed's business for months after leaving her job there - shortly after US investigators interviewed her about allegations of AI chip smuggling. https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/?taid=6b1e0a3702dc910001d4549f&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 313,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2131947243196371167",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131939718942122145",
   "time": "Sun Dec 13 02:30:13 +0000 2026",
   "user": "ReutersChina",
@@ -7444,20 +7459,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1290446894196547586",
-  "src": "guest-gql"
- },
- {
-  "id": "1289497474244124673",
-  "time": "Sat Aug 01 09:45:30 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "U.S. imposes sanctions on Chinese company over abuse of Uighurs https://t.co/UVfyRctkw0",
-  "reply": 53,
-  "like": 1179,
-  "rt": 991,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1289497474244124673",
   "src": "guest-gql"
  }
 ]

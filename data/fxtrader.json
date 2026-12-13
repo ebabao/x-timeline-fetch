@@ -1,5 +1,22 @@
 [
  {
+  "id": "2131944403837300919",
+  "time": "Sun Dec 13 02:48:50 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普表示，俄罗斯总统普京将以视频方式出席即将在美国举行的G20会议，因为当前局势错综复杂。",
+  "reply": 2,
+  "like": 7,
+  "rt": 1,
+  "view": 3272,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2131938946544226304/vid/avc1/1280x720/KeRjDkQiMgVHm7I7.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2131944403837300919",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2131776327250542689",
   "time": "Sat Dec 12 15:40:57 +0000 2026",
   "user": "fxtrader",
@@ -8137,25 +8154,6 @@
    "https://pbs.twimg.com/media/HW6UJa4bYAAMeTd.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120795763030819187",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120787958362153401",
-  "time": "Thu Nov 12 07:57:06 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "今日网传腾讯要裁员50%，有同事圈截图称马化腾要推动组织变革，内部人心惶惶。\n对此，腾讯公关总监张军回应表示，这是“误会和谣言”。腾讯管理层在腾讯28周年的Linktime线上直播中，主动表达了要加快组织变革的决心，同时特别提到，这一次是面向AI时代的主动出击，更偏“增效”。",
-  "reply": 18,
-  "like": 41,
-  "rt": 3,
-  "view": 23965,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW6MBOlbYAEAEOD.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW6NXMAakAAv4pW.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW6NZhRaUAAmMTq.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120787958362153401",
   "src": "fxtwitter-v2"
  }
 ]
