@@ -69,3 +69,9 @@ DeItaone             # *Walter Bloomberg · 199万粉 · 顶级市场快讯搬�
 markets              # Bloomberg Markets 官方 · 204万粉 · 全球市场新闻
 economics            # Bloomberg Economics 官方 · 80万粉 · 宏观经济分析,涉华议题多
 BloombergAsia        # Bloomberg Asia 官方 · 19万粉 · 亚太/涉华财经
+
+# ─────────────────────────────────────────────────────────
+# 自动发现加入（discover.py · 2026-12-13 22:01）
+WallstreetCN             # 中文率100% · 彭博3条 · 自动验证加入
+investingcn             # 中文率100% · 彭博0条 · 自动验证加入
+fx678             # 中文率100% · 彭博0条 · 自动验证加入

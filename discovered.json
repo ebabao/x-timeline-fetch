@@ -1,0 +1,326 @@
+{
+ "kobeissiletter": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "unusual_whales": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "watcherguru": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "lisaabramowicz1": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "ericbalchunas": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "annaeconomist": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "bloomberglive": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "technology": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "bloomberguk": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "business": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "bloomberg": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "opinion": {
+  "verdict": "skip",
+  "stats": {
+   "n": 20,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 19,
+   "noise_rate": 0.05
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "shiringhaffary": {
+  "verdict": "skip",
+  "stats": {
+   "n": 20,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 12,
+   "noise_rate": 0.05
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "kurtwagner8": {
+  "verdict": "skip",
+  "stats": {
+   "n": 18,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 7,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "birnbaum_e": {
+  "verdict": "skip",
+  "stats": {
+   "n": 20,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 9,
+   "noise_rate": 0.25
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "edludlow": {
+  "verdict": "skip",
+  "stats": {
+   "n": 20,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 4,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "wallstreetcn": {
+  "verdict": "add",
+  "stats": {
+   "n": 20,
+   "cn": 20,
+   "cn_rate": 1.0,
+   "bloom": 3,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "wallstreetcncn": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "yicai": {
+  "verdict": "skip",
+  "stats": {
+   "n": 9,
+   "cn": 5,
+   "cn_rate": 0.556,
+   "bloom": 0,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "yicai21": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "caixin": {
+  "verdict": "skip",
+  "stats": {
+   "n": 20,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 0,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "caixinglobal": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "21jingji": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "21caijing": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "stcn888": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "cls": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "cls888": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "jiemiannews": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "chinamoney": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "xueqiu_cn": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "sinafinance": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "eastmoneyjr": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "10jqka": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "cnstock": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "investingcn": {
+  "verdict": "add",
+  "stats": {
+   "n": 20,
+   "cn": 20,
+   "cn_rate": 1.0,
+   "bloom": 0,
+   "noise_rate": 0.05
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "fx678": {
+  "verdict": "add",
+  "stats": {
+   "n": 20,
+   "cn": 20,
+   "cn_rate": 1.0,
+   "bloom": 0,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "cnfol": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "gjzqhk": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "supplychains": {
+  "verdict": "skip",
+  "stats": {
+   "n": 1,
+   "cn": 0,
+   "cn_rate": 0.0,
+   "bloom": 0,
+   "noise_rate": 0.0
+  },
+  "checked_at": "2026-12-13 22:01"
+ },
+ "kobeissilettercn": {
+  "verdict": "invalid",
+  "stats": {
+   "error": "fetch_failed"
+  },
+  "checked_at": "2026-12-13 22:01"
+ }
+}
