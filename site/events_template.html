@@ -73,6 +73,8 @@ header{position:sticky;top:0;z-index:50;background:var(--hdr);backdrop-filter:bl
 .media img:hover{border-color:var(--gold)}
 .ev-ft{display:flex;align-items:center;gap:14px;margin-top:11px;font-size:11.5px;color:var(--dim2);flex-wrap:wrap}
 .ev-ft a:hover{color:var(--gold)}
+.lang-sw{font-size:10.5px;color:var(--gold);border:1px solid rgba(240,180,41,.32);border-radius:5px;padding:1px 7px;cursor:pointer;user-select:none;background:rgba(240,180,41,.06)}
+.lang-sw:hover{background:rgba(240,180,41,.16)}
 .empty{text-align:center;padding:70px 0;color:var(--dim2)}
 #toTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--panel);border:1px solid var(--line2);color:var(--gold);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:90;box-shadow:0 6px 20px -6px var(--shadow);opacity:0;visibility:hidden;transform:translateY(12px);transition:.2s}
 #toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
@@ -124,7 +126,7 @@ header{position:sticky;top:0;z-index:50;background:var(--hdr);backdrop-filter:bl
   <div class="bar">
     <div class="search">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="q" placeholder="搜索事件关键词（如 芯片、关税、中美）">
+      <input id="q" placeholder="搜索事件关键词（原文/译文均可，如 芯片、关税、中美）">
     </div>
     <div class="seg" id="rangeSeg">
       <button data-range="7" class="on">7 天</button>
@@ -189,13 +191,15 @@ function filtered(){
   const now=Date.now()/1000;
   return DATA.filter(i=>{
     if(S.range&&now-i.ts>S.range*86400)return false;
-    if(S.q&&!(i.text||'').toLowerCase().includes(S.q.toLowerCase()))return false;
+    if(S.q){const qq=S.q.toLowerCase();if(!((i.text||'')+' '+(i.zh||'')).toLowerCase().includes(qq))return false;}
     return true;
   });
 }
 function card(i,rank){
   const med=(i.m||[]).map(u=>imgUrls(u).length?`<img src="${esc(proxied(u))}" data-u="${esc(u)}" loading="lazy" onerror="imgFallback(this,this.dataset.u)">`:'').filter(Boolean).slice(0,3).join('');
-  return `<article class="ev">
+  const hasZh=!!(i.zh&&i.zh.trim());
+  const disp=hasZh?i.zh:i.text;
+  return `<article class="ev" data-iid="${esc(i.id)}">
     <div class="ev-hd">
       <span class="rank">#${rank}</span>
       <div class="ev-av" style="background:#5b8def">${esc((i.name||i.user||'彭').slice(0,1))}</div>
@@ -203,10 +207,11 @@ function card(i,rank){
       <span class="ev-h">@${esc(i.user)}</span>
       <span class="ev-t" title="${full(i.ts)}">${rel(i.ts)}</span>
     </div>
-    <div class="body clamp" data-exp>${esc(i.text)}</div>
+    <div class="body clamp" data-exp data-lang="${hasZh?'zh':'en'}">${esc(disp)}</div>
     ${med?`<div class="media">${med}</div>`:''}
     <div class="ev-ft">
       <span>♥ ${fmt(i.lk)}</span><span>⇄ ${fmt(i.rt)}</span>
+      ${hasZh?'<span class="lang-sw" title="切换中文译文 / 英文原文">中文译</span>':''}
       <span class="sp" style="flex:1"></span>
       <a href="${esc(i.url)}" target="_blank" rel="noopener">原帖 ↗</a>
     </div>
@@ -240,6 +245,16 @@ document.addEventListener('DOMContentLoaded',function(){
   // 展开长文
   const feed=document.getElementById('feed');
   if(feed)feed.addEventListener('click',e=>{
+    const sw=e.target.closest('.lang-sw');
+    if(sw){
+      const art=sw.closest('.ev');const body=art&&art.querySelector('.body');
+      if(art&&body){const d=DATA.find(x=>x.id===art.dataset.iid);
+        if(d&&d.zh){const toEn=body.dataset.lang!=='en';
+          body.dataset.lang=toEn?'en':'zh';
+          body.textContent=toEn?d.text:d.zh;
+          body.classList.remove('clamp');
+          sw.textContent=toEn?'看译文':'中文译';}}
+      return;}
     const ex=e.target.closest('.body.clamp[data-exp]');if(ex){ex.classList.remove('clamp');return;}
     const im=e.target.closest('.media img');
     if(im){const box=document.getElementById('lightbox');document.getElementById('lbImg').src=im.src;box.classList.add('on');}
