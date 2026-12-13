@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-13T00:40:43Z",
+ "ran_at": "2026-12-13T01:09:56Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 8,
    "total": 500,
    "cn": 493,
-   "cn_new": 34
+   "cn_new": 8
   },
   {
    "handle": "dmjk001",
@@ -38,11 +38,12 @@
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 268,
+   "cn": 235,
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -129,10 +130,10 @@
    "handle": "Kay2289123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 40,
    "cn": 40,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "maojietrading",
@@ -210,18 +211,19 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 236,
-   "cn": 223,
-   "cn_new": 0
+   "new": 1,
+   "total": 237,
+   "cn": 224,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 30,
+   "cn": 30,
+   "cn_new": 0
   },
   {
    "handle": "traders18",
