@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132294530405695725",
+  "time": "Mon Dec 14 02:00:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英国首相安迪·伯纳姆表示，他不会在俄罗斯总统弗拉基米尔·普京遥距出席二十国集团（G20）峰会时中途离场，而是会公开批评其所作所为，因为他“已经仔细考虑过这个问题”。https://bbc.in/4AJMR3l",
+  "reply": 1,
+  "like": 5,
+  "rt": 1,
+  "view": 3398,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132294530405695725",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132264314841043430",
   "time": "Mon Dec 14 00:00:02 +0000 2026",
   "user": "bbcchinese",
@@ -7941,20 +7956,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1963199811961901371",
-  "src": "guest-gql"
- },
- {
-  "id": "1953018239790821521",
-  "time": "Wed Aug 06 09:00:08 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "近日，中国四川一宗校园霸凌事件引发了一连串的抗议活动，呼吁为这名14岁受害者讨回公道。在四川省江油市，网上广泛流传一段影片，画面中一名女孩被三名未成年少女掌掴、踢打，甚至被强迫下跪。 https://t.co/WvpWkV18WF",
-  "reply": 210,
-  "like": 3281,
-  "rt": 355,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1953018239790821521",
   "src": "guest-gql"
  }
 ]

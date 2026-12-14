@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132294615671730616",
+  "time": "Mon Dec 14 02:00:27 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "An earthquake measuring 5.6 magnitude struck Gansu in China on Monday, the German Research Centre for Geosciences said. https://www.reuters.com/business/environment/magnitude-56-earthquake-hits-gansu-china-gfz-says-2026-12-13/?taid=6b1f4dbb4cbad50001c92053&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 495,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132294615671730616",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132143655355810093",
   "time": "Sun Dec 13 16:00:35 +0000 2026",
   "user": "ReutersChina",
@@ -7446,20 +7461,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1291404091189469184",
-  "src": "guest-gql"
- },
- {
-  "id": "1291273095840329730",
-  "time": "Thu Aug 06 07:21:11 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Britain and Japan 'stand side by side' on Hong Kong - Raab https://t.co/g0yT87znkn",
-  "reply": 60,
-  "like": 1045,
-  "rt": 813,
-  "view": null,
-  "lang": "et",
-  "url": "https://x.com/ReutersChina/status/1291273095840329730",
   "src": "guest-gql"
  }
 ]
