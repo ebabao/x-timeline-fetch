@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132339898455654762",
+  "time": "Mon Dec 14 05:00:23 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "A magnitude 5.8 earthquake killed at least 39 people and trapped dozens in northwest China on Monday, state media reported. https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/?taid=6b1f77e770a4e20001563cc0&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 541,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132339898455654762",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132332318962380954",
   "time": "Mon Dec 14 04:30:16 +0000 2026",
   "user": "ReutersChina",
@@ -7451,20 +7466,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1292704675557330944",
-  "src": "guest-gql"
- },
- {
-  "id": "1292656461231734785",
-  "time": "Mon Aug 10 02:58:11 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Hong Kong media tycoon Jimmy Lai arrested under national security law, the highest-profile arrest yet under the legislation https://t.co/0FgeIT2Ybe",
-  "reply": 96,
-  "like": 2343,
-  "rt": 2348,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1292656461231734785",
   "src": "guest-gql"
  }
 ]

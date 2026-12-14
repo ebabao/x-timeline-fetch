@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132343859837329587",
+  "time": "Mon Dec 14 05:16:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在迈阿密灼热的阳光下，全球最大经济体的领导人将于周一与周二（12月14-15日）齐聚，参加在美国总统唐纳德·特朗普（Donald Trump 川普）私人度假村举行的G20峰会。https://bbc.in/3Yr5kmO",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 1196,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132343859837329587",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132312433473573119",
   "time": "Mon Dec 14 03:11:15 +0000 2026",
   "user": "bbcchinese",
@@ -7947,19 +7962,5 @@
   "media": [],
   "url": "https://x.com/bbcchinese/status/2115712827428155486",
   "src": "fxtwitter-v2"
- },
- {
-  "id": "1972582214236819722",
-  "time": "Mon Sep 29 08:40:23 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "1989年，中国爆发了大规模民主运动，而该运动最终以中国当局武力镇压天安门广场上的抗议者而告终。\n\nBBC时任首席新闻记者凯特·阿迪（Kate Adie）亲眼目睹了这一切的发生，并从北京艰难地传回了当时拍摄的画面。\n\n在BBC《记者来鸿》（From Our Own https://t.co/EsTgxpwmv4",
-  "reply": 504,
-  "like": 2727,
-  "rt": 499,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1972582214236819722",
-  "src": "guest-gql"
  }
 ]
