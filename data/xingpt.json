@@ -1,5 +1,35 @@
 [
  {
+  "id": "2132491930760274253",
+  "time": "Mon Dec 14 15:04:30 +0000 2026",
+  "user": "xingpt",
+  "name": "XinGPT🐶",
+  "text": "就业之难可见一斑，不管你是本科还是硕博，甚至还要靠做特殊行业的亲人供养。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 270,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/xingpt/status/2132491930760274253",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132484416463392836",
+  "time": "Mon Dec 14 14:34:39 +0000 2026",
+  "user": "xingpt",
+  "name": "XinGPT🐶",
+  "text": "According to source : The V4.1 base model (including V4.1 Pro) completed its pre-training almost entirely on NVIDIA GPU clusters before transitioning to a hybrid NVIDIA and Ascend 950DT setup for post-training. Following an SFT → RL → OPD pipeline, the NVIDIA clusters continue to handle gradient training, while the Ascend 950DT clusters take on RL rollouts, agent trajectories, and OPD teacher inference (and potentially the entire RL phase). Subsequent checkpoint merging and distillation then yield the V4.1-Flash-1214 model we see today.\n\nTo make this hybrid setup work, Team Huawei has been stationed on-site in Hangzhou, with DeepSeek’s R&D engineers effectively taking the lead to guide them through hardware adaptation. So far, nearly all post-training workloads can run on the Ascend chips, with the primary drawback being relatively low RL efficiency.",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 1208,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/xingpt/status/2132484416463392836",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132451348495118592",
   "time": "Mon Dec 14 12:23:15 +0000 2026",
   "user": "xingpt",
