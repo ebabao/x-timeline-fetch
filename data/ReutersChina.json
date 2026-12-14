@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132407791608328608",
+  "time": "Mon Dec 14 09:30:10 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "An Indian court rejected on Monday Volkswagen's challenge to a tax demand of $1.2 billion for alleged undervaluation of imports, dealing a major blow to the German automaker. https://www.reuters.com/world/china/india-court-dismisses-volkswagen-appeal-against-12-billion-tax-demand-2026-12-14/?taid=6b1fb72298e58d0001063277&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 532,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132407791608328608",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132400269606396039",
   "time": "Mon Dec 14 09:00:17 +0000 2026",
   "user": "ReutersChina",
@@ -7456,20 +7471,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1298231327981023233",
-  "src": "guest-gql"
- },
- {
-  "id": "1297368120542158854",
-  "time": "Sun Aug 23 03:00:38 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Trump says could 'decouple' and not do business with China https://t.co/QjXwnYSni7",
-  "reply": 89,
-  "like": 1239,
-  "rt": 780,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1297368120542158854",
   "src": "guest-gql"
  }
 ]
