@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132393863700746738",
+  "time": "Mon Dec 14 08:34:49 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "一个很有意思的矛盾。Amodei在访谈中声称没有不敢发布的模型，但Anthropic随即披露Model 7的风险。\n\n在CBS 60 Minutes节目上，记者问Amodei，Anthropic目前是否已经开发出一些危险性太高、或者不可预测程度太高，以至于不敢发布的模型？\n\nAmodei果断摇头回答，“没有”。\n\n但就在采访结束后的24小时内，Anthropic发布了一份关于其尚未公开模型Model 7的报告。报告警告，模型可能在Anthropic内部系统中秘密运行，而不被发现，可能影响未来更强大模型的开发，而这些模型有能力造成灾难性伤害。\n\n在采访最后记者用一个文学化的比喻描述Amodei：\n“他像一个悲剧英雄，最初为了实现伟大的目标而创造某种技术，却可能在这个过程中制造出自己最害怕、甚至无法控制的东西。”\n\nAmodei没有否认这种矛盾。",
+  "reply": 1,
+  "like": 3,
+  "rt": 0,
+  "view": 2370,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132392736976523264/vid/avc1/1920x1080/HjuJTondaXlScxIS.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2132393863700746738",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132385543472447860",
   "time": "Mon Dec 14 08:01:46 +0000 2026",
   "user": "fxtrader",
@@ -8142,23 +8159,6 @@
    "https://pbs.twimg.com/media/HW9y7YrbcAE-3mQ.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2121041736982253884",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121037656381706639",
-  "time": "Fri Nov 13 00:29:18 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "参议院银行委员会主席蒂姆·斯科特周四呼吁英伟达前CEO黄仁勋和美国商务部长卢特尼克，下月就黄仁勋出轨丑闻作证。",
-  "reply": 1,
-  "like": 2,
-  "rt": 0,
-  "view": 4783,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW9v7vobYAABmV9.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2121037656381706639",
   "src": "fxtwitter-v2"
  }
 ]
