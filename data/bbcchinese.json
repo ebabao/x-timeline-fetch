@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132460608515653997",
+  "time": "Mon Dec 14 13:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国对工业大麻制品的新禁令已于上周五生效，禁令涵盖大多数商店贩售的软糖、饮料与电子烟。此举将冲击价值数十亿美元、过去十年人气暴增的产业。https://bbc.in/4BwouGc",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 3172,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132460608515653997",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132445527639761003",
   "time": "Mon Dec 14 12:00:07 +0000 2026",
   "user": "bbcchinese",
@@ -7938,21 +7953,6 @@
    "https://video.twimg.com/amplify_video/2116034106517766144/vid/avc1/608x1080/9UNvogBv_-u068He.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2116034486718902560",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2115983954167685579",
-  "time": "Fri Oct 30 01:47:42 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "姆巴佩有关一名“中国独裁者”的言论在中国引发众怒，多个品牌接连与他划清界线，然而，网络审查令许多人并不清楚事件究竟是怎么回事。在中国网络上，几乎没有人明确说出姆巴佩究竟说了什么。https://bbc.in/4yJgHTD",
-  "reply": 155,
-  "like": 745,
-  "rt": 57,
-  "view": 169584,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2115983954167685579",
   "src": "fxtwitter-v2"
  }
 ]
