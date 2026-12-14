@@ -1,5 +1,23 @@
 [
  {
+  "id": "2132463012082860238",
+  "time": "Mon Dec 14 13:09:35 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美商务部在《联邦纪事》发布新规，对量子、半导体领域4类物项（大型氦制冷系统、低温电子设计软件、超高稳定性谐振腔、芯片背面供电技术）新增实施出口管制。规则将在2026年12月15日正式刊登时生效，并给予符合条件、已经在途的部分货物30天过渡安排。\n\n商务部BIS认为管制有两大理由： 量子计算可能带来快速处理国家安全信息、破解现有加密体系的能力。高性能半导体是量子计算的物理基础，也直接关系到军事通信、电子战、网络安全、导弹和无人机系统。BIS明确提到，大型量子计算机可能需要数百万甚至数千万量子比特，因此需要极其强大的低温制冷能力。\n\n中国商务部对此回应：美方泛化国家安全概念，滥用出口管制措施，一再将科技经贸问题政治化、武器化、工具化，破坏市场规则和国际经贸秩序，干扰全球科技创新合作和产业链供应链稳定畅通，损害包括中美两国企业在内的全球各国企业利益。中方将深入评估美方新规影响，同时敦促美方纠正错误做法，并将采取必要措施，坚决维护自身正当权益。",
+  "reply": 1,
+  "like": 13,
+  "rt": 0,
+  "view": 6871,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZgHC1XaAAA16eS.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZgHDpLbsAAcNeu.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2132463012082860238",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132452921350778889",
   "time": "Mon Dec 14 12:29:30 +0000 2026",
   "user": "fxtrader",
@@ -8138,25 +8156,6 @@
    "https://pbs.twimg.com/media/HW_mEPRbkAE0JBk.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2121167288552579237",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121150123745161628",
-  "time": "Fri Nov 13 07:56:13 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "段永平：目前不会卖出英伟达，还卖了不少看跌期权。\n\n英伟达可能邀请黄仁勋担任顾问，成为类似“影子CEO”的角色，保留影响力，只是不再拥有签字决策权。要等到听证会结束之后才有可能出现明确结论。\n\n英伟达需要有很好的管理团队，否则3-5年后可能就没那么厉害。\n\n库克接任英伟达CEO可能性为零。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 974,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW_Vxu3aIAAbsb0.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW_WHzQboAApXKU.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW_WiCwbIAAj0Z5.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2121150123745161628",
   "src": "fxtwitter-v2"
  }
 ]
