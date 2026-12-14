@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132385543472447860",
+  "time": "Mon Dec 14 08:01:46 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#事实核查 这条消息属于旧闻翻炒和误导。上海科技大学早在2026年3月公告在校园GenAI平台接入GPT-5.4，并非近日突然上线；而且平台基于微软Azure云，仅限校内网络，并非直连，更不是正式开放。\n\n目前OpenAI官方仍未向中国大陆开放ChatGPT或API，上海子公司奥链也不涉及提供模型服务。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1382,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZe_WAmbsAACO6p.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2132385543472447860",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132359613052006720",
   "time": "Mon Dec 14 06:18:43 +0000 2026",
   "user": "fxtrader",
@@ -8142,21 +8159,6 @@
    "https://pbs.twimg.com/media/HW9v7vobYAABmV9.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2121037656381706639",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120913791835934830",
-  "time": "Thu Nov 12 16:17:07 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 英伟达CFO克雷斯可能不会担任太长时间的CEO。\n克雷斯的优势是最熟悉公司财务、运营和风险情况，与董事会、投资者、审计师关系密切，是短期内稳住局面的最佳人选，但公司始终需要有工程或产品背景的领导掌舵。\n目前内部呼声最高的是“CUDA之父”Ian Buck，外部热门人选是ARM的CEO Rene Haas。至于苏姿丰，更像是网友整活。",
-  "reply": 7,
-  "like": 19,
-  "rt": 2,
-  "view": 12483,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2120913791835934830",
   "src": "fxtwitter-v2"
  }
 ]
