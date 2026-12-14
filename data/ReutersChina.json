@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132317171707416816",
+  "time": "Mon Dec 14 03:30:04 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Since the Republicans' midterm defeat, some foreign leaders appear more willing to challenge the president, critiquing his war against Iran and dismissing his efforts to force Ukraine to cede territory to Russia to end the war it launched in 2022. https://www.reuters.com/world/us/weakened-trump-goes-g20-florida-search-win-2026-12-13/?taid=6b1f62bc98e58d00010630f2&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 571,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132317171707416816",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132309732769591597",
   "time": "Mon Dec 14 03:00:31 +0000 2026",
   "user": "ReutersChina",
@@ -7449,20 +7464,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1292618559235866625",
-  "src": "guest-gql"
- },
- {
-  "id": "1292486496377692164",
-  "time": "Sun Aug 09 15:42:48 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "UK urges Hong Kong government to reinstate candidates, hold elections https://t.co/H8SFB44Okq",
-  "reply": 65,
-  "like": 1472,
-  "rt": 1042,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1292486496377692164",
   "src": "guest-gql"
  }
 ]
