@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132332318962380954",
+  "time": "Mon Dec 14 04:30:16 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The EU's push to diversify its trade should not mean excluding China and the existing trade imbalance is a problem arising from the course of development, Chinese President Xi Jinping told senior EU leaders ahead of the G20 summit. https://www.reuters.com/world/china/chinas-xi-meets-eus-costa-von-der-leyen-miami-2026-12-13/?taid=6b1f70d84cbad50001c920c8&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 694,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132332318962380954",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132317171707416816",
   "time": "Mon Dec 14 03:30:04 +0000 2026",
   "user": "ReutersChina",
@@ -7450,20 +7465,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1292656461231734785",
-  "src": "guest-gql"
- },
- {
-  "id": "1292618559235866625",
-  "time": "Mon Aug 10 00:27:34 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "HK media tycoon Jimmy Lai arrested under national security law - top aide https://t.co/zslE2cVTzy",
-  "reply": 149,
-  "like": 3119,
-  "rt": 3044,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1292618559235866625",
   "src": "guest-gql"
  }
 ]
