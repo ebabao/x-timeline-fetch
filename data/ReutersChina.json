@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132490835560153219",
+  "time": "Mon Dec 14 15:00:09 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "A magnitude 5.8 earthquake killed at least 61 people, injured more than 100 others and damaged thousands of houses in northwest China on Monday, state media reported. https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/?taid=6b2004794cbad50001c92373&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 3,
+  "rt": 2,
+  "view": 1121,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132490835560153219",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132475765497180616",
   "time": "Mon Dec 14 14:00:16 +0000 2026",
   "user": "ReutersChina",
@@ -7458,20 +7473,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1298924403556618240",
-  "src": "guest-gql"
- },
- {
-  "id": "1298577142469529602",
-  "time": "Wed Aug 26 11:04:51 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "HK police arrest two pro-democracy lawmakers over 2019 protests https://t.co/qPwn17Ax6s",
-  "reply": 73,
-  "like": 1137,
-  "rt": 1049,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1298577142469529602",
   "src": "guest-gql"
  }
 ]
