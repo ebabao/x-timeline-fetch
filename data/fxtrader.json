@@ -1,5 +1,23 @@
 [
  {
+  "id": "2132305861767000398",
+  "time": "Mon Dec 14 02:45:08 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "为了股市，韩国总统李在明亲自带货，称现在可能是抄底韩国股票的最佳机会。\n\n李在明表示“提高市场透明度、推行以股东为中心的政策以及降低地缘政治风险，可以帮助韩国克服长期以来的估值折让问题，”\n\n“我相信我们能够打造一个超越其他发达经济体的资本市场环境。”",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1269,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZd4uCMaQAAQQ-c.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZd411_aAAAcZ0x.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2132305861767000398",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132298937818374629",
   "time": "Mon Dec 14 02:17:37 +0000 2026",
   "user": "fxtrader",
@@ -8135,21 +8153,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2120904380723691967",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120903543406346661",
-  "time": "Thu Nov 12 15:36:23 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普表示，（苹果）库克应该接替黄仁勋担任英伟达的CEO。",
-  "reply": 11,
-  "like": 54,
-  "rt": 1,
-  "view": 15337,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2120903543406346661",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132302097412436151",
+  "time": "Mon Dec 14 02:30:10 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Through the first half of the year, the question in Asian markets was how high the AI trade could go, but come December, it had become how long it could last. https://www.reuters.com/business/finance/doubt-abounds-asias-once-hot-ai-trade-governments-step-2026-12-13/?taid=6b1f54b270a4e20001563c37&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 455,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132302097412436151",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132294615671730616",
   "time": "Mon Dec 14 02:00:27 +0000 2026",
   "user": "ReutersChina",
@@ -7447,20 +7462,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1291752502434521088",
-  "src": "guest-gql"
- },
- {
-  "id": "1291404091189469184",
-  "time": "Thu Aug 06 16:01:43 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Joshua Wong and other Hong Kong activists charged over banned June 4 vigil https://t.co/PRXvY1ayjd",
-  "reply": 45,
-  "like": 659,
-  "rt": 634,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1291404091189469184",
   "src": "guest-gql"
  }
 ]
