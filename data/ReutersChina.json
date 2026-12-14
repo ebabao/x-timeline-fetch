@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132475765497180616",
+  "time": "Mon Dec 14 14:00:16 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China has a trade surplus with the EU of more than $1.1 billion per day. https://www.reuters.com/world/china/chinas-xi-meets-eus-costa-von-der-leyen-miami-2026-12-13/?taid=6b1ff670dc617b000152e4b1&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 1,
+  "like": 0,
+  "rt": 1,
+  "view": 653,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132475765497180616",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132407791608328608",
   "time": "Mon Dec 14 09:30:10 +0000 2026",
   "user": "ReutersChina",
@@ -7457,20 +7472,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1298577142469529602",
-  "src": "guest-gql"
- },
- {
-  "id": "1298231327981023233",
-  "time": "Tue Aug 25 12:10:43 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Hong Kong activist warns West to shun Chinese technology ties https://t.co/EU2vNaHf3c",
-  "reply": 43,
-  "like": 790,
-  "rt": 529,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1298231327981023233",
   "src": "guest-gql"
  }
 ]
