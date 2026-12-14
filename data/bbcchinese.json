@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132264314841043430",
+  "time": "Mon Dec 14 00:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国多地数十万人周六走上街头，悼念在纽约地铁遇袭身亡的中国厨师梁杰财，并要求当局追究袭击者责任，改善公共安全。\n\n梁杰财的表弟吴继明（音译）在纽约的悼念集会上说：“一根筷子很容易折断，但如果把二十根筷子绑在一起就很难折断。”\n\n随着梁杰财遇害案在华人和亚裔中引发广泛愤怒，有社区组织者将12月12日定为“全国梁杰财纪念日”。组织者数据显示，美国和加拿大有超过80座城市举行了集会。",
+  "reply": 0,
+  "like": 6,
+  "rt": 2,
+  "view": 1157,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132199400701321216/vid/avc1/1080x1920/UtYzuLozHbHyrRMX.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132264314841043430",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132204960242868579",
   "time": "Sun Dec 13 20:04:11 +0000 2026",
   "user": "bbcchinese",
@@ -7938,20 +7955,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1953018239790821521",
-  "src": "guest-gql"
- },
- {
-  "id": "1945783537824862395",
-  "time": "Thu Jul 17 09:52:00 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "7月26日，台湾将举行史上罕见的“大罢免”投票，决定24名国民党立委和新竹市长高虹安的去留。\n\n台湾立法院自2024年大选后呈现“朝小野大”的局面，两大在野党国民党、民众党联手推出多项法案引发部分民怨，朝野在国会殿堂冲突不断，公民团体自主发起罢免行动。 https://t.co/VOSf4hTitu",
-  "reply": 441,
-  "like": 2820,
-  "rt": 286,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1945783537824862395",
   "src": "guest-gql"
  }
 ]
