@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132430426798961147",
+  "time": "Mon Dec 14 11:00:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国大西洋理事会非常驻研究员宋文笛认为，上海市副市长的角色较具象征性，负责实际事务的台办官员却受到限制，“这也愈发突显了双城论坛的政治性”。https://bbc.in/4CUF6sJ",
+  "reply": 3,
+  "like": 3,
+  "rt": 0,
+  "view": 4550,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132430426798961147",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132419646154309817",
   "time": "Mon Dec 14 10:17:16 +0000 2026",
   "user": "bbcchinese",
@@ -7938,21 +7953,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2115957358245384698",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2115798593822970342",
-  "time": "Thu Oct 29 13:31:09 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中共二十届五中全会闭幕。官方发布的会议公报显示，共有279名中央委员和候补委员出席会议，这意味着有四分之一的人缺席了会议。https://bbc.in/4Bwop6n",
-  "reply": 49,
-  "like": 332,
-  "rt": 27,
-  "view": 319738,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2115798593822970342",
   "src": "fxtwitter-v2"
  }
 ]
