@@ -1,5 +1,37 @@
 [
  {
+  "id": "2132289427254989061",
+  "time": "Mon Dec 14 01:39:50 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "贾跃亭的造车梦，最终还是破灭了，转型做机器人。法拉第未来发布公告表示，计划出售汽车业务及相关资产，退出AI电动汽车制造业务。未来重点转向机器人产业链AI技术、AI VisiCabin应用，以及Physical AI投资控股业务。\n\n公告还表示，FFAI与其控股子公司FFR将采取相互补充的战略：FFR专注具身智能机器人生态系统，FFAI则专注机器人产业链AI技术及FFR业务范围之外的AI VisiCabin应用。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 444,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZdpXO7a8AA9Hzj.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2132289427254989061",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132271512350851384",
+  "time": "Mon Dec 14 00:28:38 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 日经225指数高开近1%，韩国首尔综指高开2%。",
+  "reply": 0,
+  "like": 9,
+  "rt": 0,
+  "view": 5560,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2132271512350851384",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132129183350530469",
   "time": "Sun Dec 13 15:03:05 +0000 2026",
   "user": "fxtrader",
@@ -8116,41 +8148,6 @@
    "https://pbs.twimg.com/media/HW7hhzBasAAIlmb.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2120880669740192207",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120879228254335125",
-  "time": "Thu Nov 12 13:59:46 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#新闻 英伟达刚刚宣布，黄仁勋即日起辞去总裁、首席执行官及董事会成员职务。任命科莱特·克雷斯为临时首席执行官，将继续兼任公司执行副总裁兼首席财务官。任命哈维·C·琼斯为公司首任董事会主席。董事会已启动永久首席执行官的遴选工作，并将考虑内部及外部候选人。\n\n英伟达周四盘前跌超10%。",
-  "reply": 29,
-  "like": 177,
-  "rt": 12,
-  "view": 82146,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW7gYt9a0AAlqP5.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW7gZxZbcAAgFy1.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120879228254335125",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120852231318917548",
-  "time": "Thu Nov 12 12:12:30 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：墨西哥必须立即阻止移民队伍。如果墨西哥不采取行动，对墨西哥征收的关税将立即翻倍。",
-  "reply": 4,
-  "like": 27,
-  "rt": 3,
-  "view": 14568,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW7H2dibEAAO1du.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2120852231318917548",
   "src": "fxtwitter-v2"
  }
 ]
