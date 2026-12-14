@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132370078825910716",
+  "time": "Mon Dec 14 07:00:18 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China is set to open a new international airport a few kilometers across from Taiwan-controlled Kinmen County on January 21, state media reported on Sunday. https://www.reuters.com/world/china/china-open-new-xiamen-airport-just-across-taiwan-january-2026-12-14/?taid=6b1f9402dc617b000152e28a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 272,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132370078825910716",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132339898455654762",
   "time": "Mon Dec 14 05:00:23 +0000 2026",
   "user": "ReutersChina",
@@ -7452,20 +7467,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1293924339272708096",
-  "src": "guest-gql"
- },
- {
-  "id": "1292704675557330944",
-  "time": "Mon Aug 10 06:09:46 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Factbox: Who is Jimmy Lai, the media tycoon arrested in Hong Kong? https://t.co/dOte9voMwS",
-  "reply": 96,
-  "like": 1891,
-  "rt": 1765,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1292704675557330944",
   "src": "guest-gql"
  }
 ]

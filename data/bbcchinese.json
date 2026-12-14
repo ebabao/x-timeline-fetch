@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132354907663429826",
+  "time": "Mon Dec 14 06:00:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "日本小猕猴“Punch”周五（12月11日）离世，年仅一岁四个月。大批民众周末带着鲜花、苹果等物品前往市川市动物园悼念，向这只曾带给许多人欢乐的小猴告别。\n\nPunch于2025年7月出生后遭母猴遗弃，园方随后安排一只IKEA猩猩玩偶陪伴牠成长。牠紧抱玩偶、努力融入猴群的画面在社群媒体上广泛流传，吸引全球关注。\n\nPunch突然离世的消息让不少粉丝难以接受。动物园园长安永崇受访时一度哽咽，表示所有工作人员都深受打击，并向外界致歉。",
+  "reply": 2,
+  "like": 33,
+  "rt": 2,
+  "view": 7768,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132352870695813120/vid/avc1/720x1280/XQj_d4o9qkPSpWnA.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132354907663429826",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132343859837329587",
   "time": "Mon Dec 14 05:16:07 +0000 2026",
   "user": "bbcchinese",
@@ -7946,21 +7963,6 @@
    "https://video.twimg.com/amplify_video/2115722851676499968/vid/avc1/1080x1920/yFxD50OF4dK3e628.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2115725844458996023",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2115712827428155486",
-  "time": "Thu Oct 29 07:50:20 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "自1948年建国以来，以色列一直由联合政府领导，但下一届政府是否会包括现任总理本雅明·内塔尼亚胡?https://bbc.in/4iL01X4",
-  "reply": 1,
-  "like": 23,
-  "rt": 3,
-  "view": 42329,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2115712827428155486",
   "src": "fxtwitter-v2"
  }
 ]
