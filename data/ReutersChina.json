@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132309732769591597",
+  "time": "Mon Dec 14 03:00:31 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Asian share markets rallied on Monday after a bounce on Wall Street offered hope for a break in the recent cycle of AI-driven selling, while a fistful of central banks meet this week with at least three expected to raise borrowing costs. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/?taid=6b1f5bcf02dc910001d45b9c&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 509,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132309732769591597",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132302097412436151",
   "time": "Mon Dec 14 02:30:10 +0000 2026",
   "user": "ReutersChina",
@@ -7448,20 +7463,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1292486496377692164",
-  "src": "guest-gql"
- },
- {
-  "id": "1291752502434521088",
-  "time": "Fri Aug 07 15:06:10 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "U.S. imposes sanctions on Hong Kong's Lam, other officials for their role in curtailing political freedoms in the territory https://t.co/2DinKREt6y",
-  "reply": 75,
-  "like": 1558,
-  "rt": 1228,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1291752502434521088",
   "src": "guest-gql"
  }
 ]

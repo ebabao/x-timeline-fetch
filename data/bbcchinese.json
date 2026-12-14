@@ -1,5 +1,37 @@
 [
  {
+  "id": "2132312433473573119",
+  "time": "Mon Dec 14 03:11:15 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国官方媒体报道，中国西北部甘肃省发生5.8级地震，造成至少39人死亡，数十人受伤。https://bbc.in/4fBijZ4",
+  "reply": 0,
+  "like": 6,
+  "rt": 1,
+  "view": 2399,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132312433473573119",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132311651605266681",
+  "time": "Mon Dec 14 03:08:08 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国西北部甘肃省发生5.8级地震，据官方媒体报导，至少有39人死亡，数十人受伤。\n\n地震于当地时间周一清晨5时13分发生，震央位于地形崎岖的会宁县。中国当局表示，震源深度为10公里。美国地质调查局（USGS）则测得5.4级。\n\n遇难者中，37人来自震央所在的甘肃省，另外两人则在宁夏自治区身亡。\n\n官员已派出数百名救援人员，但当地降雪及道路结冰，令搜救工作面临困难。官方媒体播出的画面显示，一些民居墙壁开裂倒塌。",
+  "reply": 3,
+  "like": 10,
+  "rt": 3,
+  "view": 3024,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132310673770332160/vid/avc1/1080x1920/D6L0UlzTKD9OONvN.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132311651605266681",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132294530405695725",
   "time": "Mon Dec 14 02:00:06 +0000 2026",
   "user": "bbcchinese",
@@ -7928,34 +7960,6 @@
   "view": null,
   "lang": "zh",
   "url": "https://x.com/bbcchinese/status/1972582214236819722",
-  "src": "guest-gql"
- },
- {
-  "id": "1971527722511000051",
-  "time": "Fri Sep 26 10:50:12 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "37岁的中国男星于朦胧9月11日从北京的一栋住宅楼坠楼身亡。这个消息震惊了娱乐圈，也引发了海量的猜测和阴谋论。\n\n中国社交媒体平台微博表示，已封禁了1000多个“恶意炒作”的违规账号，而北京警方也以“编造传播虚假信息”为由，拘捕了三名女子。\n\n那么，于朦胧的死亡为何掀起这么大的舆论风暴？ https://t.co/4ufdad1ffD",
-  "reply": 680,
-  "like": 3122,
-  "rt": 821,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1971527722511000051",
-  "src": "guest-gql"
- },
- {
-  "id": "1963199811961901371",
-  "time": "Wed Sep 03 11:18:04 +0000 2025",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在北京周三举行二战胜利80周年阅兵式前，俄罗斯总统普京与中国主席习近平共同步行前往天安门城楼。官方媒体提供的公共画面似乎无意捕捉到两人讨论寿命问题。 https://t.co/UemCBgdq2y",
-  "reply": 715,
-  "like": 4428,
-  "rt": 841,
-  "view": null,
-  "lang": "zh",
-  "url": "https://x.com/bbcchinese/status/1963199811961901371",
   "src": "guest-gql"
  }
 ]
