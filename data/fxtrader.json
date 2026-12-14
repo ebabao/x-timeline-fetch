@@ -1,5 +1,52 @@
 [
  {
+  "id": "2132431445142675885",
+  "time": "Mon Dec 14 11:04:09 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#行情 美元指数升至105.782，创21个月新高。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 421,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2132431445142675885",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132424008406835300",
+  "time": "Mon Dec 14 10:34:36 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "海光信息公告，公司正式发布新一代DCU产品“深算四号（DCU-4G）”及配套超节点系统设计方案。\n深算四号延续了公司DCU系列产品对主流AI计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。\n深算四号支持多层次的算力需求，拓展了显存容量与显存带宽，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。\n截至本公告披露日，深算四号已完成内部功能测试与性能摸底，测试结果符合设计预期。公司已开始向部分重点客户及生态合作伙伴提供工程样片，用于开展软硬件适配与场景验证工作。",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 3752,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2132424008406835300",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132414018463969526",
+  "time": "Mon Dec 14 09:54:54 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "韩国央行：买入350公斤国产黄金，总持仓量增加至104.75吨，纳入外汇储备。央行将持续运用国产黄金买入计划。",
+  "reply": 1,
+  "like": 5,
+  "rt": 0,
+  "view": 4544,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZfbPXJbAAEF1qt.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2132414018463969526",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132411441034723395",
   "time": "Mon Dec 14 09:44:40 +0000 2026",
   "user": "fxtrader",
@@ -8111,53 +8158,6 @@
    "https://pbs.twimg.com/media/HW_EFALaQAAqQsJ.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2121133418188788176",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121119231425323032",
-  "time": "Fri Nov 13 05:53:27 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 老黄事件让我隐约的看到了美国版的“党媒姓党”。",
-  "reply": 48,
-  "like": 470,
-  "rt": 21,
-  "view": 36513,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2121119231425323032",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121109777698951561",
-  "time": "Fri Nov 13 05:15:53 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "大疆下周要涨价了。",
-  "reply": 1,
-  "like": 17,
-  "rt": 0,
-  "view": 8320,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW-yGI_bQAARlLY.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2121109777698951561",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121074184940044331",
-  "time": "Fri Nov 13 02:54:27 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "黄仁勋离开英伟达一事，还可能牵连特朗普政府，包括商务部长卢特尼克。在美国政府对华芯片销售的监管问题上，卢特尼克正面临越来越多的质疑，尤其是他和黄仁勋不顾两党资深对华鹰派的审视，力主放宽销售。",
-  "reply": 7,
-  "like": 27,
-  "rt": 0,
-  "view": 15005,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2121074184940044331",
   "src": "fxtwitter-v2"
  }
 ]
