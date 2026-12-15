@@ -1,5 +1,40 @@
 [
  {
+  "id": "2132637451521081791",
+  "time": "Tue Dec 15 00:42:45 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "X产品负责人Peter Sellis @petersellis 披露目前平台正在进行两个方向的四大改进——提升性能和减少垃圾内容\n1. 更准确地识别AI回复，并将其移至“显示疑似垃圾内容”。\n2. 持续改进安卓与iOS客户端性能，减少卡顿、杀后台与电量消耗。\n3. 继续加大投入X网页版的资源，进行重写并大幅提升速度。\n4. 修复敏感内容标签错误标记。\n\n平台改善取得进展，但是现在内容生态出现太多AI低质内容，还需要继续改进。",
+  "reply": 1,
+  "like": 13,
+  "rt": 1,
+  "view": 5145,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZikz8hboAAZfaY.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZik2czaMAAS9U3.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZik66pbwAATCYn.jpg?name=orig",
+   "https://pbs.twimg.com/media/HZik-WSaUAEPime.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2132637451521081791",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132634179406057499",
+  "time": "Tue Dec 15 00:29:45 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "当地时间15日凌晨，沙特首都利雅得传出爆炸声，此前居民收到经由手机程序发布的防空警报。",
+  "reply": 0,
+  "like": 8,
+  "rt": 0,
+  "view": 3980,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2132634179406057499",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132463012082860238",
   "time": "Mon Dec 14 13:09:35 +0000 2026",
   "user": "fxtrader",
@@ -8121,41 +8156,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2121181223523655924",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121167806553264298",
-  "time": "Fri Nov 13 09:06:29 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 纽约时报再发评论文章，特意挑选了一张角度瘆人的老黄大头照做头图，角度也是非常清奇。",
-  "reply": 9,
-  "like": 44,
-  "rt": 1,
-  "view": 4090,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW_m1d8aMAAYXuJ.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW_m3BkaYAANsSU.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2121167806553264298",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121167288552579237",
-  "time": "Fri Nov 13 09:04:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 纽约时报再发评论文章，特意挑选了一张角度瘆人的老黄大头照做头图，角度也是非常清奇。",
-  "reply": 3,
-  "like": 18,
-  "rt": 0,
-  "view": 3941,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW_mEPRbkAE0JBk.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2121167288552579237",
   "src": "fxtwitter-v2"
  }
 ]

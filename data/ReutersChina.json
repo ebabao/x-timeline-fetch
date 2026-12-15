@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132641951199514914",
+  "time": "Tue Dec 15 01:00:38 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "US President Donald Trump hosted world leaders on Monday at his sprawling Florida golf club for a Group of 20 summit focused on trade, artificial intelligence and global conflicts. https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/?taid=6b20913698e58d0001b55402&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 504,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132641951199514914",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132490835560153219",
   "time": "Mon Dec 14 15:00:09 +0000 2026",
   "user": "ReutersChina",
@@ -7459,20 +7474,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1299360457535361030",
-  "src": "guest-gql"
- },
- {
-  "id": "1298924403556618240",
-  "time": "Thu Aug 27 10:04:45 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Hong Kong rejects journalist's visa, stoking press freedom concerns https://t.co/Zp0dpCSNOl https://t.co/dnSQYOPa00",
-  "reply": 72,
-  "like": 838,
-  "rt": 835,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1298924403556618240",
   "src": "guest-gql"
  }
 ]
