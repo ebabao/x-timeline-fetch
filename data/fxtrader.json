@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132722361552281651",
+  "time": "Tue Dec 15 06:20:09 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普在海湖庄园出席G20峰会晚宴时，称赞二十国集团领导人“非常出色”，同时承认其中有“几位”他并不尊重。  \n\n“我必须坦白说，其中有几位我并不喜欢，有几个我一点都看不上，但我想说，他们中的大多数都是非常了不起的人，毕竟坐上领导人的位置非常难。”",
+  "reply": 2,
+  "like": 5,
+  "rt": 0,
+  "view": 5109,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132720127863087104/vid/avc1/1920x1080/qEBuGxXYrIATwkmx.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2132722361552281651",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132707806889545848",
   "time": "Tue Dec 15 05:22:19 +0000 2026",
   "user": "fxtrader",
@@ -8153,23 +8170,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2121782141898076642",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121583748647174526",
-  "time": "Sat Nov 14 12:39:17 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "无语😅",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 1945,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2121583081845100544/vid/avc1/1080x646/-LikS92eNiWdtNv-.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2121583748647174526",
   "src": "fxtwitter-v2"
  }
 ]
