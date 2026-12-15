@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132742891424600237",
+  "time": "Tue Dec 15 07:41:44 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "“有几个人我不喜欢，甚至有几位，我一点也尊重不起来。”\n\n美国总统特朗普在迈阿密举行的二十国集团（G20）峰会晚宴上，向多国领袖发表了这番直言不讳的致辞。\n\n他表示，有些人是“明面上的狠角色”，但也有些人“表面上看起来和善，实际上却比那些明面上的人更狠”。",
+  "reply": 4,
+  "like": 5,
+  "rt": 0,
+  "view": 2269,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132742672913965056/vid/avc1/1080x1920/Kw2VVmLbghOiifun.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132742891424600237",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132733910710927703",
   "time": "Tue Dec 15 07:06:03 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7951,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2116364814985445596",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116349442597192099",
-  "time": "Sat Oct 31 02:00:01 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "🦜你知道赏鸟其实好处很多吗？\n\n近年愈来愈多研究发现，观鸟不仅能让人放松心情，甚至可能帮助延缓认知衰退。\n\n学者认为，长期观鸟可能让大脑产生所谓的“神经可塑性”，也就是大脑持续调整和建立新连结的能力。",
-  "reply": 3,
-  "like": 31,
-  "rt": 7,
-  "view": 15872,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2116008801174540288/vid/avc1/1080x1920/qCcrM_FILFKR2fAD.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2116349442597192099",
   "src": "fxtwitter-v2"
  }
 ]
