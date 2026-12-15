@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132865298319774078",
+  "time": "Tue Dec 15 15:48:08 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普：我是北海的专家，我是所有问题的专家。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 712,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132864725176250368/vid/avc1/1280x720/BYlugQ-KxQ43dcSH.mp4?tag=16"
+  ],
+  "url": "https://x.com/fxtrader/status/2132865298319774078",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132787449386680377",
   "time": "Tue Dec 15 10:38:47 +0000 2026",
   "user": "fxtrader",
@@ -8154,21 +8171,6 @@
    "https://pbs.twimg.com/media/HXNNHU2bQAAMz2G.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2122124656111202760",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121984994780541361",
-  "time": "Sun Nov 15 15:13:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国财政部长贝森特：英伟达应当寻找外部人士来担任其新CEO。\n需要对其领导层进行“彻底改组”。\n（福克斯新闻）",
-  "reply": 0,
-  "like": 4,
-  "rt": 0,
-  "view": 1294,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2121984994780541361",
   "src": "fxtwitter-v2"
  }
 ]

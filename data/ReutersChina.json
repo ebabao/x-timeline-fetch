@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132853371845427476",
+  "time": "Tue Dec 15 15:00:45 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The hearing threatens to deepen questions about whether the Commerce Department has been too permissive in its regulation of chip sales to China or whether it has turned a blind eye to smuggling in the past. https://www.reuters.com/legal/government/lutnick-blames-biden-us-senators-scrutinize-his-china-chip-record-2026-12-15/?taid=6b21561c60e3c900010723db&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 2,
+  "view": 1254,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132853371845427476",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132838136585560446",
   "time": "Tue Dec 15 14:00:12 +0000 2026",
   "user": "ReutersChina",
@@ -7472,20 +7487,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1314198666807144449",
-  "src": "guest-gql"
- },
- {
-  "id": "1309113701283307521",
-  "time": "Thu Sep 24 12:53:23 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "EU launches investigation into Chinese optical fibre cable imports https://t.co/wKCbHVrbsQ",
-  "reply": 16,
-  "like": 723,
-  "rt": 645,
-  "view": null,
-  "lang": "es",
-  "url": "https://x.com/ReutersChina/status/1309113701283307521",
   "src": "guest-gql"
  }
 ]
