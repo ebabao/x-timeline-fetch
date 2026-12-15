@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132687135488532869",
+  "time": "Tue Dec 15 04:00:11 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Taiwan-US military exchanges are a \"cornerstone\" of efforts to maintain regional peace and boosting Taiwan's ability to defend itself serves the strategic interests of both parties, Defence Minister Wellington Koo said on Monday ahead of the G20 summit. https://www.reuters.com/world/china/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace-2026-12-14/?taid=6b20bb4b02dc910001408805&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 380,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132687135488532869",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132679559082393968",
   "time": "Tue Dec 15 03:30:04 +0000 2026",
   "user": "ReutersChina",
@@ -7463,20 +7478,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1302563451185672193",
-  "src": "guest-gql"
- },
- {
-  "id": "1302562767560269824",
-  "time": "Sun Sep 06 11:02:18 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Hong Kong police fire pepper balls at protesters opposed to election delay, new law https://t.co/vxLhgsXfa9",
-  "reply": 108,
-  "like": 1417,
-  "rt": 1431,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1302562767560269824",
   "src": "guest-gql"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132682316883300829",
+  "time": "Tue Dec 15 03:41:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "特朗普与习近平今年大部分时间都在向世界展示，两人能够融洽相处。在两人进行今年第四次、也是最后一次会晤之际，相对稳定的中美关系仍面临着多重挑战。https://bbc.in/4AsBufd",
+  "reply": 4,
+  "like": 5,
+  "rt": 0,
+  "view": 4254,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132682316883300829",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132656090089218110",
   "time": "Tue Dec 15 01:56:49 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7947,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2116143049445163097",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116130394999243200",
-  "time": "Fri Oct 30 11:29:36 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "澳洲运动员乔安娜·维特里茨克上月在Hyrox北京赛事中失禁后继续作赛，引发巨大风波。她在重返赛场前接受BBC专访，表示自己在北京赛事中一心想赢，因而影响了判断力，“所以我愿意承担全部责任”。\nhttps://bbc.in/3WVmzvL",
-  "reply": 14,
-  "like": 65,
-  "rt": 6,
-  "view": 74079,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116130394999243200",
   "src": "fxtwitter-v2"
  }
 ]
