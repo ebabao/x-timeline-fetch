@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132838136585560446",
+  "time": "Tue Dec 15 14:00:12 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Chinese executive Shuwei \"Sam\" Shao resigned on Monday as chairman of Jiangsu Lettall Electronic, just days after US prosecutors charged him with helping divert servers containing Nvidia chips to China for Singapore-based cloud firm Megaspeed. https://www.reuters.com/world/china/chinese-executive-shao-resigns-lettall-days-after-us-nvidia-chip-indictment-2026-12-15/?taid=6b2147ec5109c2000105ca0e&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 275,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132838136585560446",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132770174193263073",
   "time": "Tue Dec 15 09:30:09 +0000 2026",
   "user": "ReutersChina",
@@ -7471,20 +7486,6 @@
   "view": null,
   "lang": "es",
   "url": "https://x.com/ReutersChina/status/1309113701283307521",
-  "src": "guest-gql"
- },
- {
-  "id": "1308813912842752000",
-  "time": "Wed Sep 23 17:02:08 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "West, legal experts press China on case of 12 detained Hong Kong citizens https://t.co/bltna65Xqa",
-  "reply": 54,
-  "like": 682,
-  "rt": 608,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1308813912842752000",
   "src": "guest-gql"
  }
 ]
