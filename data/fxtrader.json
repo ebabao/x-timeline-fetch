@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132981853363777904",
+  "time": "Tue Dec 15 23:31:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "“大约两个小时后我会告诉你。”特朗普总统告记者，AI监管将是与习近平双边晚餐时讨论的一个重点议题。\n\n特朗普强调，中国必须采取与美国同等的限制措施，这一点至关重要：“如果中国不采取任何限制措施，那就会让他们占据很大优势。但我们必须考虑其他后果。”\n\n他还将自己最近与习近平的会晤与上一届政府时期的双边关系进行了对比，表示中国现在又重新尊重美国了。 https://x.com/FoxNews/status/2132965680559350105/video/1",
+  "reply": 2,
+  "like": 6,
+  "rt": 0,
+  "view": 3410,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132965470244413441/vid/avc1/1280x720/jHUSsFj0W0CNQTK6.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2132981853363777904",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132866053550334109",
   "time": "Tue Dec 15 15:51:08 +0000 2026",
   "user": "fxtrader",
@@ -8156,21 +8173,6 @@
    "https://pbs.twimg.com/media/HXNWHdgaMAAP1ZJ.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2122134688311746852",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122132354726809659",
-  "time": "Mon Nov 16 00:59:15 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 受黄仁勋考虑重返英伟达的消息影响，Hyperliquid区块链上与英伟达股价相关的永续期货合约涨超3%。纳斯达克100期货涨0.9%。 $NVDA",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": null,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122132354726809659",
   "src": "fxtwitter-v2"
  }
 ]
