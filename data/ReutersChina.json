@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132732519489425880",
+  "time": "Tue Dec 15 07:00:31 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boom, which knocked Nvidia and Wall Street overnight, while the dollar and US Treasuries gained as investors sought safety. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/?taid=6b20e58fef991200019c5784&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 568,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132732519489425880",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132702278771454070",
   "time": "Tue Dec 15 05:00:21 +0000 2026",
   "user": "ReutersChina",
@@ -7466,20 +7481,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1304624158186156033",
-  "src": "guest-gql"
- },
- {
-  "id": "1303996383104385025",
-  "time": "Thu Sep 10 09:58:59 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Exclusive: China bars media coverage of Disney's 'Mulan' after Xinjiang backlash - sources https://t.co/KtLliOIVrG https://t.co/EGgQsIELjB",
-  "reply": 115,
-  "like": 1269,
-  "rt": 942,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1303996383104385025",
   "src": "guest-gql"
  }
 ]

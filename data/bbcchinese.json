@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132733910710927703",
+  "time": "Tue Dec 15 07:06:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在美国加州，600个氦气球成功将一栋彩色小屋吊起升空。其灵感来自电影《飞屋环游记》（又译：天外奇迹、冲天救兵）🎈🏠\n\nYouTube创作者米歇尔·卡瑞（Michelle Khare）与气球飞行员乔纳森·特拉普（Jonathan Trapp），让这栋特别打造的房子飞上天空，其在空中飞行了约8小时。",
+  "reply": 2,
+  "like": 4,
+  "rt": 0,
+  "view": 2792,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132730708502495232/vid/avc1/1080x1920/xv_H30xpQwfJXvyf.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132733910710927703",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132694405069042139",
   "time": "Tue Dec 15 04:29:04 +0000 2026",
   "user": "bbcchinese",
@@ -7934,21 +7951,6 @@
    "https://video.twimg.com/amplify_video/2116008801174540288/vid/avc1/1080x1920/qCcrM_FILFKR2fAD.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2116349442597192099",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116157072546881999",
-  "time": "Fri Oct 30 13:15:37 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "加密货币巨头币安（Binance）表示，价值63亿美元的数字资产在一起黑客攻击中受到影响，这可能是史上最大规模的同类事件。消息震动市场，比特币价格跌至近一个月低位。\nhttps://bbc.in/4zdSgid",
-  "reply": 5,
-  "like": 40,
-  "rt": 2,
-  "view": 30594,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116157072546881999",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132738132911198478",
+  "time": "Tue Dec 15 07:22:49 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "法新社记者提问，中美两国元首在G20峰会的招待晚宴上进行了交谈。特朗普表示，双方同意将中美之间的关税暂停措施的期限延长至目前的一月份截止日期之后。请问发言人能否证实？\n\n外交部发言人郭嘉昆表示，“关于中美元首互动，我们会适时发布消息，请你保持关注”。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 358,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2132738132911198478",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132722361552281651",
   "time": "Tue Dec 15 06:20:09 +0000 2026",
   "user": "fxtrader",
@@ -8155,21 +8170,6 @@
    "https://video.twimg.com/amplify_video/2121715092903596032/vid/avc1/3840x2160/epNZoVwS39gePomx.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2121785373554880686",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121782141898076642",
-  "time": "Sun Nov 15 01:47:38 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "中国央行上调金融机构外汇存款准备金率今日起生效，由4%上调到6%。",
-  "reply": 1,
-  "like": 5,
-  "rt": 0,
-  "view": 3266,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2121782141898076642",
   "src": "fxtwitter-v2"
  }
 ]
