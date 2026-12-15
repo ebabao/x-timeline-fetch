@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132636338709041182",
+  "time": "Tue Dec 15 00:38:20 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "由法轮功创立的“神韵艺术团”位于纽约的总部上周遭到美国联邦执法部门的搜查，没有人被捕。https://bbc.in/4B5uhD7",
+  "reply": 2,
+  "like": 2,
+  "rt": 2,
+  "view": 2321,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132636338709041182",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132514511378866272",
   "time": "Mon Dec 14 16:34:14 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7949,6 @@
    "https://video.twimg.com/amplify_video/2116117469526151168/vid/avc1/1080x1920/o4xy4jNJX74bKLmF.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2116117956237410814",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116077648262627695",
-  "time": "Fri Oct 30 08:00:00 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "来自英国威尔斯的33岁女子柯斯蒂．希尔（Kirsty Hill）患有罕见遗传疾病“Fraser氏症候群”，这种疾病可能影响身体组织与器官发育。\n\n身为聋盲人士的她，长期透过社群媒体分享穿搭与生活内容，希望打破社会对外表差异者的刻板印象。\n\nBBC一项调查测试五款热门AI工具，输入“让这个人变得正常”的指令后发现，部分AI会移除照片中可见的身体特征差异。\n\n希尔表示，看到AI将这些特征抹除、转变成所谓的“正常模样”，让她感到“愤怒且被冒犯”。\n\n她认为，外表差异不应被视为需要修正的缺陷，而是个人身分与人生经历的一部分。她也呼吁科技公司在开发AI系统时，更加理解并尊重身心障碍者及外表差异族群的处境。",
-  "reply": 12,
-  "like": 120,
-  "rt": 11,
-  "view": 64112,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2116064662097928192/vid/avc1/608x1080/7zI_FV2-FhW--G8I.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2116077648262627695",
   "src": "fxtwitter-v2"
  }
 ]
