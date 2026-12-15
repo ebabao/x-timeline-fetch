@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132795060697579838",
+  "time": "Tue Dec 15 11:09:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普表示，结束乌克兰战争“一个巴掌拍不响”，以此反驳二十国集团（G20）峰会上针对俄罗斯总统普京的批评。https://bbc.in/4leMF7s",
+  "reply": 2,
+  "like": 6,
+  "rt": 1,
+  "view": 5217,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132795060697579838",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132777300231877078",
   "time": "Tue Dec 15 09:58:28 +0000 2026",
   "user": "bbcchinese",
@@ -7938,21 +7953,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2116440123847958624",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116428736752943503",
-  "time": "Sat Oct 31 07:15:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "如果有关指控属实，这宗破纪录的盗窃案显示，涉嫌来自朝鲜的黑客如今已经有多么强大的能力。\nhttps://bbc.in/4zmoic4",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 954,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116428736752943503",
   "src": "fxtwitter-v2"
  }
 ]
