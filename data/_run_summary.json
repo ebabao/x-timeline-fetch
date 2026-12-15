@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-14T23:55:46Z",
+ "ran_at": "2026-12-15T00:25:27Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -21,7 +21,7 @@
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 850,
    "cn": 847,
@@ -30,19 +30,20 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 0,
    "total": 500,
    "cn": 486,
-   "cn_new": 36
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 275,
+   "cn": 242,
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -120,19 +121,19 @@
    "handle": "TheMarketMemo",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 168,
-   "cn": 152,
-   "cn_new": 0
+   "new": 1,
+   "total": 169,
+   "cn": 153,
+   "cn_new": 1
   },
   {
    "handle": "Kay2289123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 1,
    "total": 41,
    "cn": 41,
-   "cn_new": 2
+   "cn_new": 1
   },
   {
    "handle": "maojietrading",
@@ -148,8 +149,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 220,
-   "cn": 216,
+   "total": 221,
+   "cn": 217,
    "cn_new": 1
   },
   {
@@ -183,10 +184,10 @@
    "handle": "peng_hellen",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 71,
    "cn": 70,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "ArtofSpecuycky",
@@ -264,10 +265,10 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 153,
    "cn": 138,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LeoYuen13",
@@ -345,10 +346,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 25,
    "cn": 25,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "investingcn",
