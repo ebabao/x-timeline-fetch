@@ -1,5 +1,35 @@
 [
  {
+  "id": "2132672125483807010",
+  "time": "Tue Dec 15 03:00:32 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "King Charles will invite Chinese Premier Li Qiang to Balmoral Castle, the royal family's retreat in the Scottish Highlands, when he travels to Britain in January, Prime Minister Andy Burnham told Chinese President Xi Jinping on Monday. https://www.reuters.com/world/china/king-charles-will-invite-chinas-li-balmoral-says-uk-pm-2026-12-14/?taid=6b20ad5070a4e200014cc5a8&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 1,
+  "like": 0,
+  "rt": 0,
+  "view": 353,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132672125483807010",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2132664516018131393",
+  "time": "Tue Dec 15 02:30:18 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Japan plans to delay replacing four ageing Aegis missile defence destroyers by several years as budget pressures force Tokyo to rethink its military spending priorities, three people familiar with the discussions said. https://www.reuters.com/business/aerospace-defense/japan-delay-replacing-aegis-destroyers-budget-pressures-bite-sources-say-2026-12-15/?taid=6b20a63a833b2c0001b00333&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 811,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132664516018131393",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132641951199514914",
   "time": "Tue Dec 15 01:00:38 +0000 2026",
   "user": "ReutersChina",
@@ -7446,34 +7476,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1301031402968723457",
-  "src": "guest-gql"
- },
- {
-  "id": "1300226374066610176",
-  "time": "Mon Aug 31 00:18:19 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Exclusive: Hong Kong survey shows increasing majority back pro-democracy goals, smaller support for protest movement https://t.co/CIeZkM5Zv7",
-  "reply": 60,
-  "like": 1305,
-  "rt": 1201,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1300226374066610176",
-  "src": "guest-gql"
- },
- {
-  "id": "1299360457535361030",
-  "time": "Fri Aug 28 14:57:28 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Young Hong Kong democracy protester says he was beaten by prison guards https://t.co/WbkgaaviUl writes @JessiePang0125 https://t.co/lUQ7EfFg0d",
-  "reply": 76,
-  "like": 1164,
-  "rt": 1255,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1299360457535361030",
   "src": "guest-gql"
  }
 ]
