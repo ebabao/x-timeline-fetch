@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132694405069042139",
+  "time": "Tue Dec 15 04:29:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一年一度的G20峰会正在美国总统特朗普位于佛罗里达州的高尔夫度假村举行。在这里，特朗普的名字和形象随处可见——从金色雕像到瓶装水，无一不彰显着他的印记。\n\n白宫称，此次活动是以“成本价”举办的，特朗普本人或特朗普集团并未从中获利。\n\nBBC记者汤姆·贝特曼（Tom Bateman）在现场带你感受，这场峰会如何将国际外交与“特朗普”品牌结合在一起。",
+  "reply": 1,
+  "like": 7,
+  "rt": 0,
+  "view": 3522,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132693126804590592/vid/avc1/1080x1920/_PiKtQfjvj24KSc-.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132694405069042139",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132682316883300829",
   "time": "Tue Dec 15 03:41:02 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7949,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2116157072546881999",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116143049445163097",
-  "time": "Fri Oct 30 12:19:53 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "作为全台人口最多的直辖市，新北市被视为“最关键战场”，将判定蓝绿整体胜负，并可能牵动2028年总统大选。https://bbc.in/47KeZXg",
-  "reply": 0,
-  "like": 16,
-  "rt": 4,
-  "view": 43518,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116143049445163097",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132694708333826099",
+  "time": "Tue Dec 15 04:30:16 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China's new home prices extended their decline in November, as weak consumer confidence weighed on demand despite signs of improvement in major cities. https://www.reuters.com/world/china/chinas-new-home-prices-fall-again-november-2026-12-15/?taid=6b20c25802dc91000140883e&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 1,
+  "like": 0,
+  "rt": 0,
+  "view": 540,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2132694708333826099",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132687135488532869",
   "time": "Tue Dec 15 04:00:11 +0000 2026",
   "user": "ReutersChina",
@@ -7464,20 +7479,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1303872423469539329",
-  "src": "guest-gql"
- },
- {
-  "id": "1302563451185672193",
-  "time": "Sun Sep 06 11:05:01 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "SPECIAL REPORT: Discussions about China inside PM Scott Morrison’s cabinet now revolve around the need to preserve sovereignty and fend off Chinese efforts to sway the country’s politics, two government sources say.  https://t.co/UO69fK8Da6 by @KirstyLNeedham via @specialreports",
-  "reply": 14,
-  "like": 751,
-  "rt": 780,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1302563451185672193",
   "src": "guest-gql"
  }
 ]
