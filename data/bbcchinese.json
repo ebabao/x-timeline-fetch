@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132756058762531115",
+  "time": "Tue Dec 15 08:34:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "俄罗斯总统普京多年来首次向G20峰会的各国领袖发表视像讲话。他拒绝将俄罗斯对乌克兰的战争称为“入侵”。\n\n普京还在演讲中质疑乌克兰政府及其机构的合法性，但表示俄罗斯“准备好寻求解决乌克兰冲突”。",
+  "reply": 6,
+  "like": 6,
+  "rt": 2,
+  "view": 7966,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132755304001744896/vid/avc1/1080x1920/MCzLGZ1c2-INrj55.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2132756058762531115",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132742891424600237",
   "time": "Tue Dec 15 07:41:44 +0000 2026",
   "user": "bbcchinese",
@@ -7936,21 +7953,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2116366264805310657",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116364814985445596",
-  "time": "Sat Oct 31 03:01:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "距离台湾“九合一”地方选举不足一个月，中国国民党籍现任台北市长蒋万安将与民进党候选人沈伯洋出席首场电视辩论会。BBC中文获台湾TVBS与三立电视授权转播是次辩论会，台北时间12:00（04:00 GMT）与你一同紧贴选情。 https://bbc.in/4BGIN4Q",
-  "reply": 9,
-  "like": 33,
-  "rt": 2,
-  "view": 41281,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116364814985445596",
   "src": "fxtwitter-v2"
  }
 ]
