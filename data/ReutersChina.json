@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133041971857854523",
+  "time": "Wed Dec 16 03:30:10 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "This is a major reversal of the chipmaker's long-held strategy of maximising sales to China. https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/?taid=6b2205c2cd04710001d826ad&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 519,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133041971857854523",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133034548615118949",
   "time": "Wed Dec 16 03:00:40 +0000 2026",
   "user": "ReutersChina",
@@ -7476,20 +7491,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1326889606768332800",
-  "src": "guest-gql"
- },
- {
-  "id": "1320214197033029632",
-  "time": "Sun Oct 25 04:02:47 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "U.S. says no justification for 'concentration camps' in China https://t.co/tqEuAtNXEi",
-  "reply": 32,
-  "like": 685,
-  "rt": 545,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1320214197033029632",
   "src": "guest-gql"
  }
 ]
