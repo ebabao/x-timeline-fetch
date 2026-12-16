@@ -1,5 +1,39 @@
 [
  {
+  "id": "2133221501096837559",
+  "time": "Wed Dec 16 15:23:33 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "路透：消息人士称，OpenAI 寻求额外信贷额度时遭到银行抵制\nOpenAI 近几周已与多家银行接触，商讨扩大其数十亿美元的循环信贷额度\n但知情人士称，一些银行已对参与任何扩大放贷规模的行动表示担忧，它们不愿增加对 OpenAI 的风险敞口，因为投资者对支持那些盈利之路漫长的公司愈发谨慎。",
+  "reply": 0,
+  "like": 6,
+  "rt": 0,
+  "view": 1717,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZq5ZYkb0AAVUw4.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2133221501096837559",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133184783027208605",
+  "time": "Wed Dec 16 12:57:39 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "路透：美国五个州起诉美国和中国的人工智能巨头，要求进行独立的安全监管\n美国五个州已起诉美国和中国的主要人工智能公司，寻求法院命令，以阻止它们开发和发布被指对儿童和公共安全构成不可接受风险的人工智能系统。\n被告包括 OpenAI、Anthropic（ANT.O）、Alphabet（GOOGL.O）旗下的谷歌、Meta（META.O）、SpaceX（SPCX.O），以及阿里巴巴（http://9988.HK）和 DeepSeek 等中国竞争对手。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 3422,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZqYEtfbIAAxBdy.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2133184783027208605",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133183077702897800",
   "time": "Wed Dec 16 12:50:53 +0000 2026",
   "user": "dmjk001",
@@ -8199,40 +8233,6 @@
    "https://pbs.twimg.com/media/HWMwPXxbcAAKQLu.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2117589349768593867",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117578907302109228",
-  "time": "Tue Nov 03 11:25:28 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 1221,
-  "lang": null,
-  "media": [
-   "https://pbs.twimg.com/media/HWMmyd4bIAAt5GV.png?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117578907302109228",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117555788487287102",
-  "time": "Tue Nov 03 09:53:36 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "",
-  "reply": 0,
-  "like": 7,
-  "rt": 0,
-  "view": 3361,
-  "lang": null,
-  "media": [
-   "https://pbs.twimg.com/media/HWMRwT8awAExNP5.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117555788487287102",
   "src": "fxtwitter-v2"
  }
 ]
