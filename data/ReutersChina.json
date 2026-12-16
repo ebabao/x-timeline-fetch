@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133049540110336470",
+  "time": "Wed Dec 16 04:00:15 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The hearing threatens to deepen questions about whether the Commerce Department has been too permissive in its regulation of chip sales to China or whether it has turned a blind eye to smuggling in the past. https://www.reuters.com/legal/government/lutnick-blames-biden-us-senators-scrutinize-his-china-chip-record-2026-12-15/?taid=6b220ccf5109c20001adc6cb&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 539,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133049540110336470",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133041971857854523",
   "time": "Wed Dec 16 03:30:10 +0000 2026",
   "user": "ReutersChina",
@@ -7477,20 +7492,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1335863581800235008",
-  "src": "guest-gql"
- },
- {
-  "id": "1326889606768332800",
-  "time": "Thu Nov 12 14:08:29 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "UK to consider sanctions against China for breaching Hong Kong treaty https://t.co/EcJiQu2Xzc",
-  "reply": 80,
-  "like": 643,
-  "rt": 367,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1326889606768332800",
   "src": "guest-gql"
  }
 ]
