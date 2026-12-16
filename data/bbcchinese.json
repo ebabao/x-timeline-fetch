@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133002188087771263",
+  "time": "Wed Dec 16 00:52:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普在他位于多拉尔的度假村迎接中国国家主席习近平，两人将连续第二晚共进晚餐。\n\n特朗普表示，他计划与习近平探讨人工智能（AI）的“护栏”问题。白宫方面表示，此次一对一会晤预计不会有任何声明发布，而是为了回馈一个月前在深圳举行的APEC会议期间，习近平对特朗普的盛情款待。\n\n晚餐前，特朗普在G20峰会闭幕之际举行了记者会。他花了一个多小时回答记者提问。",
+  "reply": 5,
+  "like": 13,
+  "rt": 3,
+  "view": 7772,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133001862333054976/vid/avc1/1080x1920/DdDRKQvNivM6IUfV.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133002188087771263",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132994416948179328",
   "time": "Wed Dec 16 00:21:12 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7951,6 @@
    "https://video.twimg.com/ext_tw_video/2116839858400276480/pu/vid/avc1/720x1280/HvtUnLEtIQJt09VN.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2116839990076277000",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116766696455229594",
-  "time": "Sun Nov 01 05:38:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "全球最大的加密货币交易所币安（Binance）遭遇一宗涉及63亿美元的黑客攻击，被认为是史上规模最大的同类事件。BBC网络安全记者乔·泰迪（Joe Tidy）解释这宗黑客攻击事件的更多详情。",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 963,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/ext_tw_video/2116766620152471552/pu/vid/avc1/720x1280/1M9Tfn0Yhe77VRUq.mp4?tag=12"
-  ],
-  "url": "https://x.com/bbcchinese/status/2116766696455229594",
   "src": "fxtwitter-v2"
  }
 ]
