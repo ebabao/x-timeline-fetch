@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133079686074847693",
+  "time": "Wed Dec 16 06:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普周二（12月15日）在佛罗里达州举行的二十国集团（G20）峰会结束后，于记者会上表示辉达（Nvidia）事件已对经济造成冲击，并称他曾就此事与中国国家主席习近平通话。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1632,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133073258153189376/vid/avc1/720x1280/AKT_UdkdZ12t26ix.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133079686074847693",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133061630799888565",
   "time": "Wed Dec 16 04:48:17 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7949,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117049703401468120",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116877677248368899",
-  "time": "Sun Nov 01 12:59:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "德国多座城市，包括柏林、汉堡和法兰克福，都爆发了抗议活动。同一天，法国也有数十万人走上街头示威。 https://bbc.in/4yNhTp3",
-  "reply": 3,
-  "like": 4,
-  "rt": 0,
-  "view": 3642,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116877677248368899",
   "src": "fxtwitter-v2"
  }
 ]
