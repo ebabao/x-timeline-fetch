@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133109989577265253",
+  "time": "Wed Dec 16 08:00:27 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Asian stocks sank to their lowest in more than eight months on Wednesday as mounting worries about the AI trade and the prospect of rate hikes in 2027 kept sentiment fragile, spurring a rush for the safety of bonds and the US dollar. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/?taid=6b22451b0c05e70001734cdb&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 522,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133109989577265253",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133094838400634940",
   "time": "Wed Dec 16 07:00:15 +0000 2026",
   "user": "ReutersChina",
@@ -7481,20 +7496,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1546058703140319232",
-  "src": "guest-gql"
- },
- {
-  "id": "1507933627505844224",
-  "time": "Sun Mar 27 04:12:47 +0000 2022",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "China and Nepal study feasibility of cross-border power grid https://t.co/fbws18omxx",
-  "reply": 24,
-  "like": 603,
-  "rt": 84,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1507933627505844224",
   "src": "guest-gql"
  }
 ]
