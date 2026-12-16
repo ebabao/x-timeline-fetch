@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133237777861116334",
+  "time": "Wed Dec 16 16:28:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "The Information：美国商务部长卢特尼克在2026年11月介入OpenAI的GPT-6.2系列模型发布前审查，在审查接近尾声时，对模型的安全防护机制以及回答网络安全相关问题的倾向提出质疑，导致模型发布推迟了约一周。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1532,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZrISGbaQAUjkw5.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2133237777861116334",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133220877995237825",
   "time": "Wed Dec 16 15:21:05 +0000 2026",
   "user": "fxtrader",
@@ -8145,21 +8162,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122319629947412834",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122258281276268723",
-  "time": "Mon Nov 16 09:19:38 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://x.com/i/article/2122255015796469760",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 630,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122258281276268723",
   "src": "fxtwitter-v2"
  }
 ]
