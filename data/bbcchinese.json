@@ -1,5 +1,35 @@
 [
  {
+  "id": "2133155442234671268",
+  "time": "Wed Dec 16 11:01:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普宣布，古巴政权“即将”倒台。专家接受BBC国际部访问时表示，未来三周对哈瓦那来说将是“一个特别危险的时刻”。https://bbc.in/4ArtMBQ",
+  "reply": 4,
+  "like": 23,
+  "rt": 4,
+  "view": 6953,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133155442234671268",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133143161996206413",
+  "time": "Wed Dec 16 10:12:16 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普在二十国集团（G20）峰会落幕之际，为自己与俄罗斯总统普京的关系辩护，称这是一件好事。此次峰会凸显华盛顿与盟友在乌克兰战争问题上的严重分歧。https://bbc.in/4u2F3XS",
+  "reply": 6,
+  "like": 8,
+  "rt": 1,
+  "view": 7768,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133143161996206413",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133124981848711658",
   "time": "Wed Dec 16 09:00:01 +0000 2026",
   "user": "bbcchinese",
@@ -7917,38 +7947,6 @@
    "https://video.twimg.com/amplify_video/2117176047821377537/vid/avc1/720x1280/ogS1C_9A57tLbp_f.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117179910053588993",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117148400609271985",
-  "time": "Mon Nov 02 06:54:48 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "当献血者碰到“吸血鬼” 🧛🏻‍♀️\n\n在泰国曼谷，献血者们遭遇了一场万圣节“惊魂”。泰国红十字会工作人员周六装扮成万圣节主题人物，这使得献血者人数比普通周末增加一倍以上。",
-  "reply": 2,
-  "like": 8,
-  "rt": 0,
-  "view": 3862,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117147805949325312/vid/avc1/1080x1920/cmEEZmh04zlnLwW_.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2117148400609271985",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117134888931410370",
-  "time": "Mon Nov 02 06:01:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "“除籍满10年”如何计算，成为这届选举多位陆配被剔除参选资格的争议焦点。今年有25位“陆配”参选，当中逾4成参选人不符参选资格。https://bbc.in/4Bz2ED3",
-  "reply": 1,
-  "like": 6,
-  "rt": 2,
-  "view": 3693,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117134888931410370",
   "src": "fxtwitter-v2"
  }
 ]
