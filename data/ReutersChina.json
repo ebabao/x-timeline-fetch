@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133064705501499789",
+  "time": "Wed Dec 16 05:00:30 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "G20 leaders chart different course from Trump on key issues https://www.reuters.com/world/china/g20-leaders-chart-different-course-trump-key-issues-2026-12-15/?taid=6b221aee510f8700010b335a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 3,
+  "rt": 1,
+  "view": 734,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133064705501499789",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133057106714505306",
   "time": "Wed Dec 16 04:30:19 +0000 2026",
   "user": "ReutersChina",
@@ -7479,20 +7494,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1346616502422683648",
-  "src": "guest-gql"
- },
- {
-  "id": "1338484413181480960",
-  "time": "Mon Dec 14 14:02:06 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "UK calls on Hong Kong to stop targeting tycoon Jimmy Lai https://t.co/NfD5V2dPTl",
-  "reply": 55,
-  "like": 747,
-  "rt": 575,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1338484413181480960",
   "src": "guest-gql"
  }
 ]
