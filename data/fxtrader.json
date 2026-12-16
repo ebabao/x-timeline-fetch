@@ -1,5 +1,37 @@
 [
  {
+  "id": "2133244524206162040",
+  "time": "Wed Dec 16 16:55:02 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "The Information：OpenAI高管曾讨论春季IPO事宜，讨论过最快2月份递交IPO申请。",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 1465,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2133244524206162040",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133244281020444686",
+  "time": "Wed Dec 16 16:54:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国四州总检察长将美中两国最头部的AI公司一起告上联邦法院，要求法院对OpenAI、Anthropic、Google、Meta、SpaceX以及DeepSeek、阿里巴巴、月之暗面和智谱等中国AI企业施加严格的安全监管。\n\n起诉书的核心逻辑，是用AI公司自己的话来告它们。Sam Altman、Dario Amodei、Demis Hassabis都公开警告过AI可能造成灾难性伤害，四州因此指控，这些公司明知风险，却还在竞相发布越来越强、越来越不透明的模型。起诉书的原话是“被告在拿我们每个州每一位居民的生命玩俄罗斯轮盘赌。”\n\n最新颖的一招，四个州把最先进的AI模型认定为“异常危险活动”，也就是通常说的“超危险活动”（这个概念本来用在处理爆炸物、生物危险废物这类场合）。一旦被认定，公司就要对造成的伤害承担严格责任，即使没有过错也要赔。\n\n有一个重要细节，原告并不认为DeepSeek没有美国业务，在起诉书第15–16页（第42–45段）专门论证了DeepSeek与美国市场的联系，认为DeepSeek已经向美国消费者和企业提供商业服务。\n\n#观察 美国四州正在尝试建立一种新的监管逻辑，只要外国AI企业的产品进入美国市场，并对美国居民构成潜在公共安全风险，美国州政府就可能尝试通过本州法律和联邦法院寻求干预。",
+  "reply": 1,
+  "like": 5,
+  "rt": 1,
+  "view": 1675,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZrLnCJbYAA67yG.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2133244281020444686",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133237777861116334",
   "time": "Wed Dec 16 16:28:14 +0000 2026",
   "user": "fxtrader",
@@ -8130,38 +8162,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122357295472628061",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122319995170599407",
-  "time": "Mon Nov 16 13:24:52 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "今日不少用户反映，DeepSeek近期对App及网页版的使用额度进行了调整，包括限制长对话、每日使用额度以及单次文字输入长度，原因是“算力不足”。部分用户甚至在使用不到两小时后，就收到了额度耗尽的提示。",
-  "reply": 3,
-  "like": 10,
-  "rt": 0,
-  "view": 5400,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXP-xhDbYAA5K19.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122319995170599407",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122319629947412834",
-  "time": "Mon Nov 16 13:23:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国商务部发布关于获取美国人工智能技术的规定，美国商务部工业与安全局的规定限制了对人工智能芯片的远程访问。",
-  "reply": 1,
-  "like": 11,
-  "rt": 0,
-  "view": 5840,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122319629947412834",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133249574126985547",
+  "time": "Wed Dec 16 17:15:06 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "U.S. JUSTICE DEPARTMENT TARGETED IN MASSIVE AI-POWERED CYBERATTACK\n\nHackers reportedly compromised a Justice Department emergency alert system, potentially exposing federal law enforcement personnel data, according to Forbes.\n\nAttackers exploited NemesIIS, a critical Microsoft server vulnerability, using AI-powered hacking tools to automate intrusions.\n\nCybersecurity researchers identified attacks on 532 servers across 56 countries, including U.S. government systems.\n\nNASA, the Energy Department and the Patent Office were also among the reported targets.\n\nThe DOJ says it is assessing the vulnerability and taking remedial action. The extent of any data breach remains unconfirmed.",
+  "reply": 2,
+  "like": 17,
+  "rt": 4,
+  "view": 22129,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2133249574126985547",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133236104560074817",
   "time": "Wed Dec 16 16:21:35 +0000 2026",
   "user": "DeItaone",
