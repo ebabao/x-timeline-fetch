@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133061630799888565",
+  "time": "Wed Dec 16 04:48:17 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英国驻美国大使撰写的一份备忘录遭外泄后，当局展开调查。备忘录指出，特朗普与普京的“友谊”正阻碍结束乌克兰战争的进展。https://bbc.in/4Bzghku",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1692,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133061630799888565",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133018790107418704",
   "time": "Wed Dec 16 01:58:03 +0000 2026",
   "user": "bbcchinese",
@@ -7932,23 +7947,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2116877677248368899",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116856734929035404",
-  "time": "Sun Nov 01 11:35:49 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "东南亚各地民众因有毒雾霾持续影响区内部分地区，纷纷将日常的跑步锻炼移师到空调购物中心里去。\n\n这场由印尼野火引发的雾霾仍在持续影响邻国新加坡和马来西亚的空气质素，民众无法在户外运动。",
-  "reply": 2,
-  "like": 3,
-  "rt": 1,
-  "view": 4000,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/ext_tw_video/2116856709490589696/pu/vid/avc1/608x1080/9s4PFvbaJirfi0Zz.mp4?tag=12"
-  ],
-  "url": "https://x.com/bbcchinese/status/2116856734929035404",
   "src": "fxtwitter-v2"
  }
 ]

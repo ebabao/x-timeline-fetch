@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133057106714505306",
+  "time": "Wed Dec 16 04:30:19 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week. https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/?taid=6b2213db547004000105dab6&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 1,
+  "like": 1,
+  "rt": 1,
+  "view": 653,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133057106714505306",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133049540110336470",
   "time": "Wed Dec 16 04:00:15 +0000 2026",
   "user": "ReutersChina",
@@ -7478,20 +7493,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1338484413181480960",
-  "src": "guest-gql"
- },
- {
-  "id": "1335863581800235008",
-  "time": "Mon Dec 07 08:27:51 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Hong Kong police arrest eight over university protest as crackdown intensifies https://t.co/usugfDPwsp https://t.co/QljAT1VLZz",
-  "reply": 51,
-  "like": 673,
-  "rt": 612,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1335863581800235008",
   "src": "guest-gql"
  }
 ]
