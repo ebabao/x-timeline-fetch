@@ -1,5 +1,42 @@
 [
  {
+  "id": "2133098183043801491",
+  "time": "Wed Dec 16 07:13:32 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "巴西、加拿大和墨西哥周二公布了一项不包括美国的新合作框架，涵盖贸易、关键矿产、粮食安全和气候变化等领域，只字未提美国。\n\n巴西总统卢拉表示，三位领导人会晤的起因是特朗普的关税政策，并表示各国希望拥有谈判和贸易的自由。\n\n美国贸易代表格里尔回应， 并不担心这份战略协议，此类协议不会改变“亲美”的贸易方针。",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 1447,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZpJK2oaEAAaS0W.png?name=orig",
+   "https://pbs.twimg.com/media/HZpJLVVbcAAc6Dx.png?name=orig",
+   "https://pbs.twimg.com/media/HZpJMAPbAAA4N3n.png?name=orig",
+   "https://pbs.twimg.com/media/HZpJM2wbwAEIvhV.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2133098183043801491",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133083129544060987",
+  "time": "Wed Dec 16 06:13:43 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Anthropic联合创始人Jack Clark建议所有人趁圣诞节好好休息睡一觉，认为明年AI的发展节奏，体感上会是今年的十倍。Anthropic已调百名工程师转做安全。\n\nClark在访谈开始时就定调“这是人类历史上决定性的时刻之一。”几百年甚至几千年后，人们会把这段时期看作两个时代的分界线。他说，已经有迹象表明，“AI即将对科学和机器人做它在编程领域做过的事”，并以今年AI在数学上的进展为例，预测明年将开启一个“由AI系统在前沿开展科学研究驱动的新发现时代”。接着就是那句“十倍”和睡觉的建议。\n\n然后记者追问了最关键的问题，Clark在10月说过，完整的“递归自我改进”（RSI，AI自己改进自己）在2027年实现的可能性大于2028年，现在能进一步确定了吗？Clark回答：“我更有信心它会在明年成为可能，而不是2028年。”但他马上补充，可能不等于应该：“Anthropic的立场是，人类应该保持控制，我们不应该做完整的RSI。”\n\n随后话题转到风险。当被问AI会不会让人类灭绝，Clark说：“不会，人类的韧性非常强。”他还承认，自己以前说AI杀死所有人的概率“不为零”，那句话“说得太轻率了”。他把生物领域列为Anthropic最担心的方向，毕竟AI在加速医学发现的同时，也有可能被人拿去做危险实验。对于研究者Paul Christiano提出的“AI一年内推翻一个政府”的设想，他认为那是一连串“如果……那么……”的链条，链条越长，发生的概率越小。\n\n记者接着戳到Anthropic的矛盾：一边警告危险，一边参与竞赛，是不是要等别人都放慢了才肯放慢？Clark说“两件事我们都在做”：公司主动请第三方评估机构进驻，“没人逼我们”，公司最近还把大约100名最顶尖的技术人员从能力研发调去做安全和安保。Clark没有说什么时候调的，也没有说是从哪些团队调的。\n\n说到开源权重模型，他承认将来可能出现“开源模型不被允许和闭源模型一样聪明”的局面，那会是“极其艰难的政治讨论”。他也承认Anthropic做闭源模型，“不是谈这个话题的最佳人选”，并否认公司在游说反对开源。",
+  "reply": 3,
+  "like": 32,
+  "rt": 4,
+  "view": 10986,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133082695345549312/vid/avc1/1920x1080/5yW4kbVp4KT6Lkpg.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2133083129544060987",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133052634529681629",
   "time": "Wed Dec 16 04:12:32 +0000 2026",
   "user": "fxtrader",
@@ -8121,40 +8158,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122218105841815844",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122209555753095210",
-  "time": "Mon Nov 16 06:06:01 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "尽管近期经历风波，特朗普仍将把英伟达列为“国家冠军”企业，准备向全球推销美国AI。\n\n名单企业可享受多项利好，包括芯片出口许可审批流程的加速、海外业务的政府支持，以及获取联邦融资的渠道。\n\n计划始于一年前，但没有后续，预计本周公布。英伟达、亚马逊、微软、OpenAI和Anthropic等公司在列。",
-  "reply": 3,
-  "like": 5,
-  "rt": 0,
-  "view": 3416,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXOZAceaoAAW0Jf.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122209555753095210",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122187830525088045",
-  "time": "Mon Nov 16 04:39:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普11月访华行程公开：\n11月18日（周三）\n抵达深圳\n\n11月19日（周四）\n9:45 在深圳国际交流中心参加APEC领导人全体会议\n\n12:45 在麒麟山庄与习近平双边会晤\n\n14:30 在麒麟山庄参加与习近平和普京的三方会议\n\n会议结束后离开深圳，返回白宫\n\n来源：\nhttps://x.com/WHPressPool/status/2122183668739317957",
-  "reply": 5,
-  "like": 12,
-  "rt": 0,
-  "view": 5992,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXOFn0pbAAAytHq.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122187830525088045",
   "src": "fxtwitter-v2"
  }
 ]
