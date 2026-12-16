@@ -1,5 +1,22 @@
 [
  {
+  "id": "2132994396564173250",
+  "time": "Wed Dec 16 00:21:07 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "OpenAI 私下敦促国会审查向中国人工智能公司出售美国数据的行为\nMercor 和 SurgeAI 都向 Business Insider 表示，他们正在逐步停止向中国公司出售数据。\n众议院外交事务委员会民主党首席议员格雷戈里·米克斯的代表证实，米克斯收到了 OpenAI 就此问题发来的一封信。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 408,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZnq5gwa0AAZNew.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2132994396564173250",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132812184384413802",
   "time": "Tue Dec 15 12:17:05 +0000 2026",
   "user": "dmjk001",
@@ -8216,23 +8233,6 @@
    "https://pbs.twimg.com/media/HWLAXdbaYAE-ewc.png?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2117466311911714906",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117446624805077263",
-  "time": "Tue Nov 03 02:39:50 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "The Information：走私者如何将昂贵的内存芯片从韩国运往中国\n走私者利用美国出口漏洞，将 HBM 与廉价处理器封装后运往中国。\n由于美国制裁禁止直接供应，华为的先进 AI 芯片需要走私的 HBM。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 573,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWKuejwaoAAv2_T.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117446624805077263",
   "src": "fxtwitter-v2"
  }
 ]

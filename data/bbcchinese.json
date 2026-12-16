@@ -1,5 +1,20 @@
 [
  {
+  "id": "2132994416948179328",
+  "time": "Wed Dec 16 00:21:12 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英伟达行政总裁卷入丑闻，竞争对手晶片制造商能否趁机蚕食其市场份额？ https://bbc.in/4BBR5ds",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1061,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2132994416948179328",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132838117832884686",
   "time": "Tue Dec 15 14:00:08 +0000 2026",
   "user": "bbcchinese",
@@ -7936,21 +7951,6 @@
    "https://video.twimg.com/ext_tw_video/2116766620152471552/pu/vid/avc1/720x1280/1M9Tfn0Yhe77VRUq.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2116766696455229594",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116749493991338198",
-  "time": "Sun Nov 01 04:29:41 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "由美国第一夫人梅拉尼娅·特朗普斡旋达成的人道停火在乌克兰赫尔松地区生效，令当地四年来首次出现数天和平时段，并让奥列什基居民得以撤离。 https://bbc.in/4jRcutx",
-  "reply": 0,
-  "like": 4,
-  "rt": 0,
-  "view": 3273,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2116749493991338198",
   "src": "fxtwitter-v2"
  }
 ]
