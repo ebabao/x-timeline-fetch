@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133004388062920942",
+  "time": "Wed Dec 16 01:00:50 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner https://www.reuters.com/world/china/us-trade-chief-eyes-short-term-china-truce-extension-ahead-trump-xi-dinner-2026-12-15/?taid=6b21e2c25109c20001adc591&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 293,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133004388062920942",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2132853371845427476",
   "time": "Tue Dec 15 15:00:45 +0000 2026",
   "user": "ReutersChina",
@@ -7473,20 +7488,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/ReutersChina/status/1314199387963236352",
-  "src": "guest-gql"
- },
- {
-  "id": "1314198666807144449",
-  "time": "Thu Oct 08 13:39:13 +0000 2020",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "UK parliament committee says Huawei colludes with the Chinese state https://t.co/5yPuuX0Ujb",
-  "reply": 36,
-  "like": 786,
-  "rt": 707,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/ReutersChina/status/1314198666807144449",
   "src": "guest-gql"
  }
 ]
