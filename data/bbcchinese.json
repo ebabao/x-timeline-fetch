@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133124981848711658",
+  "time": "Wed Dec 16 09:00:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "法国史上最大规模性侵审判案的核心人物吉赛儿·佩利科特（Gisèle Pelicot）与英国性侵案幸存者乔安妮（Joanne Young）会面。两人的遭遇有许多相似之处。\n\n乔安妮多年来遭丈夫下药强暴，丈夫还让他在网路上结识的其他男子对她实施性侵。这起案件成为英国备受瞩目的性犯罪案件之一，乔安妮也与佩利科特一样，选择放弃匿名权利，公开自己的身分。\n\n两人均警告，她们所经历的事情“可能发生在我们任何一个人身上”。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": null,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133109586421014528/vid/avc1/608x1080/vHMS_XSTirBoLzkh.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133124981848711658",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133109906395849164",
   "time": "Wed Dec 16 08:00:07 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7949,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117134888931410370",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117119535937413415",
-  "time": "Mon Nov 02 05:00:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "根据11月生效的规定，爱彼迎（Airbnb）房东不得再要求房客清洗餐具或倒垃圾。https://bbc.in/4AbZpQt",
-  "reply": 2,
-  "like": 0,
-  "rt": 1,
-  "view": 1388,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117119535937413415",
   "src": "fxtwitter-v2"
  }
 ]
