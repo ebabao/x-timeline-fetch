@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133578103666491668",
+  "time": "Thu Dec 17 15:00:34 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The United States will not sell China artificial intelligence chips more advanced than Nvidia's H200, US Treasury Secretary Scott Bessent said on Wednesday. https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/?taid=6b23f9122c0d1900013d7e15&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 392,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133578103666491668",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133563036614938658",
   "time": "Thu Dec 17 14:00:42 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2116349509961695592",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116319297995669682",
-  "time": "Sat Oct 31 00:00:14 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "The United States plans to soon ban Chinese telecom firms from direct access to US phone numbers on national security grounds — a measure designed to prevent scam-related robocalls. https://www.reuters.com/world/asia-pacific/us-plans-ban-chinese-telecom-firms-direct-access-us-phone-numbers-2026-10-30/?taid=6ae52f8e08444f00015cadf9&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 3,
-  "rt": 1,
-  "view": 1824,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2116319297995669682",
   "src": "fxtwitter-v2"
  }
 ]
