@@ -1,5 +1,35 @@
 [
  {
+  "id": "2133427063419715810",
+  "time": "Thu Dec 17 05:00:23 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "In the wake of US concerns about chipmaker Nvidia and new restrictions on China's access to AI chips that followed, Chinese companies have been seeking avenues — legal or illegal — to obtain the computing power they need for their AI models. https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/?taid=6b236c6737a46f0001488415&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 541,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133427063419715810",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133419476221587691",
+  "time": "Thu Dec 17 04:30:14 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "A change was made to the threshold where minority ownership by Chinese investors would trigger the law's requirements, clearing its passage. https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/?taid=6b23655681d5d1000135dcaf&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 852,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133419476221587691",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133411911525875903",
   "time": "Thu Dec 17 04:00:11 +0000 2026",
   "user": "ReutersChina",
@@ -7467,36 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2116062687008354411",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116047588201840907",
-  "time": "Fri Oct 30 06:00:33 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "A look at the day ahead in European and global markets from Rocky Swift https://www.reuters.com/markets/europe/global-markets-view-europe-2026-10-30/?taid=6ae43281f24b6b00016d0c48&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 2,
-  "rt": 1,
-  "view": 1953,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2116047588201840907",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116017406891950407",
-  "time": "Fri Oct 30 04:00:38 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "The United States plans to soon ban Chinese telecom firms from direct access to US phone numbers on national security grounds — a measure designed to prevent scam-related robocalls. https://www.reuters.com/world/asia-pacific/us-plans-ban-chinese-telecom-firms-direct-access-us-phone-numbers-2026-10-30/?taid=6ae41666f24b6b00016d0ba2&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 7,
-  "rt": 3,
-  "view": 2964,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2116017406891950407",
   "src": "fxtwitter-v2"
  }
 ]

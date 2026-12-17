@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133418685696286882",
+  "time": "Thu Dec 17 04:27:06 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "SpaceX宣布豁免锁定限制，允许马斯克将A类股捐赠至“特朗普账户”。马斯克已承诺，针对在2028年12月31日（含）之前完成申领的每一个符合条件的账户，将为其提供一股股份。",
+  "reply": 1,
+  "like": 6,
+  "rt": 1,
+  "view": 5676,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2133418685696286882",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133393998903640499",
   "time": "Thu Dec 17 02:49:00 +0000 2026",
   "user": "fxtrader",
@@ -8145,21 +8160,6 @@
    "https://pbs.twimg.com/media/HXSq56IaAAAqrwy.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2122509493619814782",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122501720626593893",
-  "time": "Tue Nov 17 01:26:59 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "根据法规原文，主要有三项变化。\n一是制远程算力访问。对向中国等受限制目的地总部企业提供大规模先进计算能力的海外数据中心，新增出口许可要求\n\n二是五国芯片出口许可。向巴西、新加坡、印尼、马来西亚、泰国出口、再出口或境内转移特定先进半导体，原则上需要许可。\n\n三是加强客户审查。数据中心、海外晶圆厂和芯片出口商必须核查客户的直接及间接所有权、控制关系。",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 1242,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122501720626593893",
   "src": "fxtwitter-v2"
  }
 ]
