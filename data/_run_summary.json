@@ -1,28 +1,28 @@
 {
- "ran_at": "2026-12-17T01:25:38Z",
+ "ran_at": "2026-12-17T01:55:52Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 4,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 498,
-   "cn_new": 4
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 439,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 850,
    "cn": 847,
@@ -48,8 +48,8 @@
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 1,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -57,11 +57,11 @@
   {
    "handle": "nytchinese",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 314,
-   "cn": 314,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 315,
+   "cn": 315,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
@@ -85,10 +85,10 @@
    "handle": "artinmemes",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 104,
-   "cn": 104,
-   "cn_new": 0
+   "new": 1,
+   "total": 105,
+   "cn": 105,
+   "cn_new": 1
   },
   {
    "handle": "TJ_Research",
@@ -103,10 +103,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 221,
    "cn": 217,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
@@ -175,10 +175,10 @@
    "handle": "Balder13946731",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 371,
    "cn": 362,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "peng_hellen",
@@ -211,10 +211,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 250,
-   "cn": 236,
-   "cn_new": 0
+   "new": 1,
+   "total": 251,
+   "cn": 237,
+   "cn_new": 1
   },
   {
    "handle": "LucyBuilding",
@@ -283,10 +283,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 247,
-   "cn": 226,
-   "cn_new": 0
+   "new": 1,
+   "total": 248,
+   "cn": 227,
+   "cn_new": 1
   },
   {
    "handle": "xingpt",
