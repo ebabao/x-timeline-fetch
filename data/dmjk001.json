@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133499534517125375",
+  "time": "Thu Dec 17 09:48:22 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "路透：贝森特周三表示，美国不会向中国出售比英伟达H200 更先进的人工智能芯片。\n但他补充说，随着英伟达和超威半导体推出更新一代的处理器，这一上限预计将会提高。\n他补充说，特朗普在 H200 芯片上划定了“非常强硬的界限”，而性能较弱的芯片则“远远落后”。\n贝森特表示，美国可以通过向中国出售较低端的芯片，并将利润再投资于开发更先进的处理器，从而保持其技术领先地位。",
+  "reply": 0,
+  "like": 6,
+  "rt": 2,
+  "view": 2563,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZu2TYHaYAAyp8C.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2133499534517125375",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133365609606082637",
   "time": "Thu Dec 17 00:56:12 +0000 2026",
   "user": "dmjk001",
@@ -8214,23 +8231,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/dmjk001/status/2117619575181435039",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117595168715198775",
-  "time": "Tue Nov 03 12:30:05 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "转，靠谱性未知，市场传闻，谨慎参考",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 412,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWM1lBabkAAxLYa.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117595168715198775",
   "src": "fxtwitter-v2"
  }
 ]
