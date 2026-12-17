@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133479452881695141",
+  "time": "Thu Dec 17 08:28:34 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "路透：特朗普接受社采访时表示，“实际上，我们（与习近平的晚宴）很少谈到台湾问题。”\n\n5月北京会晤后，特朗普曾暗示自己很快会和赖清德通话，至今仍未实现。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 3486,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZuiu9DbkAAbaK_.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2133479452881695141",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133472062442557447",
   "time": "Thu Dec 17 07:59:12 +0000 2026",
   "user": "fxtrader",
@@ -8137,26 +8154,6 @@
    "https://pbs.twimg.com/media/HXTIuejb0AArj8c.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2122542057504035110",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122541182958071892",
-  "time": "Tue Nov 17 04:03:47 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "习近平今日在深圳与加拿大总理卡尼会晤，双方已同意在农业和钢铁出口方面进一步降低关税。中国将进一步对价值4亿加元的加拿大农产品出口提供关税减免（包括冷冻猪肉切片，以及虾、龙虾、比目鱼等海鲜产品）。\n\n加拿大将扩大对中国部分钢铁和铝产品的关税豁免范围。\n\n双方同意至少持续到2028年底。",
-  "reply": 4,
-  "like": 15,
-  "rt": 0,
-  "view": 5371,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXTHE6ybkAA-cvL.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXTHH0XbgAA60GZ.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXTHSa8aIAAaqnj.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXTHVp2bMAAJcme.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122541182958071892",
   "src": "fxtwitter-v2"
  }
 ]
