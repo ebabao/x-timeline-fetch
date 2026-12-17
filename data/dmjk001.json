@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133581100584943947",
+  "time": "Thu Dec 17 15:12:29 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "起诉的是 Alice Huang，不是黄仁勋，翻译出差错了\n之前发的有误，已更正",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1573,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZwAibFagAAbcJa.png?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2133581100584943947",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133580104475562443",
   "time": "Thu Dec 17 15:08:31 +0000 2026",
   "user": "dmjk001",
@@ -8218,23 +8235,6 @@
    "https://pbs.twimg.com/media/HWQUNApaMAA2wiT.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2117840051421986872",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117821307702399195",
-  "time": "Wed Nov 04 03:28:41 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博: 英伟达中国客户将获得所订购 700 亿美元 RTX 芯片中的 1%\n中国人工智能开发商预计，未来几个月内，他们只能收到所订购的英伟达（Nvidia Corp.）先进芯片中的一小部分，原因是这家美国公司正艰难提升产能，以满足飙升的需求。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 167,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWQDIkCbkAANqG3.png?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2117821307702399195",
   "src": "fxtwitter-v2"
  }
 ]

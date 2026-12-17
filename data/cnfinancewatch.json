@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133588264409825382",
+  "time": "Thu Dec 17 15:40:57 +0000 2026",
+  "user": "cnfinancewatch",
+  "name": "华尔街观察 Xtrader",
+  "text": "谢谢@MontereyAq 这简直他妈的太疯狂了。英伟达 CEO 黄仁勋刚刚上了 All-In 播客，把封闭式 AI 实验室比作瓶装水，同时抛出了一个惊人的数据，揭示了 4000 亿美元的风投资金究竟流向了哪里：\n\n“我看待封闭模型的方式，有点像瓶装水。各位，水是免费的。我不想戳破大家的幻想，但水确实是免费的\n\n看看事实。过去 6 个月，4000 亿美元的风险投资流向了原生 AI 公司。其中 80% 使用开放模型”\n\n在不到 2 分钟的时间里，英伟达 CEO 解释了为什么增长最快的 AI 公司中有 80% 拒绝把自己锁在封闭 API 里\n\n封闭 API → 瓶装水定价 → 4000 亿美元的 AI 浪潮 → 80% 选择开放模型 → 掌控你的技术栈\n\n封闭实验室想让你永远按瓶装水的利润率付费。每五家获得融资的 AI 公司中，就有四家已经在基于开放权重模型进行开发\n\n以下是你现在就能免费搭建并运行自己的开源 AI 智能体技术栈所需的一切：\n\nHugging Face（直接下载开放权重模型）\nhttp://huggingface.co/models\n\nOllama（一条命令在本地运行开源模型）\nhttp://ollama.com\n\nvLLM（面向开放模型的高速推理引擎）\nhttp://github.com/vllm-project/v…\n\nllama.cpp（在你自己的硬件上快速进行本地大语言模型推理）\nhttp://github.com/ggml-org/llama…\n\nSGLang（面向开放权重智能体的高吞吐量服务框架）\nhttp://github.com/sgl-project/sg…\n\nUnsloth（微调开放模型，速度提升 2 倍，显存占用减少 80%）\nhttp://github.com/unslothai/unsl…\n\nOpenClaw（拥有 39.6 万颗星的开源个人 AI 智能体操作系统）\nhttp://github.com/openclaw/openc…\n\nOpenCode（可运行任何开放模型的开源编程智能体）\nhttp://opencode.ai\n\nOpenHands（开源编程智能体平台）\nhttp://github.com/OpenHands/open…\n\nMCP（将开放模型连接到你的工具的开放协议）\nhttp://modelcontextprotocol.io\n\n即用型 MCP 服务器\nhttp://github.com/modelcontextpr…\n\nE2B（面向自主开源智能体的云端沙箱）\nhttp://github.com/e2b-dev/e2b\n\n这些全部免费\n\n4000 亿美元的 AI 浪潮中，有 80% 都在使用这些链接中的开放模型，别再为封闭 API 支付瓶装水般的价格了\n\n想看看一个人如何将开放模型、工具和智能体串联成一套完整的运行框架，请阅读下面的指南 ↓",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 647,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/cnfinancewatch/status/2133588264409825382",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133577744382648761",
   "time": "Thu Dec 17 14:59:08 +0000 2026",
   "user": "cnfinancewatch",
@@ -7669,21 +7684,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/cnfinancewatch/status/2128743151464779943",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2128741039750136158",
-  "time": "Fri Dec 04 06:39:48 +0000 2026",
-  "user": "cnfinancewatch",
-  "name": "华尔街观察 Xtrader",
-  "text": "推特上，我从来不怼人\n\n还是不要互相怼。要互相听意见。反面意见最值得听。我就想听反向的意见。金融投资，最怕就是“脑锚定”，觉得自己对就容易进入信息茧房，听不到听不见不想听反对意见。这里是观察人气情绪和得到反对意见的地方。不是大家互相吹捧，互相趋同的地方，趋同就该小心了。",
-  "reply": 1,
-  "like": 6,
-  "rt": 0,
-  "view": 1987,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/cnfinancewatch/status/2128741039750136158",
   "src": "fxtwitter-v2"
  }
 ]
