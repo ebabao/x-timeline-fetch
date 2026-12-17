@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133699023034786065",
+  "time": "Thu Dec 17 23:01:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "公共广播机构透过电视、广播及数位平台，制作新闻、教育及娱乐节目。BBC Verify深入研究了其他国家如何为公共广播服务筹措经费。 https://bbc.in/4tZhvmA",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1017,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133699023034786065",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133549044416803204",
   "time": "Thu Dec 17 13:05:06 +0000 2026",
   "user": "bbcchinese",
@@ -7936,21 +7951,6 @@
    "https://video.twimg.com/amplify_video/2117549611200176128/vid/avc1/720x1280/OLGZP2cxJKAxzzeM.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117572495670644966",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117558165562708086",
-  "time": "Tue Nov 03 10:03:03 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "香港传媒报导，前壹传媒行政总裁、《苹果日报》前社长张剑虹，已提早获释。他参加惩教署举办的深圳参观活动，并接受中国官媒访问表示对自己的罪行“好懊悔”，现在对中国人身分“十分骄傲”。https://bbc.in/47RIerh",
-  "reply": 1,
-  "like": 2,
-  "rt": 0,
-  "view": 2570,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117558165562708086",
   "src": "fxtwitter-v2"
  }
 ]
