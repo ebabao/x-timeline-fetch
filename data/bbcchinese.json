@@ -1,5 +1,37 @@
 [
  {
+  "id": "2133486908676386879",
+  "time": "Thu Dec 17 08:58:11 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "非洲各地涌现数十家中国企业，聘请当地年轻人替中国客户玩电子游戏，代做那些枯燥和重复、玩家懒得亲自完成的任务。\n\n对非洲年轻人来说，在青年失业问题普遍的情况下，这份工作提供了一个赚取收入的机会。但我们亦发现，有关中国老板辱骂、羞辱非洲员工的影片，正被用来向中国观众宣传这些企业。",
+  "reply": 6,
+  "like": 8,
+  "rt": 1,
+  "view": 4383,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133419830158168064/vid/avc1/1080x1920/CA1xbTJ_nnorVwu5.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133486908676386879",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133486129382834460",
+  "time": "Thu Dec 17 08:55:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在上周一场美国国会机密听证会中，辉达黄仁勋坦承，发生婚外性关系的数量超出先前说法，涉及多国女性，包含一名台湾女性。该公司与晶片出口监管问题也再度受质疑。https://bbc.in/4ln6s4F",
+  "reply": 4,
+  "like": 2,
+  "rt": 0,
+  "view": 4077,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133486129382834460",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133477976109109284",
   "time": "Thu Dec 17 08:22:42 +0000 2026",
   "user": "bbcchinese",
@@ -7919,36 +7951,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117496516239593691",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117481929058484326",
-  "time": "Tue Nov 03 05:00:07 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "朝鲜（北韩）否认有关其策划加密货币交易所币安（Binance）遭创纪录63亿美元（420亿元人民币；2060亿元新台币）黑客攻击的指控，称有关指责是“荒唐无稽的谣言”。https://bbc.in/4z1FUJl",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 329,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117481929058484326",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117466868327891185",
-  "time": "Tue Nov 03 04:00:16 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "人们对这类魔法的兴趣似乎正与日俱增。网上零售平台 Etsy 表示，今年有关天气咒语和女巫（weather spells and witches）的搜寻量显著上升。https://bbc.in/4BHozYB",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1221,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117466868327891185",
   "src": "fxtwitter-v2"
  }
 ]
