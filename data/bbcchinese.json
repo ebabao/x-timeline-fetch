@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133549044416803204",
+  "time": "Thu Dec 17 13:05:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "Meta与美国多数州达成180亿美元天价和解后，针对青少年用户推出许多新设定，包括“停止滑动”提醒与家长掌控动态顺序，并呼吁其他社交平台跟进。https://bbc.in/3WAtNWj",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 3452,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133549044416803204",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133532930056045003",
   "time": "Thu Dec 17 12:01:04 +0000 2026",
   "user": "bbcchinese",
@@ -7936,21 +7951,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117558165562708086",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117543574472470970",
-  "time": "Tue Nov 03 09:05:04 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "据追踪竞选资金的独立组织“公开秘密”（Open Secrets）称，美国中期选举活动将成为有史以来最昂贵的一次，总成本预计将达到近 120 亿美元（90 亿英镑）。https://bbc.in/4zkAOJ3",
-  "reply": 2,
-  "like": 1,
-  "rt": 1,
-  "view": 3098,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117543574472470970",
   "src": "fxtwitter-v2"
  }
 ]
