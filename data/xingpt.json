@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133401442564071556",
+  "time": "Thu Dec 17 03:18:35 +0000 2026",
+  "user": "bc1beat",
+  "name": "vicky",
+  "text": "Can Tether Keep the USDT Peg If Bitcoin Keeps Falling? 💀💀💀\n\nBitcoin has dipped below $44,000 several times this month, falling as low as about $40,800. Each time, it has climbed back.\n\nWhat happens to USDT if one day it doesn't?\n\nStart with the cushion\n\nThe cushion is how much Tether's assets exceed what it owes USDT holders. On September 30, it was $7.95B.\n\nI estimate it's now about $1.8B, with a range of $1.1B to $3.0B. That counts losses on Bitcoin, gold and stocks since then, plus this quarter's income, and assumes Tether's holdings haven't changed.\n\nWhat's left if Bitcoin falls further\n\nWith everything else unchanged:\n\n• $40,000: about $1.3B\n• $35,000: about $0.8B\n• $30,000: about $0.3B\n• $27,000: about zero\n\nIf gold and stocks fall too, it runs out sooner.\n\nDoes zero break the peg?\n\nNot by itself. The peg depends on Tether paying redemptions. On September 30, it had about $140B in Treasuries, repo and cash against $183B of USDT.\n\nDecember 5 was a real test. Bitcoin hit its low, and USDT briefly touched $0.99 on Kraken, then recovered. USDT supply has shrunk by about $12B since September 30, and it still trades around $0.999.\n\nThe bigger risk is confidence. With no cushion, holders have a reason to redeem first. Treasuries can cover a lot of that. Loans and other investments are harder to sell quickly.\n\nWhat did Tether pay for its Bitcoin?\n\nIt doesn't say. I priced the transfers into its reserve wallet at quarterly averages and got about $52,000 a coin, with a range of $44,000 to $55,000.\n\nSo the position is probably underwater. But the peg depends on what the reserves are worth today, not what Tether paid.\n\nMy view\n\nUSDT can likely hold its peg with Bitcoin in the $30,000s. Below $30,000, the cushion is nearly gone, and confidence matters more than the math.\n\nI think tether will never release next reserve report will show how close these estimates are.\n\nDisclosure: I used to lead data science at Circle, which issues USDC, a competitor to USDT. [I own CRCL stock.] These are my own estimates, not financial advice.",
+  "reply": 1,
+  "like": 5,
+  "rt": 1,
+  "view": 281,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/bc1beat/status/2133401442564071556",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133243765251022875",
   "time": "Wed Dec 16 16:52:02 +0000 2026",
   "user": "xingpt",
