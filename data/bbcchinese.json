@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133517569587810338",
+  "time": "Thu Dec 17 11:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "98岁的比尔·科伯（Bill Kober）正式获得金氏世界纪录认证，成为连续完成25下伏地挺身的最年长者。\n\n居住在英国萨福克郡的科伯，每天早晚各做20下伏地挺身。他的日常锻炼影片在社群媒体上爆红，累积数百万次观看。\n\n科伯于今年11月挑战这项纪录，近日正式获得金氏世界纪录认证，让他的名字写入纪录史册。",
+  "reply": 2,
+  "like": 4,
+  "rt": 0,
+  "view": 1459,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133487756026478592/vid/avc1/608x1080/chKWaPXQ40q5uHj6.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133517569587810338",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133501475598815336",
   "time": "Thu Dec 17 09:56:04 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7951,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117528226817790268",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117513206042444053",
-  "time": "Tue Nov 03 07:04:24 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "日本这些夹娃娃机抓上来的东西，可能和你想象的不一样。\n\n没有毛绒玩具🧸，只有各种生活必需品🛒 从鸡蛋、米、洗衣液到卫生纸，应有尽有。许多顾客已经把这里当成购买日用品的商场。",
-  "reply": 2,
-  "like": 2,
-  "rt": 2,
-  "view": 1821,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117512645914030080/vid/avc1/1080x1920/UltO1OWAWGkDWnEM.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2117513206042444053",
   "src": "fxtwitter-v2"
  }
 ]
