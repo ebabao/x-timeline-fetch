@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133361389200671127",
+  "time": "Thu Dec 17 00:39:25 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美中元首在G20峰会期间展现友好姿态，但并未实现重大突破。分析指出，双方结构性分歧难解，关系前景仍充满不确定性。https://bbc.in/4jPLpVJ",
+  "reply": 3,
+  "like": 0,
+  "rt": 0,
+  "view": 1776,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133361389200671127",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133170285700428283",
   "time": "Wed Dec 16 12:00:03 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7947,6 @@
    "https://video.twimg.com/ext_tw_video/2117245672529297409/pu/vid/avc1/608x1080/heqhpXy_bFguj_VC.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2117245753932276197",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117241423372181977",
-  "time": "Mon Nov 02 13:04:26 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "民调一直预测民主党将取得大胜，但由于选民最后一刻的决定以及抽样抽样问题，最终结果无法保证。https://bbc.in/4eHJEbs",
-  "reply": 4,
-  "like": 4,
-  "rt": 0,
-  "view": 4712,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117241423372181977",
   "src": "fxtwitter-v2"
  }
 ]
