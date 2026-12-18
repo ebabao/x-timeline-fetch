@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133875938911723578",
+  "time": "Fri Dec 18 10:44:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名15岁少女涉嫌在纽约地铁参与袭击中国移民梁杰财并致其身亡，早前遭到起诉。法官周四裁定，批准她有条件获释。\n\n这名少女被控企图袭击、恐吓及逃票等较轻罪名，而另外两名涉案男性青少年则仍被还押，面临谋杀罪指控。\n\n据美国媒体报导，布鲁克林家事法院法官裁定，该少女交由母亲监护，并须在家接受教育。此外，她也须接受非牟利组织Good Shepherd监督。如果组织发现她违反规定，便须向法院通报。",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 627,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133874906316328960/vid/avc1/1080x1920/TuC_N-SB5xKnVQRI.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133875938911723578",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133864854675239032",
   "time": "Fri Dec 18 10:00:01 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7949,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117888861736997086",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117872535295426827",
-  "time": "Wed Nov 04 06:52:15 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "选举日的大型民调显示，美国选民最不满的是经济状况，接近三分之二人认为特朗普的政策让美国经济状况恶化。https://bbc.in/4AatEHe",
-  "reply": 0,
-  "like": 14,
-  "rt": 1,
-  "view": 4823,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117872535295426827",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-18T10:18:02Z",
+ "ran_at": "2026-12-18T10:47:46Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -22,10 +22,10 @@
    "handle": "baoshu88",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 851,
    "cn": 848,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "fxtrader",
@@ -166,10 +166,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 264,
-   "cn": 231,
-   "cn_new": 0
+   "new": 1,
+   "total": 265,
+   "cn": 232,
+   "cn_new": 1
   },
   {
    "handle": "Balder13946731",
@@ -301,17 +301,17 @@
    "handle": "brantchinesefn",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 114,
    "cn": 113,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 291,
+   "new": 1,
+   "total": 292,
    "cn": 0,
    "cn_new": 0
   },
