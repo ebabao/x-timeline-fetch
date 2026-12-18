@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133895070935863413",
+  "time": "Fri Dec 18 12:00:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英国首相安迪·伯纳姆（Andy Burnham）公布了他的十年计划。他表示，这份计划将为一个“漂流太久”的国家确立清晰愿景。https://bbc.in/4u0Fge1",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 2308,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133895070935863413",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133875938911723578",
   "time": "Fri Dec 18 10:44:03 +0000 2026",
   "user": "bbcchinese",
@@ -7934,21 +7949,6 @@
    "https://video.twimg.com/amplify_video/2117902487214772224/vid/avc1/1080x1920/vNrv2NZsZJrRcx-0.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117902856682717597",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117888861736997086",
-  "time": "Wed Nov 04 07:57:07 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "这对美国民主党而言已经注定是一个历史性的夜晚。该党不仅赢得美国联邦众议院控制权，也正朝着翻转参议院迈进。https://bbc.in/4iVA7jr",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 1428,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117888861736997086",
   "src": "fxtwitter-v2"
  }
 ]
