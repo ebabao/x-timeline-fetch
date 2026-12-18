@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133781834798379203",
+  "time": "Fri Dec 18 04:30:07 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China's new Xiamen airport, which sits very close to the Taiwan-controlled Kinmen islands, will open on January 21. https://www.reuters.com/world/china/taiwans-kinmen-islands-cold-war-relic-frontline-with-china-2026-12-17/?taid=6b24b6cf2716c6000170e52f&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 2,
+  "view": 419,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133781834798379203",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133774387157377114",
   "time": "Fri Dec 18 04:00:32 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2116923396910920051",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116711909185503580",
-  "time": "Sun Nov 01 02:00:20 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "China's coast guard carried out what it described as routine law enforcement patrols in waters east of Taiwan island on Saturday, state broadcaster CCTV reported. https://www.reuters.com/world/china/chinas-coast-guard-conducts-patrols-east-taiwan-cctv-reports-2026-10-31/?taid=6ae69d341d3fbb00017036ab&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1962,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2116711909185503580",
   "src": "fxtwitter-v2"
  }
 ]
