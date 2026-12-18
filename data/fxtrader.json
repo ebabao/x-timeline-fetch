@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133877174646038601",
+  "time": "Fri Dec 18 10:48:58 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "多伦多大学公民实验室17日发布深度安全研究报告指出，商业间谍软件供应商Candiru针对安卓平台微信客户端开发了一套零点击远程代码执行（RCE）漏洞利用链。\n\n据悉，该漏洞利用链能够攻破中国广泛使用的微信应用程序的安卓版本，能在受害者毫无察觉、仅打开或将微信切换至前台的常规操作下，获取微信应用容器内的完整执行权限。\n\n微信安全团队今日回应称，团队于10月初收到Citizen Lab的漏洞报告，已快速完成全量修复，用户无需进行任何操作，请大家放心使用。",
+  "reply": 0,
+  "like": 5,
+  "rt": 0,
+  "view": 3060,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2133877174646038601",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133855197860679933",
   "time": "Fri Dec 18 09:21:38 +0000 2026",
   "user": "fxtrader",
@@ -8153,21 +8168,6 @@
    "https://video.twimg.com/amplify_video/2122755175446413312/vid/avc1/2160x2226/X7LVw7Kw9JQnOvtg.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2122756192791662752",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122728206386262101",
-  "time": "Tue Nov 17 16:26:57 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "希望老黄能回来！",
-  "reply": 4,
-  "like": 33,
-  "rt": 0,
-  "view": 4340,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122728206386262101",
   "src": "fxtwitter-v2"
  }
 ]
