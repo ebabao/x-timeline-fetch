@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133739616054497528",
+  "time": "Fri Dec 18 01:42:22 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国参众两院均以压倒性票数，推翻特朗普对《爱泼斯坦文件透明法案2》的否决，法案即可绕过总统反对，直接成为法律。对此结果，特朗普回应，“司法部必须推进除爱泼斯坦文件之外的其他事务。我没有什么可隐瞒的。”\n\n在众议院投票表决中，超过200名共和党议员支持推翻总统否决，无异于对特朗普的一记强力反击，因为在特朗普第二个总统任期的大部分时间里，他对共和党议员一直拥有影响力。\n\n从这个角度看，爱泼斯坦文件表决提供了一个值得关注的政治信号，即使在共和党仍掌握国会多数席位的最后阶段，特朗普也未能让党内议员在这一问题上统一立场。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 626,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZyO1p9bsAAmb_0.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2133739616054497528",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133722082408272351",
   "time": "Fri Dec 18 00:32:41 +0000 2026",
   "user": "fxtrader",
@@ -8135,21 +8152,6 @@
    "https://video.twimg.com/amplify_video/2122646569719590912/vid/avc1/1280x720/GRLCQ94Q9yT-4IKF.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2122655236477358176",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122653926592069673",
-  "time": "Tue Nov 17 11:31:47 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Anthropic：我们已获准在纳斯达克全球精选市场上市A类普通股，股票代码为“ANT”。",
-  "reply": 0,
-  "like": 5,
-  "rt": 1,
-  "view": 3930,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122653926592069673",
   "src": "fxtwitter-v2"
  }
 ]
