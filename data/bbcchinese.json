@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133766712180761086",
+  "time": "Fri Dec 18 03:30:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。https://bbc.in/4jY5cT8",
+  "reply": 1,
+  "like": 6,
+  "rt": 0,
+  "view": 2459,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133766712180761086",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133746781137539327",
   "time": "Fri Dec 18 02:10:50 +0000 2026",
   "user": "bbcchinese",
@@ -7930,23 +7945,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117775615109603741",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117604563670987183",
-  "time": "Tue Nov 03 13:07:25 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国中期选举到来，它将决定国会控制权归属，进而影响华盛顿未来两年的权力格局。\n\n那么，在今年的中期选举中，美国选民最关心哪些问题？",
-  "reply": 3,
-  "like": 2,
-  "rt": 1,
-  "view": 3357,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117603389446189056/vid/avc1/1080x1920/gnW7RYp-n5QdVECE.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2117604563670987183",
   "src": "fxtwitter-v2"
  }
 ]
