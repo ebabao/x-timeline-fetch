@@ -1,5 +1,37 @@
 [
  {
+  "id": "2133729794479276277",
+  "time": "Fri Dec 18 01:03:20 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "紅黑線的順序說反了，抱歉，應該看得懂吧",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 625,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/TheMarketMemo/status/2133729794479276277",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133726113142837747",
+  "time": "Fri Dec 18 00:48:42 +0000 2026",
+  "user": "TheMarketMemo",
+  "name": "LEI",
+  "text": "新手比例高達 53%，美股行情不容樂觀。",
+  "reply": 10,
+  "like": 32,
+  "rt": 0,
+  "view": 4050,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZyEZQVaoAAhacT.jpg?name=orig"
+  ],
+  "url": "https://x.com/TheMarketMemo/status/2133726113142837747",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133725284440699378",
   "time": "Fri Dec 18 00:45:25 +0000 2026",
   "user": "TheMarketMemo",
