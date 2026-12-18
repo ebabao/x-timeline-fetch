@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133914796575822333",
+  "time": "Fri Dec 18 13:18:28 +0000 2026",
+  "user": "artinmemes",
+  "name": "美股OK哥",
+  "text": "看了巴菲特曾经的左膀右臂Todd Comb这周采访，提到老巴之前和他一起选股时的标准，我刚用它筛了一遍：\n\n1. 市盈率（PE）15倍或以下\n2. 未来5年盈利年复合增长率（CAGR）至少达7%的概率超50%\n3. 5年后盈利高于当前水平的概率超95%\n\n怎么筛的呢，Finviz上完全可以实现，1没问题，2有分析师预测，3的话比较主观，我建议这么设置：\n\nIndex：S&P 500\nP/E（Fundamental里）：Low (<15)\nEPS Growth Next 5 years：Over 5%（会员才能写7，免费的可以选5）\nEPS Growth Past 5 years：Over 5%\n\n清单拉出来，排除周期股后：\n\nADBE Adobe（应用软件）  \nCRM Salesforce（企业云）  \nCTSH 高知特（IT咨询与服务）  \nDELL 戴尔（硬件）  \nDVA DaVita（肾脏透析医疗服务）  \nFSLR 第一太阳能（太阳能光伏面板）  \nGOOG 谷歌\nGOOGL 谷歌\nIT 高德纳（IT研究与咨询服务）  \nMU 美光（存储）  \nNEE NextEra（公用事业可再生能源）  \nNVDA 英伟达\nQCOM 高通  \nSMCI 超微电脑\nWDC 西部数据（存储）\n\n老巴选科技股慎重，但我们不需要，供大家参考",
+  "reply": 5,
+  "like": 2,
+  "rt": 0,
+  "view": 1344,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/artinmemes/status/2133914796575822333",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133913997519040949",
   "time": "Fri Dec 18 13:15:17 +0000 2026",
   "user": "artinmemes",
