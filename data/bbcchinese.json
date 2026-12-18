@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133746781137539327",
+  "time": "Fri Dec 18 02:10:50 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国的《三角洲行动》玩家付费聘请非洲年轻玩家，代替他们完成游戏中枯燥乏味的部分。https://bbc.in/4a8W1dO",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1030,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133746781137539327",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133714375856750646",
   "time": "Fri Dec 18 00:02:04 +0000 2026",
   "user": "bbcchinese",
@@ -7932,23 +7947,6 @@
    "https://video.twimg.com/amplify_video/2117603389446189056/vid/avc1/1080x1920/gnW7RYp-n5QdVECE.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117604563670987183",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117587125667520525",
-  "time": "Tue Nov 03 11:58:08 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国交通部表示，一架商务飞机周日在佛罗里达州坠毁，机上9人全数罹难。事故发生地距美国总统特朗普位于棕榈滩县富人区的度假村海湖庄园约14公里。\n\n这架飞机从德州奥斯汀起飞，原定飞往巴哈马。现场画面显示，飞机急速俯冲到一条道路旁，随即爆炸并产生巨大火球。",
-  "reply": 2,
-  "like": 1,
-  "rt": 0,
-  "view": 1855,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117586619821850624/vid/avc1/608x1080/Gh3T5CfKlJwb1Vz1.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2117587125667520525",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-18T01:47:45Z",
+ "ran_at": "2026-12-18T02:17:46Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -13,7 +13,7 @@
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -58,19 +58,19 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 321,
-   "cn": 321,
-   "cn_new": 0
+   "new": 1,
+   "total": 322,
+   "cn": 322,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -193,10 +193,10 @@
    "handle": "ArtofSpecuycky",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 64,
-   "cn": 62,
-   "cn_new": 0
+   "new": 1,
+   "total": 65,
+   "cn": 63,
+   "cn_new": 1
   },
   {
    "handle": "tig88411109",
@@ -211,10 +211,10 @@
    "handle": "darrencao2024",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 277,
    "cn": 263,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LucyBuilding",
@@ -229,10 +229,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 270,
-   "cn": 269,
-   "cn_new": 0
+   "new": 1,
+   "total": 271,
+   "cn": 270,
+   "cn_new": 1
   },
   {
    "handle": "yijiangren",
@@ -265,10 +265,10 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 169,
-   "cn": 152,
-   "cn_new": 0
+   "new": 1,
+   "total": 170,
+   "cn": 153,
+   "cn_new": 1
   },
   {
    "handle": "LeoYuen13",
