@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-18T22:47:38Z",
+ "ran_at": "2026-12-18T23:17:56Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -176,8 +176,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 2,
-   "total": 401,
-   "cn": 391,
+   "total": 403,
+   "cn": 393,
    "cn_new": 2
   },
   {
@@ -193,10 +193,10 @@
    "handle": "ArtofSpecuycky",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 69,
    "cn": 67,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tig88411109",
@@ -265,10 +265,10 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 176,
    "cn": 158,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "LeoYuen13",
