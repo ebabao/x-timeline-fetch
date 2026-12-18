@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134007871994319201",
+  "time": "Fri Dec 18 19:28:19 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "华裔厨师梁杰财的丧礼周五在纽约举行。包括纽约市长马姆达尼（Zohran Mamdani）和州长霍楚尔（Kathy Hochul）在内的各界人士，前往布鲁克林的万寿殡仪馆送别。\n\n梁杰财的表弟吴继明（音译）发表了最后的悼词，他一度哽咽。随后，梁杰财的灵柩被移往史泰登岛的一处公墓下葬。",
+  "reply": 2,
+  "like": 3,
+  "rt": 1,
+  "view": 1565,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2134007081917431808/vid/avc1/1080x1920/8Cf1QSReSXB4AgCB.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2134007871994319201",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133983024488550870",
   "time": "Fri Dec 18 17:49:35 +0000 2026",
   "user": "bbcchinese",
@@ -7934,21 +7951,6 @@
    "https://video.twimg.com/amplify_video/2117911048045174784/vid/avc1/608x1080/ftocx-G-LQrWTMl4.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117950003414978583",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117935651739914337",
-  "time": "Wed Nov 04 11:03:03 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "英王查尔斯三世在加勒比地区主持英联邦领导人峰会开幕时，形容跨大西洋奴隶贸易是“历史上可耻的一章”，令他感到“极为悲痛”。https://bbc.in/4iX1ARV",
-  "reply": 4,
-  "like": 33,
-  "rt": 2,
-  "view": 22307,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117935651739914337",
   "src": "fxtwitter-v2"
  }
 ]
