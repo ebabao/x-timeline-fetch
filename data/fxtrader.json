@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133842355233096167",
+  "time": "Fri Dec 18 08:30:37 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普好像混淆了AI模型和芯片，一直将Anthropic视为一家传统的芯片企业。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 2260,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2132727236533043200/vid/avc1/1920x1080/xWQfET6Mdt4p6Ab7.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2133842355233096167",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133828184575709539",
   "time": "Fri Dec 18 07:34:18 +0000 2026",
   "user": "fxtrader",
@@ -8146,21 +8163,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122723751725007348",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122721846730874994",
-  "time": "Tue Nov 17 16:01:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "黄仁勋在一份简短声明中表示。“如果董事会决定我的回归符合我们股东、员工、公司和美国的最佳利益，我将荣幸地回应这些呼声，重新担任CEO。”",
-  "reply": 3,
-  "like": 13,
-  "rt": 0,
-  "view": 3046,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122721846730874994",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133842248064213221",
+  "time": "Fri Dec 18 08:30:11 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "A look at the day ahead in European and global markets from Wayne Cole. https://www.reuters.com/world/china/global-markets-view-europe-2026-12-18/?taid=6b24ef13a19a8700018e779a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 355,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133842248064213221",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133834743288406108",
   "time": "Fri Dec 18 08:00:22 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2117096900750962824",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117089422768325108",
-  "time": "Mon Nov 02 03:00:26 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Chinese companies are pouring resources into developing the AI that could make machines useful across a wider range of jobs. https://www.reuters.com/world/china/chinas-robot-makers-have-mastered-moves-now-comes-race-brains-2026-11-01/?taid=6ae7fccaf24b6b00016d2e2c&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 523,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2117089422768325108",
   "src": "fxtwitter-v2"
  }
 ]

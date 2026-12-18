@@ -1,5 +1,22 @@
 [
  {
+  "id": "2133840862555873709",
+  "time": "Fri Dec 18 08:24:41 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国国会通过推翻总统特朗普对《爱泼斯坦档案透明法案II》的否决，法案正式成为法律。这意味着，特朗普政府将被要求公开更多与已被定罪的性犯罪者杰佛瑞·爱泼斯坦有关的档案。\n\n根据规定，要推翻总统否决，必须获得参众两院各自三分之二议员支持。然而，这次表决结果罕见地呈现压倒性共识，两院均以大比数通过决议：众议院以415票对5票推翻否决，参议院则以98票对1票通过。",
+  "reply": 1,
+  "like": 8,
+  "rt": 0,
+  "view": 3630,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133839192534974464/vid/avc1/1080x1920/iyyG4RvQLHeXOcrH.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2133840862555873709",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133818068929269772",
   "time": "Fri Dec 18 06:54:06 +0000 2026",
   "user": "bbcchinese",
@@ -7930,21 +7947,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117844310640976288",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117817745777565720",
-  "time": "Wed Nov 04 03:14:32 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在密歇根州，民意调查显示，民主党候选人阿卜杜勒·赛义德（Abdul El-Sayed）有望成为美国首位穆斯林参议员。https://bbc.in/4yX30Ri",
-  "reply": 1,
-  "like": 5,
-  "rt": 0,
-  "view": 4505,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117817745777565720",
   "src": "fxtwitter-v2"
  }
 ]
