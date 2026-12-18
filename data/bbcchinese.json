@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133714375856750646",
+  "time": "Fri Dec 18 00:02:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名记者就奥克兰市长韦恩·布朗（Wayne Brown）早前的中国之行向他提问，他向记者连番爆粗，并发出死亡威胁。 https://bbc.in/4gDLMBX",
+  "reply": 1,
+  "like": 2,
+  "rt": 1,
+  "view": 2192,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133714375856750646",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133699023034786065",
   "time": "Thu Dec 17 23:01:03 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7949,6 @@
    "https://video.twimg.com/amplify_video/2117586619821850624/vid/avc1/608x1080/Gh3T5CfKlJwb1Vz1.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117587125667520525",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117572495670644966",
-  "time": "Tue Nov 03 11:00:00 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "朝鲜（北韩）近期掀起一波烤肉餐厅开幕潮。自9月以来，官媒已报导全国至少十多家新餐厅开业，部分甚至拥有三层楼建筑、河畔露台座位及大理石烤盘餐桌，主打牛肉、猪肉和鸵鸟肉等料理。\n\n分析人士认为，这波烤肉餐厅热潮反映金正恩试图塑造经济改善、生活水准提升的形象。",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 2195,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117549611200176128/vid/avc1/720x1280/OLGZP2cxJKAxzzeM.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2117572495670644966",
   "src": "fxtwitter-v2"
  }
 ]
