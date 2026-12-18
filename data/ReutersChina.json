@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133774387157377114",
+  "time": "Fri Dec 18 04:00:32 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "US says China inaccurately quoted Trump on Taiwan https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/?taid=6b24afe03d4cf30001f9cc2f&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 472,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2133774387157377114",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133766721747947903",
   "time": "Fri Dec 18 03:30:04 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2116711909185503580",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2116704359677341981",
-  "time": "Sun Nov 01 01:30:20 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "China's Coast Guard is harassing shipping with its latest patrol off Taiwan's east coast and trying to exert a fictional jurisdiction, the Taiwanese Coast Guard said, adding it had sent its own ships to keep watch. https://www.reuters.com/world/china/taiwan-says-china-harassing-shipping-with-east-coast-patrol-2026-11-01/?taid=6ae6962c6d5fb200011132e5&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 1,
-  "like": 0,
-  "rt": 0,
-  "view": 2764,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2116704359677341981",
   "src": "fxtwitter-v2"
  }
 ]
