@@ -1,5 +1,20 @@
 [
  {
+  "id": "2133818068929269772",
+  "time": "Fri Dec 18 06:54:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国国会罕见跨党派反击，近乎一致推翻特朗普（川普）否决，强制公开更多爱泼斯坦档案。商务部长卢特尼克也遭两党严加质询，凸显总统权威受不小挑战。https://bbc.in/4u0Cw0d",
+  "reply": 0,
+  "like": 6,
+  "rt": 2,
+  "view": 3806,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2133818068929269772",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133766712180761086",
   "time": "Fri Dec 18 03:30:02 +0000 2026",
   "user": "bbcchinese",
@@ -7930,21 +7945,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2117817745777565720",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117775615109603741",
-  "time": "Wed Nov 04 00:27:07 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "深圳APEC前夕，中俄“无上限”合有任何挑战吗？北京对乌克兰停火兴趣如何？在APEC中美俄三方领袖会面能有所突破？ https://bbc.in/4yYsIoi",
-  "reply": 2,
-  "like": 0,
-  "rt": 0,
-  "view": 3997,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2117775615109603741",
   "src": "fxtwitter-v2"
  }
 ]
