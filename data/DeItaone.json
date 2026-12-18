@@ -1,5 +1,37 @@
 [
  {
+  "id": "2133719882172948850",
+  "time": "Fri Dec 18 00:23:57 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "",
+  "reply": 1,
+  "like": 106,
+  "rt": 11,
+  "view": 43338,
+  "lang": null,
+  "media": [
+   "https://pbs.twimg.com/media/HZx-7EwXQAAFgMw.jpg?name=orig"
+  ],
+  "url": "https://x.com/DeItaone/status/2133719882172948850",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2133719651989209160",
+  "time": "Fri Dec 18 00:23:02 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "https://x.com/i/article/2133719208957558784",
+  "reply": 6,
+  "like": 33,
+  "rt": 7,
+  "view": 50131,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2133719651989209160",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2133644117196648874",
   "time": "Thu Dec 17 19:22:53 +0000 2026",
   "user": "DeItaone",
