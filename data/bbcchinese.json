@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134166845632737304",
+  "time": "Sat Dec 19 06:00:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国佛罗里达州一对夫妇经营的居家托儿所发生致命意外，一名四个月大的女婴遭夫妇饲养的宠物浣熊攻击身亡，两人随后遭警方逮捕并起诉。\n\n托儿所经营者辛西娅·罗伊及罗伯特·罗伊均被控儿童加重过失杀人罪，属一级重罪，以及造成儿童严重身体伤害或毁容的疏忽照顾儿童罪。\n\n女婴的父母向美国媒体发表声明表示：“失去我们美丽的宝贝女儿艾德琳·艾希莉（Adeline Ashley），让我们心碎不已。”",
+  "reply": 1,
+  "like": 3,
+  "rt": 0,
+  "view": 2393,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2133939868837593088/vid/avc1/608x1080/fHYO3jwvv8eRyVyO.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2134166845632737304",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134125425811148800",
   "time": "Sat Dec 19 03:15:26 +0000 2026",
   "user": "bbcchinese",
@@ -7936,21 +7953,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118175241838923857",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118161399662719052",
-  "time": "Thu Nov 05 02:00:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "从选民的不满情绪，到总统本人支持度低迷，本文分析为何传统共和党票仓的美国选民转而支持民主党。https://bbc.in/480SD3T",
-  "reply": 7,
-  "like": 10,
-  "rt": 2,
-  "view": 18924,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118161399662719052",
   "src": "fxtwitter-v2"
  }
 ]
