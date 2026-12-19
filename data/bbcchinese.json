@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134076258120085936",
+  "time": "Sat Dec 19 00:00:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国人口普查局最新数据显示，白宫打压移民的12个月期间，美人口成长率创有纪录以来最低，出境人数首度超越入境。https://bbc.in/3XULRuE",
+  "reply": 2,
+  "like": 5,
+  "rt": 0,
+  "view": 2355,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134076258120085936",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134007871994319201",
   "time": "Fri Dec 18 19:28:19 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7949,6 @@
    "https://video.twimg.com/amplify_video/2117908151001600000/vid/avc1/608x1080/J8-vdl4gGE8yEQZ-.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2117965091337375820",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2117950003414978583",
-  "time": "Wed Nov 04 12:00:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "印度西部城市苏拉特上空笼罩着滚滚黑烟，当地最大垃圾掩埋场近日发生大火。根据当地媒体报导，这处垃圾场今年稍早已四度失火，这次已是今年第五次起火。\n\n目前，当局仍在调查这宗最新火警的起因。",
-  "reply": 9,
-  "like": 21,
-  "rt": 2,
-  "view": 16267,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2117911048045174784/vid/avc1/608x1080/ftocx-G-LQrWTMl4.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2117950003414978583",
   "src": "fxtwitter-v2"
  }
 ]
