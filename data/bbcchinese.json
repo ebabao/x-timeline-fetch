@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134232522536206610",
+  "time": "Sat Dec 19 10:21:00 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "“我们今天站在这里，不是因为仇恨，而是因为爱。”梁杰财的表弟说。\n\n在布鲁克林，数百人周五出席梁杰财的丧礼，送别上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/simp",
+  "reply": 3,
+  "like": 21,
+  "rt": 3,
+  "view": 4024,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134232522536206610",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134231034472321092",
   "time": "Sat Dec 19 10:15:05 +0000 2026",
   "user": "bbcchinese",
@@ -7938,21 +7953,6 @@
    "https://video.twimg.com/amplify_video/2118216670242299904/vid/avc1/720x1280/1jWzx18z83UTWGYg.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2118216958630117383",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118206688964592020",
-  "time": "Thu Nov 05 05:00:03 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "华府权力版图的改变，并不代表民主党能立刻完成立法愿望清单上的所有事项。民主党虽然控制国会，但共和党籍总统特朗普（Donald Trump）仍握有否决法案的权力。https://bbc.in/4yXa1RZ",
-  "reply": 3,
-  "like": 7,
-  "rt": 0,
-  "view": 13760,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118206688964592020",
   "src": "fxtwitter-v2"
  }
 ]
