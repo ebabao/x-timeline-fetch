@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134215943756628187",
+  "time": "Sat Dec 19 09:15:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "此前有报道称，事件可能与该片服装设计师近日的言论有关。这名设计师曾表示，男主角在片中穿着的一套服装，设计灵感来自流亡藏人领袖达赖喇嘛。\nhttps://bbc.in/4ACxlFn",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 330,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134215943756628187",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134166845632737304",
   "time": "Sat Dec 19 06:00:01 +0000 2026",
   "user": "bbcchinese",
@@ -7938,21 +7953,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118186015424700676",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118175241838923857",
-  "time": "Thu Nov 05 02:55:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "民主党在美国中期选举中取得胜利，将在特朗普总统余下的任期内掌控国会，标志着美国政治格局出现重大变化。从乌克兰和中东的冲突，到美国与中国的贸易关系，BBC记者分析这次选举结果对世界其他地区意味着什么。https://bbc.in/4znlZp2",
-  "reply": 9,
-  "like": 24,
-  "rt": 3,
-  "view": 18984,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118175241838923857",
   "src": "fxtwitter-v2"
  }
 ]
