@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134231034472321092",
+  "time": "Sat Dec 19 10:15:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "“我们今天站在这里，不是因为仇恨，而是因为爱。”梁杰财的表弟对出席追悼会的民众说。现场人士包括移民，以及许多从未见过梁杰财的人。\nhttps://bbc.in/4AYI66a",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 440,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134231034472321092",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134215943756628187",
   "time": "Sat Dec 19 09:15:07 +0000 2026",
   "user": "bbcchinese",
@@ -7938,21 +7953,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118206688964592020",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118186015424700676",
-  "time": "Thu Nov 05 03:37:54 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "香港民主派活动人士黄之锋被控告中国《香港国安法》下的“串谋勾结外国势力危害国家安全”罪，于高等法院被判囚10年。此前，他已在狱中近6年。https://bbc.in/4ilRkCC",
-  "reply": 99,
-  "like": 153,
-  "rt": 24,
-  "view": 50753,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118186015424700676",
   "src": "fxtwitter-v2"
  }
 ]
