@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134125425811148800",
+  "time": "Sat Dec 19 03:15:26 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "戴上假发，年轻人们涌入城市俱乐部，“杀马特”正在重新流行。这是20年前中国南方工厂青年在城市边缘创造出的文化，他们从农村进入城市，每天在流水线工作超12小时，用发型确认身份。一位曾经的“杀马特”成员说，流水线没有历史，“杀马特”才有历史。\n\n今天，年轻人们为何又重新成为“杀马特”？",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": null,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2134114011985707008/vid/avc1/1080x1920/Jb7_UUBSlYczv_r5.mp4?tag=16"
+  ],
+  "url": "https://x.com/bbcchinese/status/2134125425811148800",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134114189685748198",
   "time": "Sat Dec 19 02:30:47 +0000 2026",
   "user": "bbcchinese",
@@ -7934,21 +7951,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118161399662719052",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118144297723670993",
-  "time": "Thu Nov 05 00:52:08 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "这场胜利不仅改写德州数十年来的政治版图，也进一步巩固民主党对美国国会的控制。https://bbc.in/4BLaGbI",
-  "reply": 1,
-  "like": 9,
-  "rt": 1,
-  "view": 5606,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118144297723670993",
   "src": "fxtwitter-v2"
  }
 ]
