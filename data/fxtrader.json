@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134111556946505871",
+  "time": "Sat Dec 19 02:20:19 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Anthropic宣布，扩大Claude在AI研究领域的安全防护措施。从下一代Opus模型开始，Claude将禁止协助开展大语言模型（LLM）预训练相关研究，涉及训练数据、分词器、模型架构、优化器及规模扩展五大领域。\n\n此次限制不涉及针对非LLM模型的编程及机器学习工作。",
+  "reply": 2,
+  "like": 10,
+  "rt": 2,
+  "view": 3717,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZ3i6vIakAAYoWe.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2134111556946505871",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134108756367814662",
   "time": "Sat Dec 19 02:09:11 +0000 2026",
   "user": "fxtrader",
@@ -8145,23 +8162,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122877578134671511",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122874679312752690",
-  "time": "Wed Nov 18 02:08:59 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国国家情报总监解释近期信息系统故障频发原因：“就我们目前所能判断的，这不是网络攻击，也不是某个国家协调发动的行动。”\n\n“我认为这里正在发生的是，很多人正在给系统打补丁。他们知道这些是遗留系统，存在漏洞，已经过时，是时候对我们的数字基础设施进行全面升级了。” ",
-  "reply": 6,
-  "like": 5,
-  "rt": 0,
-  "view": 5819,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122799285624262656/vid/avc1/1280x720/UodhZVDT5U7UULYm.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2122874679312752690",
   "src": "fxtwitter-v2"
  }
 ]
