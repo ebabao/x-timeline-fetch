@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134499587628884103",
+  "time": "Sun Dec 20 04:02:13 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "从护照号码到医疗资讯，预订假期可能令我们的私密资料面临外泄风险。随着网络攻击日益频繁，专家解释如何降低风险。\nhttps://bbc.in/4ADA2Xw",
+  "reply": 1,
+  "like": 7,
+  "rt": 1,
+  "view": 2802,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134499587628884103",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134492649130176731",
   "time": "Sun Dec 20 03:34:39 +0000 2026",
   "user": "bbcchinese",
@@ -7936,21 +7951,6 @@
    "https://video.twimg.com/amplify_video/2118292765826338816/vid/avc1/1080x1920/U62hw_Eg2prr5LC6.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2118293481458483423",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118252005772714405",
-  "time": "Thu Nov 05 08:00:08 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "一些共和党人告诉BBC，特朗普只顾自己的政治遗产，漠视选民关注的问题，令共和党付出了代价。https://bbc.in/4BQ9Wm2",
-  "reply": 2,
-  "like": 2,
-  "rt": 0,
-  "view": 4527,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118252005772714405",
   "src": "fxtwitter-v2"
  }
 ]
