@@ -1,8 +1,12 @@
 {
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
  "ran_at": "2026-12-20T18:47:37Z",
 =======
  "ran_at": "2026-12-20T19:17:49Z",
+>>>>>>> Stashed changes
+=======
+ "ran_at": "2026-12-20T19:47:43Z",
 >>>>>>> Stashed changes
  "summary": [
   {
@@ -264,10 +268,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 314,
-   "cn": 298,
-   "cn_new": 0
+   "new": 1,
+   "total": 315,
+   "cn": 299,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
