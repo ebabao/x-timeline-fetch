@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "ran_at": "2026-12-20T22:17:39Z",
+=======
+ "ran_at": "2026-12-20T22:47:52Z",
+>>>>>>> Stashed changes
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -13,7 +17,11 @@
   {
    "handle": "dmjk001",
    "ok": false,
+<<<<<<< Updated upstream
    "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+=======
+   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
+>>>>>>> Stashed changes
    "new": 0,
    "total": 0,
    "cn": 0
