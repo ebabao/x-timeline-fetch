@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134641213500223531",
+  "time": "Sun Dec 20 13:24:59 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "这个太狠了，从Claude下一代Opus模型开始，将禁止有关大语言模型预训练的研究（预训练数据、分词器、模型架构、优化器、扩展规律等涵盖）Anthropic自家内部研究模型则不受这个限制。英伟达官方、老马，大佬们群起声讨。看下来反制措施最狠的应该是这个、GitHub上一个开发组织the-shop发布了 MITNC-1.0（全称 MIT + NO CLAUDE License），核心是其他开发的代码、文档，以及基于其作品的衍生项目、训练出的权重和数据集也必须继承排除条款，都不能再授权给 Anthropic，对openai、google、meta等其他家则不受限制。现在Github上有接近1000个代码库采用了这个许可证。",
+  "reply": 4,
+  "like": 14,
+  "rt": 0,
+  "view": 3927,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HZ_D19sacAAYabC.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2134641213500223531",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134539738778657203",
   "time": "Sun Dec 20 06:41:46 +0000 2026",
   "user": "qinbafrank",
