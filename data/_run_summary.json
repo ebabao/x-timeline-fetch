@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-20T07:47:43Z",
+ "ran_at": "2026-12-20T08:17:43Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -85,10 +85,10 @@
    "handle": "artinmemes",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 110,
    "cn": 110,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "TJ_Research",
@@ -346,10 +346,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 41,
-   "cn": 41,
-   "cn_new": 0
+   "new": 1,
+   "total": 42,
+   "cn": 42,
+   "cn_new": 1
   },
   {
    "handle": "investingcn",
