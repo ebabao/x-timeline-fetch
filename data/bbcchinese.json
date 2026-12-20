@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134568712627740754",
+  "time": "Sun Dec 20 08:36:54 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国商务部周五（12月18日）宣布，在其出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。\nhttps://bbc.in/4AGd3Ln",
+  "reply": 2,
+  "like": 5,
+  "rt": 0,
+  "view": 2084,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134568712627740754",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134532104130039967",
   "time": "Sun Dec 20 06:11:25 +0000 2026",
   "user": "bbcchinese",
@@ -7934,21 +7949,6 @@
    "https://video.twimg.com/amplify_video/2118308891637526528/vid/avc1/1080x1920/HgTsiPZrE16693Zr.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2118309754246398094",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118306836873179442",
-  "time": "Thu Nov 05 11:38:00 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "11月2日，中国央视节目《法律讲堂（文史版）》前主讲人程万军在台湾桃园机场转机时没有登上原定航班，转而向台湾当局寻求暂时人道保护。台湾移民署11月4日表示，他无法提出具体事证，也没有有效入境许可，因此将他送返前一航点泰国曼谷。https://www.bbc.com/zhongwen/articles/ck1l36yzrq75o/simp",
-  "reply": 4,
-  "like": 17,
-  "rt": 3,
-  "view": 6251,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118306836873179442",
   "src": "fxtwitter-v2"
  }
 ]
