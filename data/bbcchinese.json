@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134574473307213902",
+  "time": "Sun Dec 20 08:59:47 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "该计划称中国是日本“最大的战略挑战”，引发北京指责东京威胁区域和平。\nhttps://bbc.in/4AwM0Ss",
+  "reply": 5,
+  "like": 3,
+  "rt": 1,
+  "view": 3094,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134574473307213902",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134568712627740754",
   "time": "Sun Dec 20 08:36:54 +0000 2026",
   "user": "bbcchinese",
@@ -7932,23 +7947,6 @@
    "https://video.twimg.com/ext_tw_video/2118327742248706050/pu/vid/avc1/720x1280/wMlD-HRUi-M3e3yg.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2118327950172934207",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118309754246398094",
-  "time": "Thu Nov 05 11:49:36 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "穿上古装，亲自出演一场宫廷大戏。在中国“好莱坞”，游客不再只是旁观者，而是能过一把当主角的瘾。\n\n 以古装剧取景地闻名的横店影视城推出微短剧拍摄体验。游客花费近400元人民币，即可前往专业摄影棚，化身皇帝、嫔妃、王爷等角色，并获得属于自己的一集微短剧。\n\n这引发了一股社交媒体热潮，甚至还有外国游客慕名而来。该影视城表示，该服务推出两个多月来，已有超过2000人参与体验。",
-  "reply": 2,
-  "like": 7,
-  "rt": 1,
-  "view": 5404,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2118308891637526528/vid/avc1/1080x1920/HgTsiPZrE16693Zr.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118309754246398094",
   "src": "fxtwitter-v2"
  }
 ]
