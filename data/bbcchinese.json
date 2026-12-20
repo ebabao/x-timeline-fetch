@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134532104130039967",
+  "time": "Sun Dec 20 06:11:25 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "前总理内塔尼亚胡（Benjamin Netanyahu）呼吁示威后，数以千计民众走上特拉维夫（Tel Aviv）街头。\nhttps://bbc.in/4AYHDRx",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1051,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134532104130039967",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134499587628884103",
   "time": "Sun Dec 20 04:02:13 +0000 2026",
   "user": "bbcchinese",
@@ -7934,23 +7949,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118306836873179442",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118293481458483423",
-  "time": "Thu Nov 05 10:44:56 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "香港民主抗议活动的标志性人物黄之锋被法院以“串谋勾结外国势力”的国家安全罪名判处10年监禁。此前，他已身在狱中超过六年。\n\n10月份刚满30岁的黄之锋人生过半时间都在投身香港社运。在北京当局眼中，他长期被视为“反中乱港”分子，而他的支持者对判决结果表示难过，并认为是“冤狱”。",
-  "reply": 35,
-  "like": 112,
-  "rt": 19,
-  "view": 23041,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2118292765826338816/vid/avc1/1080x1920/U62hw_Eg2prr5LC6.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118293481458483423",
   "src": "fxtwitter-v2"
  }
 ]
