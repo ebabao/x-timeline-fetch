@@ -1,13 +1,5 @@
 {
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
- "ran_at": "2026-12-20T18:47:37Z",
-=======
- "ran_at": "2026-12-20T19:17:49Z",
->>>>>>> Stashed changes
-=======
- "ran_at": "2026-12-20T19:47:43Z",
->>>>>>> Stashed changes
+ "ran_at": "2026-12-20T20:17:41Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -21,11 +13,7 @@
   {
    "handle": "dmjk001",
    "ok": false,
-<<<<<<< Updated upstream
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
-=======
    "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
->>>>>>> Stashed changes
    "new": 0,
    "total": 0,
    "cn": 0
@@ -221,12 +209,11 @@
   },
   {
    "handle": "darrencao2024",
-   "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 301,
-   "cn": 285,
-   "cn_new": 1
+   "ok": false,
+   "src": "JSONDecodeError: Expecting property name enclosed in double quotes: line 9 column 1 (char 185)",
+   "new": 0,
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "LucyBuilding",
@@ -268,10 +255,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 315,
    "cn": 299,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
