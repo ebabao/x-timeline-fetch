@@ -1,5 +1,55 @@
 [
  {
+  "id": "2134931298552873264",
+  "time": "Mon Dec 21 08:37:41 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "一会儿就增加了300多个star",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 466,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2134931298552873264",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2134929477566427570",
+  "time": "Mon Dec 21 08:30:27 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "OPPO-Pad-Mini-macOS项目Github\nhttps://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 1112,
+  "lang": "it",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2134929477566427570",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2134927768932475087",
+  "time": "Mon Dec 21 08:23:39 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "中国团队将macOS刷入安卓平板，实现了Apple多年来不肯打造的终极形态\n今日一个项目在极客圈迅速刷屏，将OPPO Pad Mini平板，直接裸金属（不走传统虚拟化层）刷入原生macOS 27.3，不仅实现144Hz OLED、Metal显卡加速、AirDrop、手写笔、双摄全能用，连双槽OTA更新和无损双系统都做出来了。\n\n这个项目之所以引爆关注，是因为它既不是远程桌面/VNC，也不是虚拟机或模拟器，而是直接在高通ARM芯片上裸金属跑起了原生ARM64e架构的macOS 27.3，并且完成度高得不像常规“能亮屏就算成功”的玩具，实现了底层硬件全栈打通。\n\n“等级森严”的苹果多年以来都未曾运行macOS的平板，而这个项目还给macOS硬生生补出“类iPadOS”触控体验：2520×1680 OLED屏幕支持60/90/120/144Hz Retina HiDPI高刷、原彩显示、Display P3广色域与原生亮度调节；适配五点触控、解锁11项macOS多指手势，自研了支持横竖屏切换和Rime中文输入法的Liquid Glass虚拟键盘，连ADSP 6轴陀螺仪四向自动旋屏和OPPO Pencil 3主动笔都能用。\n\n支持脱离电脑线的Android和macOS无损双系统，仓库甚至内置了AGENTS.md，允许用户用Claude Code、Cursor、Codex等AI编程工具“一句话自动体检并引导装机”。\n\n项目不包含苹果官方的内容，仓库只有引导器、XNU内核和驱动，macOS系统本体需要执行准备，尽可能隔离法律风险。",
+  "reply": 2,
+  "like": 17,
+  "rt": 2,
+  "view": 4190,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/tweet_video/HaDI9IbaQAA5w3A.mp4",
+   "https://pbs.twimg.com/media/HaDI-1_aQAAKJFy.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaDJHJkbsAABOz8.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaDJSYZbQAA0Mt0.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2134927768932475087",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134919746164609248",
   "time": "Mon Dec 21 07:51:47 +0000 2026",
   "user": "fxtrader",
@@ -8119,55 +8169,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122984265852014918",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122981999258583510",
-  "time": "Wed Nov 18 09:15:26 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "习近平亲自迎接特朗普下机。",
-  "reply": 8,
-  "like": 44,
-  "rt": 2,
-  "view": 6146,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122980836798521344/vid/avc1/1920x1080/goTJlZds4SH8jyvu.mp4?tag=16"
-  ],
-  "url": "https://x.com/fxtrader/status/2122981999258583510",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122981496223084553",
-  "time": "Wed Nov 18 09:13:26 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "现场拉出彩烟欢迎特朗普。",
-  "reply": 2,
-  "like": 2,
-  "rt": 1,
-  "view": 2164,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXZYO38acAAi13E.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122981496223084553",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122977436241649818",
-  "time": "Wed Nov 18 08:57:18 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "雷军表示，明年小米汽车正式出海。汽车是很多国家的支柱产业，跟当地的供应链合作，能够使产品更好地为当地的消费者服务。",
-  "reply": 3,
-  "like": 10,
-  "rt": 1,
-  "view": 5084,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122977436241649818",
   "src": "fxtwitter-v2"
  }
 ]
