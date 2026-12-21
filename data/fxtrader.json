@@ -1,5 +1,25 @@
 [
  {
+  "id": "2134994207819616734",
+  "time": "Mon Dec 21 12:47:40 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "有高校通知显示，在上级网络安全和信息化部门指导下，正式面向全校师生开放“国际学术资源访问通道”，支持访问谷歌搜索、谷歌学术（Google Scholar）、Gmail、维基百科、Github、Hugging Face等其他90多个科研学术相关站点。\n\n回溯信息发现，这个通道并非近期才开通，而是从今年春季开始，在全国各大高校陆续部署。公开资料显示，通道由中国教育部建设管理的中国教育和科研计算机网（CERNET）统一推出。\n\n自2026年3月起，从教育部直属重点高校（如东南大学、南京航空航天大学）到地方高校和职业技术学院陆续接入，目前公开资料显示已覆盖近千所中国高校。通道单周会话数从暑假前的约1700万次，在9月秋季开学后突破7000万次，随后很快跃升至超过1.3亿次。\n\n目前通道无法自由访问，执行严格受限的校内实名白名单通道。师生必须同时满足四个条件：在覆盖区域连接校园网、完成实名认证、下载专用浏览器、通过导航页访问。\n\n其中江苏海洋大学通知最直白，写到“站点白名单与访问日志留存相结合”，强调“安全、合规、稳定、可追溯”，同时严禁传输或存储涉密与敏感信息。",
+  "reply": 7,
+  "like": 15,
+  "rt": 1,
+  "view": 4913,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaEBsJAbcAAF6Xm.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaEBydAbkAA5cPZ.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaECIYRbAAATd0x.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaED04Ga0AAIg2i.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2134994207819616734",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134989204719554687",
   "time": "Mon Dec 21 12:27:47 +0000 2026",
   "user": "fxtrader",
@@ -8151,23 +8171,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122995545392431383",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122986467127685341",
-  "time": "Wed Nov 18 09:33:11 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "历史回顾",
-  "reply": 0,
-  "like": 12,
-  "rt": 0,
-  "view": 3499,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXZc29ebYAAMF-I.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122986467127685341",
   "src": "fxtwitter-v2"
  }
 ]
