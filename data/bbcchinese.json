@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135011180615700804",
+  "time": "Mon Dec 21 13:55:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "威尔士亲王夫妇在圣诞假期来临前发布了六张充满节日气氛的照片，其中一张拍到威廉王子拖着一棵圣诞树，家人在他身后开怀大笑。https://bbc.in/4ubdtrp",
+  "reply": 1,
+  "like": 4,
+  "rt": 1,
+  "view": 4837,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135011180615700804",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134990989525725628",
   "time": "Mon Dec 21 12:34:52 +0000 2026",
   "user": "bbcchinese",
@@ -7923,26 +7938,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118680005945295335",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118659672878297323",
-  "time": "Fri Nov 06 11:00:03 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "星期五（11月6日），澳门完成史上首宗国安审判。民主派领袖区锦新被控“颠覆国家政权”等罪名，于初级法院被判囚12年6个月。\n\n现年69岁的他预料须服刑到2039年，出狱时已年届82岁。根据澳门《刑法典》规定， 服刑至三分之二可申请假释。\n\n判决后，区锦新妻子郑妙珊表示裁决不可接受，她发公开信指区案是政治审判，“是人格羞辱的莫须有迫害”。家属曾表示，接近一年都无法探望区锦新。\n\n这是澳门首宗国安案，案件过程并不公开，区锦新由“指派律师”辩护，审理法官及律师身份不明。从预审、开审到宣判，外界只能从政府新闻稿得知消息。\n\n澳门政府表示尊重并支持法院裁决，指政府维护国安、捍卫法治的立场坚定不移。\n\n阅读报导：https://bbc.in/4816w20",
-  "reply": 1,
-  "like": 21,
-  "rt": 4,
-  "view": 3670,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWb0_LPbEAEXE71.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWb0_LQaEAAlnMa.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWb0_LibAAA8d0f.jpg?name=orig",
-   "https://pbs.twimg.com/media/HWb0_LMa4AEnlwU.jpg?name=orig"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118659672878297323",
   "src": "fxtwitter-v2"
  }
 ]
