@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134974673465008495",
+  "time": "Mon Dec 21 11:30:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国正在向数以百万计的大学学生和老师开放“国际学术资源访问通道”，允许其透过校园网络访问谷歌（Google）、维基百科（Wikipedia）等长期在中国大陆遭屏蔽的网站。https://bbc.in/4ugPRBW",
+  "reply": 2,
+  "like": 8,
+  "rt": 3,
+  "view": 3102,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134974673465008495",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134952897159066007",
   "time": "Mon Dec 21 10:03:30 +0000 2026",
   "user": "bbcchinese",
@@ -7930,23 +7945,6 @@
    "https://video.twimg.com/amplify_video/2118612715229134848/vid/avc1/720x1280/0b0j6X4TYRSxkPEO.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2118644567503487134",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118632029613170951",
-  "time": "Fri Nov 06 09:10:12 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "BBC记者在法国巴黎进行现场报导期间，正好遇到警方与其他抗议者在街头爆发冲突，导致对一名学生抗议者的采访中断。\n\n在画面中，一名警察还踢向一名抗议者，以驱散人群。法国的大规模抗议活动已持续数周，学生抱怨教育条件恶劣、资源匮乏。",
-  "reply": 8,
-  "like": 22,
-  "rt": 2,
-  "view": 13886,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2118631892006432769/vid/avc1/608x1080/_NDAJWvcHcezzC3P.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118632029613170951",
   "src": "fxtwitter-v2"
  }
 ]
