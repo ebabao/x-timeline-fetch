@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-21T05:17:35Z",
+ "ran_at": "2026-12-21T05:47:31Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -67,10 +67,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -103,10 +103,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 245,
    "cn": 241,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
@@ -166,10 +166,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 270,
    "cn": 236,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",
@@ -236,10 +236,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 291,
    "cn": 267,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "octopusycc",
@@ -263,10 +263,10 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 182,
-   "cn": 164,
-   "cn_new": 0
+   "new": 3,
+   "total": 185,
+   "cn": 167,
+   "cn_new": 3
   },
   {
    "handle": "LeoYuen13",
