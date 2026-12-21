@@ -1,19 +1,19 @@
 {
- "ran_at": "2026-12-21T11:47:46Z",
+ "ran_at": "2026-12-21T12:17:41Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 8,
    "total": 500,
    "cn": 495,
-   "cn_new": 34
+   "cn_new": 8
   },
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -30,11 +30,11 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 0,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 489,
-   "cn_new": 0
+   "cn_new": 36
   },
   {
    "handle": "CrushTheShorts",
@@ -67,10 +67,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 498,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -183,10 +183,10 @@
    "handle": "peng_hellen",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 71,
-   "cn": 70,
-   "cn_new": 0
+   "new": 1,
+   "total": 72,
+   "cn": 71,
+   "cn_new": 1
   },
   {
    "handle": "ArtofSpecuycky",
@@ -218,10 +218,10 @@
    "handle": "LucyBuilding",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 37,
-   "cn": 37,
-   "cn_new": 0
+   "new": 1,
+   "total": 38,
+   "cn": 38,
+   "cn_new": 1
   },
   {
    "handle": "traders18",
