@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134919746164609248",
+  "time": "Mon Dec 21 07:51:47 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "OpenAI Codex负责人：\n“我从未见过像GPT-6.3 Astra这样需求增长如此迅猛的产品。仅在过去的一周里，新增的TPM（每分钟Token数），就几乎相当于去年7月份整个ChatGPT的总吞吐量。”",
+  "reply": 3,
+  "like": 13,
+  "rt": 0,
+  "view": 4174,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2134919746164609248",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134916381137342775",
   "time": "Mon Dec 21 07:38:24 +0000 2026",
   "user": "fxtrader",
@@ -8153,23 +8168,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2122977436241649818",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122975275650850914",
-  "time": "Wed Nov 18 08:48:43 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普专机抵达深圳。",
-  "reply": 0,
-  "like": 5,
-  "rt": 0,
-  "view": 923,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXZStlRbMAEuH-b.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2122975275650850914",
   "src": "fxtwitter-v2"
  }
 ]
