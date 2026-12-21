@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134835546421932347",
+  "time": "Mon Dec 21 02:17:12 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "数以万计的黎巴嫩什叶派武装组织真主党支持者在贝鲁特市中心集会示威。随着真主党与政府之间的对峙持续升温，紧张局势进一步加剧。\n\n示威者挥舞真主党的黄色旗帜，并高举在对以色列战争中阵亡的武装人员照片。集会附近发生枪击事件，至少造成一人死亡。\n\n这次示威是在政府决定根据黎巴嫩与以色列达成的协议，解除真主党武装后爆发的。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 4172,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2134835201088077824/vid/avc1/1080x1920/aSm0Fy96iouIFjsd.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2134835546421932347",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134574473307213902",
   "time": "Sun Dec 20 08:59:47 +0000 2026",
   "user": "bbcchinese",
@@ -7930,23 +7947,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118523831350387121",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118327950172934207",
-  "time": "Thu Nov 05 13:01:54 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "香港民主派活动人士黄之锋11月5日因“串谋勾结外国势力危害国家安全”，被判囚10年。他自2020年底起因不同案件入狱，至今已超过六年。加上新刑期，他最快要到2036年、40岁时才能重获自由。\n\n黄之锋于2011年成立学生组织“学民思潮”。判刑前，三名前“战友”透过书信向他表达思念与期盼。",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 1721,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/ext_tw_video/2118327742248706050/pu/vid/avc1/720x1280/wMlD-HRUi-M3e3yg.mp4?tag=12"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118327950172934207",
   "src": "fxtwitter-v2"
  }
 ]
