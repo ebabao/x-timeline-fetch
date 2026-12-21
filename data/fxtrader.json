@@ -1,5 +1,24 @@
 [
  {
+  "id": "2134837218242171366",
+  "time": "Mon Dec 21 02:23:50 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "对冲基金大佬Bill Ackman刚发帖抱怨，X隐藏了推文下方的“浏览量”数据。马斯克对此回应，不仅不打算改回去，接下来还要将主时间线里所有互动数据都拿掉，并大胆预测做法能减少信息噪音。\n\n#观察 看了一下评论区，许多其他语言区的用户都在吐槽时间线都被AI生成的低质内容淹没。资讯性影响（算法将高点赞转发与高质量挂钩，影响用户对信息的判断），近期已经助推了不少惊爆体的内容。",
+  "reply": 6,
+  "like": 22,
+  "rt": 0,
+  "view": 7008,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaBxdTBa4AA_vBZ.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaB18UOa4AA0H78.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaB19CkbcAAFaZi.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2134837218242171366",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134822973131608394",
   "time": "Mon Dec 21 01:27:14 +0000 2026",
   "user": "fxtrader",
@@ -8151,21 +8170,6 @@
    "https://pbs.twimg.com/media/HXYXV05bQAACbKF.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2122910244699304249",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122888148565029214",
-  "time": "Wed Nov 18 03:02:30 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://x.com/i/article/2122255073292038144",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 787,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122888148565029214",
   "src": "fxtwitter-v2"
  }
 ]
