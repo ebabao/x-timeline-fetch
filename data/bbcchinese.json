@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134906248847917540",
+  "time": "Mon Dec 21 06:58:09 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "数以百万计的AI机器人正在代替人类打电话，与许多AI代理一样，这些聊天机器人能提供多少帮助，取决于你授予它们多少权限，以及容许它们在你的生活中掌握多大的控制权；而这也意味着风险可能随之增加。https://bbc.in/4ACLkv1",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 2626,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134906248847917540",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134882810263458086",
   "time": "Mon Dec 21 05:25:00 +0000 2026",
   "user": "bbcchinese",
@@ -7932,21 +7947,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118583671896629593",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118568439933534596",
-  "time": "Fri Nov 06 04:57:31 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "这是澳门首宗国安案，案件过程并不公开，区锦新由“指派律师”辩护，审理法官及律师身份不明。从预审、开审到宣判，外界只能从政府新闻稿得知消息。https://bbc.in/4k16IFD",
-  "reply": 5,
-  "like": 27,
-  "rt": 5,
-  "view": 21542,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118568439933534596",
   "src": "fxtwitter-v2"
  }
 ]
