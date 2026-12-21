@@ -1,5 +1,20 @@
 [
  {
+  "id": "2134990989525725628",
+  "time": "Mon Dec 21 12:34:52 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "联合国世界卫生组织（WHO）确认中国报告三例发生在新疆乌鲁木齐的中东呼吸综合征（MERS）确诊病例，其中一人死亡。https://bbc.in/4B32282",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 2807,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2134990989525725628",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134974673465008495",
   "time": "Mon Dec 21 11:30:02 +0000 2026",
   "user": "bbcchinese",
@@ -7928,23 +7943,6 @@
    "https://pbs.twimg.com/media/HWb0_LMa4AEnlwU.jpg?name=orig"
   ],
   "url": "https://x.com/bbcchinese/status/2118659672878297323",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118644567503487134",
-  "time": "Fri Nov 06 10:00:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "🗳️在台湾，路边的大型看板、街头的竞选旗帜、宣传车，各种选举广告愈来愈密集，提醒大家投票日即将到来。\n\n距离“九合一”地方选举不到一个月，这场被视为2028总统大选前哨战的选举，有哪些看点？",
-  "reply": 4,
-  "like": 11,
-  "rt": 0,
-  "view": 7783,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2118612715229134848/vid/avc1/720x1280/0b0j6X4TYRSxkPEO.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118644567503487134",
   "src": "fxtwitter-v2"
  }
 ]

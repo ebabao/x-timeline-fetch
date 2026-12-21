@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134989204719554687",
+  "time": "Mon Dec 21 12:27:47 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "DeepSeek将推出付费功能。不同于主流 AI助手普遍采用的订阅制，DeepSeek选择了按量计费。\n\n网页和App端依然默认免费。用户用完免费额度后，可自行开启付费功能。收费标准参考DeepSeek API价格。付费用户后续还可获得其他权益。（晚点LatePost）\n\n#观察 看来前段时间的灰度测试是收费的前奏。",
+  "reply": 2,
+  "like": 3,
+  "rt": 1,
+  "view": 3035,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaEAt6Fa0AAspFH.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2134989204719554687",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134953472181309723",
   "time": "Mon Dec 21 10:05:47 +0000 2026",
   "user": "fxtrader",
@@ -8151,24 +8168,6 @@
    "https://pbs.twimg.com/media/HXZc29ebYAAMF-I.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2122986467127685341",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122986008262349256",
-  "time": "Wed Nov 18 09:31:22 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普走下空军一号，与习近平拥抱。\nhttps://x.com/Acyn/status/2122982825930707418/photo/1",
-  "reply": 0,
-  "like": 24,
-  "rt": 5,
-  "view": 6926,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXZZoP5a0AAjuaA.jpg?name=orig",
-   "https://video.twimg.com/amplify_video/2122980310300381185/vid/avc1/1280x720/JsspwLpVLl_on0OG.mp4?tag=16"
-  ],
-  "url": "https://x.com/fxtrader/status/2122986008262349256",
   "src": "fxtwitter-v2"
  }
 ]
