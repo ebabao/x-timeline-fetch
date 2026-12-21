@@ -1,5 +1,22 @@
 [
  {
+  "id": "2134952897159066007",
+  "time": "Mon Dec 21 10:03:30 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在美国总统特朗普称台湾晶片是“中国制造”后，台湾外交部周六反驳称其言论“错误”，并表示“台湾就是台湾”。\n\n特朗普周五在佛罗里达州海湖庄园（Mar-a-Lago）与韩国总统李在明会晤，期间谈及美国对华晶片出口管制时称，“这些晶片是在大家一直讨论的那个国家制造的。确切地说，是在台湾制造的，它们是在中国制造的”。\n\n“大家都以为晶片是我们生产的。”特朗普还说道。“我们几乎不生产任何晶片，这都是历任总统多年来推行愚蠢政策所致。”",
+  "reply": 3,
+  "like": 3,
+  "rt": 0,
+  "view": 2729,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2134949972529532928/vid/avc1/1080x1920/7Nd0w3w9K8eGeTGA.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2134952897159066007",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2134924474776432642",
   "time": "Mon Dec 21 08:10:34 +0000 2026",
   "user": "bbcchinese",
@@ -7930,23 +7947,6 @@
    "https://video.twimg.com/amplify_video/2118631892006432769/vid/avc1/608x1080/_NDAJWvcHcezzC3P.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2118632029613170951",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118600328237232215",
-  "time": "Fri Nov 06 07:04:14 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "“JD，哈比比！”\n\n即将成为美国首位穆斯林联邦参议员的阿卜杜勒·赛义德在胜选演讲上用阿拉伯语调侃副总统万斯。\n\n哈比比是阿拉伯语“亲爱的”的意思。在竞选阶段，万斯曾猛烈抨击赛义德，称其是“可怕邪恶”的代表。",
-  "reply": 38,
-  "like": 128,
-  "rt": 11,
-  "view": 50704,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2118599915916214272/vid/avc1/1080x1920/NWuBSYxDhZ8B2daP.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2118600328237232215",
   "src": "fxtwitter-v2"
  }
 ]
