@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135344622448570753",
+  "time": "Tue Dec 22 12:00:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "虽然圣诞节往往是令人兴奋的时刻，但对有社交焦虑的人来说，应对节日期间的社交活动可能会带来压力。https://bbc.in/4k3X8jC",
+  "reply": 0,
+  "like": 3,
+  "rt": 1,
+  "view": 2318,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135344622448570753",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135329540280901883",
   "time": "Tue Dec 22 11:00:09 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119371584351653963",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119339406775455880",
-  "time": "Sun Nov 08 08:01:04 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "随着人们对这些收藏玩具的兴趣减弱，Labubu母公司泡泡玛特（Pop Mart）的收入也随之下降。 https://bbc.in/4eko6Sb",
-  "reply": 7,
-  "like": 26,
-  "rt": 3,
-  "view": 22337,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119339406775455880",
   "src": "fxtwitter-v2"
  }
 ]
