@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135329540280901883",
+  "time": "Tue Dec 22 11:00:09 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "BBC事实查核分析英国海事贸易行动办公室的数据发现，据报在霍尔木兹海峡及其周边海域遇袭的船只数量创下新高。https://bbc.in/4u96oYm",
+  "reply": 1,
+  "like": 0,
+  "rt": 0,
+  "view": 2183,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135329540280901883",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135313125297807533",
   "time": "Tue Dec 22 09:54:55 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119339406775455880",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119320758623097295",
-  "time": "Sun Nov 08 06:46:58 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "六人在波兰第二大城市克拉科夫主要广场发生的一宗随机枪击案中丧生，其后警方在袭击者家中发现另外三具遗体。 https://bbc.in/4eY7C2j",
-  "reply": 1,
-  "like": 23,
-  "rt": 1,
-  "view": 24651,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119320758623097295",
   "src": "fxtwitter-v2"
  }
 ]
