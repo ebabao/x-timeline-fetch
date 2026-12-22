@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135170315365863706",
+  "time": "Tue Dec 22 00:27:27 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "从保持标签完好无损，到避免落入网上骗徒的陷阱，专家分享他们的建议。 https://bbc.in/4BDolRi",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 3270,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135170315365863706",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135011180615700804",
   "time": "Mon Dec 21 13:55:06 +0000 2026",
   "user": "bbcchinese",
@@ -7923,21 +7938,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118689880863559937",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118680005945295335",
-  "time": "Fri Nov 06 12:20:51 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在美国中期选举引发外界对AI发展放缓的忧虑之后，美国及亚洲主要科技企业市值蒸发数以千亿美元计，全球股市出现大幅抛售。\nhttps://bbc.in/4iAovBc",
-  "reply": 3,
-  "like": 12,
-  "rt": 0,
-  "view": 58479,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118680005945295335",
   "src": "fxtwitter-v2"
  }
 ]

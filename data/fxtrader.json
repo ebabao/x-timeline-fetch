@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135169977120600336",
+  "time": "Tue Dec 22 00:26:06 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "SpaceX运载火箭“星舰”于美国中部时间21日下午从得克萨斯州发射升空，实施第16次试飞。火箭一二级分离后，V3版本“超级重型”助推器按计划返回发射场，首次实现由发射塔机械臂捕获回收。",
+  "reply": 2,
+  "like": 7,
+  "rt": 1,
+  "view": 2725,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2135169977120600336",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135030096146866470",
   "time": "Mon Dec 21 15:10:16 +0000 2026",
   "user": "fxtrader",
@@ -8156,21 +8171,6 @@
    "https://pbs.twimg.com/media/HXZqM6Sa4AANHce.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123002606360646101",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122996024692363396",
-  "time": "Wed Nov 18 10:11:10 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "克里姆林宫：普京将与特朗普进行对话。",
-  "reply": 2,
-  "like": 7,
-  "rt": 1,
-  "view": 2005,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2122996024692363396",
   "src": "fxtwitter-v2"
  }
 ]
