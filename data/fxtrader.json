@@ -1,5 +1,24 @@
 [
  {
+  "id": "2135290713860698305",
+  "time": "Tue Dec 22 08:25:52 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "在英伟达面临困境之际，英特尔在中国赢得了大量新的AI芯片采购承诺。\n\n路透社援引知情人士报道，字节跳动、阿里巴巴和腾讯等客户已承诺购买超过200万块英特尔新月岛（Crescent Island）芯片，总价值可能超过200亿美元，但目前尚未下达正式订单。\n\n英特尔销售人员正在与中国客户进行私下会面，推销该芯片作为英伟达RTX Pro 5500（符合美国出口规定，但面临更多审查）的替代品，定价为8000-10000美元（大致与RTX Pro 5500接近）。\n\n黄仁勋此前公开估计，中国AI芯片市场的年规模约为500亿美元。\n\n知情人士透露，英特尔已告知客户，其每年可供应超过50万块新月岛芯片，并计划年产量达到100万块。预计将于2027年第二季度开始量产。\n\n英特尔CEO陈立武11月曾透露，一位客户已承诺下单近22亿美元，预计另一位超大规模客户也将跟进。",
+  "reply": 3,
+  "like": 12,
+  "rt": 2,
+  "view": 4382,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaIQ9_RbgAA52_v.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaISzlGakAE4sFh.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaITdegaIAE7Y3Y.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2135290713860698305",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135266801412198656",
   "time": "Tue Dec 22 06:50:51 +0000 2026",
   "user": "fxtrader",
@@ -8154,23 +8173,6 @@
    "https://pbs.twimg.com/media/HXaqRNBakAA_n1K.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123071509589832088",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123063694783558066",
-  "time": "Wed Nov 18 14:40:04 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Metacritic对《GTA6》评分已出炉，给出99的高分，追平任天堂N64平台1998年推出的《塞尔达传说：时之笛》，并列电子游戏史上评分最高的作品。\n\nIGN、TechRadar Gaming、Edge和Game Informer也都给出最高评价。\n\n$TTWO Take-Two股价周三大涨6%。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 703,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXaigUZa4AMWTfy.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123063694783558066",
   "src": "fxtwitter-v2"
  }
 ]

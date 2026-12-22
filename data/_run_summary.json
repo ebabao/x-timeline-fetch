@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-22T08:17:47Z",
+ "ran_at": "2026-12-22T08:47:33Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -21,7 +21,7 @@
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 852,
    "cn": 849,
@@ -31,10 +31,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 489,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
@@ -58,28 +58,28 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 343,
    "cn": 343,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 498,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 125,
-   "cn": 124,
-   "cn_new": 0
+   "new": 1,
+   "total": 126,
+   "cn": 125,
+   "cn_new": 1
   },
   {
    "handle": "artinmemes",
@@ -254,10 +254,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 329,
-   "cn": 311,
-   "cn_new": 0
+   "new": 1,
+   "total": 330,
+   "cn": 312,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
@@ -344,10 +344,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 55,
-   "cn": 55,
-   "cn_new": 0
+   "new": 1,
+   "total": 56,
+   "cn": 56,
+   "cn_new": 1
   },
   {
    "handle": "investingcn",
