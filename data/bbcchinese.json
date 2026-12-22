@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135228713596035379",
+  "time": "Tue Dec 22 04:19:30 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "🐈全世界叫声最响亮的猫咪是谁？\n\n根据吉尼斯世界纪录，答案是来自英国诺丁汉的Donut。这只失聪猫咪的叫声高达82.7分贝，音量相当于一台吸尘器或食物搅拌机。\n\n这也是这只西伯利亚猫第二度创下吉尼斯世界纪录。此前，Donut已获认证为Instagram上追踪人数最多的失聪猫咪。",
+  "reply": 0,
+  "like": 12,
+  "rt": 2,
+  "view": 4145,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135227170511605760/vid/avc1/608x1080/2G9G-N4JJ9WY_KH8.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135228713596035379",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135207939405414885",
   "time": "Tue Dec 22 02:56:57 +0000 2026",
   "user": "bbcchinese",
@@ -7925,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118704973718376611",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118693861992304863",
-  "time": "Fri Nov 06 13:15:54 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在刚刚结束的美国中期选举中，多个支持共和党的州“翻蓝”，民主党夺得国会参众两院控制权。\n\n这次选举结果为何具有重大意义？又将如何影响美国与世界其他国家的关系？\n\nhttps://youtu.be/jBfrX44Y-8s",
-  "reply": 4,
-  "like": 12,
-  "rt": 0,
-  "view": 24271,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118693861992304863",
   "src": "fxtwitter-v2"
  }
 ]
