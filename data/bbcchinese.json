@@ -1,5 +1,37 @@
 [
  {
+  "id": "2135309149361918030",
+  "time": "Tue Dec 22 09:39:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国哈尔滨爆发问题猪肉丑闻，有持牌屠宰场被揭以假耳标掩饰，将病重甚至垂死的猪只低价购入并分销至多省，目前已有60人被当局拘留。\n\n这场由上海媒体“澎湃新闻”卧底揭发的风暴，再次挑动了中国公众对食品安全的敏感神经。当局已召见哈尔滨市高层领导，并誓言“严惩重处”违法犯罪者。",
+  "reply": 1,
+  "like": 5,
+  "rt": 0,
+  "view": 1383,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135307717090697216/vid/avc1/1080x1920/v-oCYq-Y5tVU2ZyF.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135309149361918030",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2135303317425098860",
+  "time": "Tue Dec 22 09:15:57 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "36岁的木村元纪（Motoki Kimura）被裁定于今年较早时曾先后与两名女子串谋，在岩手县泷泽市的酒店内杀死仓鼠，包括让女子踩踏这些啮齿类动物，并由他拍摄过程。https://bbc.in/4AZoj6F",
+  "reply": 1,
+  "like": 13,
+  "rt": 1,
+  "view": 4683,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135303317425098860",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135284524472844736",
   "time": "Tue Dec 22 08:01:16 +0000 2026",
   "user": "bbcchinese",
@@ -7910,38 +7942,6 @@
    "https://video.twimg.com/ext_tw_video/2119267470242467840/pu/vid/avc1/720x1280/j0cSorXvRJqBhVyr.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2119267499090821356",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119261592890347931",
-  "time": "Sun Nov 08 02:51:52 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "3000只捕鸟蛛藏在袜子里🕷️\n\n秘鲁当局逮捕了三名外籍人士。警方在机场拦截他们时，发现其行李内有超过3000只捕鸟蛛。野生动物保护官员表示，这些蜘蛛从卵到成体都有，当时嫌疑人正准备搭机前往德国。",
-  "reply": 2,
-  "like": 31,
-  "rt": 3,
-  "view": 18860,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2119261452737683456/vid/avc1/608x1080/IBdxN58Z6eDfoqcB.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119261592890347931",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119221216313516213",
-  "time": "Sun Nov 08 00:11:25 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "法国血库冷藏设备遭骇客攻击调高温度，但未造成血液损失。专家怀疑俄罗斯、伊朗骇客或青少年所为，攻击具高度规划性，目前尚无正式归因。 https://bbc.in/4zciOzR",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 2634,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119221216313516213",
   "src": "fxtwitter-v2"
  }
 ]
