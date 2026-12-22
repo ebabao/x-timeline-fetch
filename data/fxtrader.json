@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135182821132275816",
+  "time": "Tue Dec 22 01:17:08 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "从现在起，普通订阅用户与机构的在模型访问的差距将会越拉越大。OpenAI宣布推出邀请制合作项目Voyager，面向少数经筛选的企业和研究机构开放未公开发布的前沿模型，以及仍在内部开发中的能力。项目首发模型叫GPT-Ada，以19世纪数学家Ada Lovelace命名，普通用户和ChatGPT订阅者都用不到。合作分两种方式：获批客户可通过Codex、OpenAI API或合作平台直接使用GPT-Ada，按token付费（官方未公布定价）；另一些项目则由OpenAI研究员在内部用研发中的模型代跑实验并交付结果，按单议价。\n\nOpenAI公布的首批测试合作方包括AMD、Shopify、Epic Games、Higgsfield AI和Diode Computers。公司称GPT-Ada在芯片设计、内核优化、软件工程、动画游戏、物理工程、量化预测、宇宙学和粒子物理等领域已产出早期结果。按OpenAI披露的仿真测试数据，Voyager模型根据文字规格从零设计出RISC-V处理器核心并在仿真环境启动了Linux，最高推理投入下90%的设计达标，平均估算吞吐量达到参考核心的5.0倍（GPT-6.3 Astra为2.1倍），按照SemiAnalysis基准测算，优化后的芯片软件在同等流量下可把1亿美元的硬件账单压低到最低2800万美元。\n\n就在计划公布前，AXIOS报道称，OpenAI和Anthropic都在向潜在企业客户兜售未公开前沿模型的访问权限，部分谈判涉及九位数字（上亿美元级别）的定制协议。\n\n报道援引多位知情人士说法称，相比今年早些时候Anthropic推出Mythos时主打帮关键机构提前防御AI网络攻击，OpenAI这轮推销商业味更浓，卖的是核心业务竞争优势。有接到推销的企业人士觉得对方话里有胁迫感，仿佛不买单就会被掏钱的竞争对手甩开；也有不少高管担心，大模型全面公开发布的时代可能要结束了。",
+  "reply": 6,
+  "like": 9,
+  "rt": 0,
+  "view": 5074,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2135182821132275816",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135178312133849341",
   "time": "Tue Dec 22 00:59:13 +0000 2026",
   "user": "fxtrader",
@@ -8150,25 +8165,6 @@
    "https://video.twimg.com/amplify_video/2123015987641425920/vid/avc1/1280x704/sKPrHKqt0PVfY0V7.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123018548796887044",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123017305580003780",
-  "time": "Wed Nov 18 11:35:44 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国财政部与白宫科技政策办公室正考虑要求美国企业披露中国AI模型使用情况。\n\n路透社的报道点名了Qwen、Deepseek和Kimi。美国政策鹰派担心，成本更低的中国模型会逐渐嵌入美国企业的技术基础设施，进而形成长期依赖。\n\n🗒️美国政府自身也曾在政府网站部署阿里巴巴模型，用于检索联邦法规提案。\n\n美国国会今年已经针对美国企业使用中国AI模型展开调查。众议院国土安全委员会主席和众议院中国问题特别委员会主席，已对使用过中国AI模型的Airbnb、Anysphere、DoorDash发出调查信函。",
-  "reply": 0,
-  "like": 7,
-  "rt": 1,
-  "view": 4019,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXZ28W1bIAEiuJV.png?name=orig",
-   "https://pbs.twimg.com/media/HXZ3nNzaMAAarC9.png?name=orig",
-   "https://pbs.twimg.com/media/HXZ44b_aEAE17S8.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123017305580003780",
   "src": "fxtwitter-v2"
  }
 ]

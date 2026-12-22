@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-22T01:17:58Z",
+ "ran_at": "2026-12-22T01:47:41Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -49,7 +49,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -263,10 +263,10 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 190,
    "cn": 171,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LeoYuen13",
@@ -290,10 +290,10 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 161,
-   "cn": 154,
-   "cn_new": 0
+   "new": 1,
+   "total": 162,
+   "cn": 155,
+   "cn_new": 1
   },
   {
    "handle": "brantchinesefn",
