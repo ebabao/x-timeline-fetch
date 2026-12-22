@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135313125297807533",
+  "time": "Tue Dec 22 09:54:55 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国哈尔滨爆发问题猪肉丑闻，有持牌屠宰场被揭以假耳标掩饰，将病重甚至垂死的猪只低价购入并分销至多省，目前已有60人被当局拘留。\n\n这场由上海媒体“澎湃新闻”卧底揭发的风暴，再次挑动了中国公众对食品安全的敏感神经。当局已召见哈尔滨市高层领导，并誓言“严惩重处”违法犯罪者。",
+  "reply": 4,
+  "like": 4,
+  "rt": 1,
+  "view": 2569,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135312543308447744/vid/avc1/1080x1920/ucsFNx6meECaSvJo.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135313125297807533",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135309149361918030",
   "time": "Tue Dec 22 09:39:07 +0000 2026",
   "user": "bbcchinese",
@@ -7925,23 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119320758623097295",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119267499090821356",
-  "time": "Sun Nov 08 03:15:20 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "一名据信受极右翼意识形态启发的枪手在波兰第二大城市克拉科夫（Krakow）繁忙的市中心发动袭击，造成六人死亡、十多人受伤。\n\n警方表示，袭击者11月7日下午驾车闯入克拉科夫热门旅游景点中央集市广场（Main Market Square），并向人群随机开枪。",
-  "reply": 10,
-  "like": 46,
-  "rt": 5,
-  "view": 19217,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/ext_tw_video/2119267470242467840/pu/vid/avc1/720x1280/j0cSorXvRJqBhVyr.mp4?tag=12"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119267499090821356",
   "src": "fxtwitter-v2"
  }
 ]
