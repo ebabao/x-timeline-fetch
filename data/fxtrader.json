@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135266801412198656",
+  "time": "Tue Dec 22 06:50:51 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "伊朗安全负责人雷扎伊：伊朗的敌人已诉诸仓促的暗杀行动，等待他们的将是沉重的复仇行动。",
+  "reply": 2,
+  "like": 4,
+  "rt": 0,
+  "view": 3496,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2135266801412198656",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135260390309429368",
   "time": "Tue Dec 22 06:25:22 +0000 2026",
   "user": "fxtrader",
@@ -8156,23 +8171,6 @@
    "https://pbs.twimg.com/media/HXaigUZa4AMWTfy.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123063694783558066",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123024050482295275",
-  "time": "Wed Nov 18 12:02:32 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "加拿大总理卡尼：在我与特朗普的对话中，他试图了解我们与中国的现状，以及我们与中国未来的走向。但在他的议题优先级中，这（中加关系）不是首要问题。",
-  "reply": 0,
-  "like": 11,
-  "rt": 1,
-  "view": 6441,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123023593324040192/vid/avc1/1920x1080/YqNLFQ7gDnF5ODTF.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123024050482295275",
   "src": "fxtwitter-v2"
  }
 ]

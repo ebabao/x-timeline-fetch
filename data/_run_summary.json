@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-22T06:47:48Z",
+ "ran_at": "2026-12-22T07:17:40Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -49,7 +49,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -166,10 +166,10 @@
    "handle": "ShanghaoJin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 277,
    "cn": 240,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Balder13946731",

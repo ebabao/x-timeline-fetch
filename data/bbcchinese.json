@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135269107851559351",
+  "time": "Tue Dec 22 07:00:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "泰国当局在多座岛屿上发现240名外籍人士，以及一处疑似临时搭建的拘禁营地后，已展开人口贩运调查。\n\n这些外籍人士来自孟加拉和缅甸，其中包括罗兴亚人。警方表示，两名男子从拘禁营地逃出并求救后，警方于周五在这座岛发现已遭弃置的营地。\n\n据警方指出，这些外籍人士原本付钱给人口走私者，希望前往马来西亚，却被带到岛上，并遭到勒索赎金。\n\n法院已批准对三名涉嫌参与人口贩运的当地人士发出逮捕令。",
+  "reply": 2,
+  "like": 0,
+  "rt": 0,
+  "view": 2628,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135239794108329984/vid/avc1/608x1080/M7AWGTg4uwut7z9L.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135269107851559351",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135265243454439730",
   "time": "Tue Dec 22 06:44:40 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7944,6 @@
    "https://video.twimg.com/amplify_video/2118906819313852416/vid/avc1/720x1280/RqvRu62MCV4z5ZbO.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2118906887374766168",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118720094234632259",
-  "time": "Fri Nov 06 15:00:09 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "欧洲至少21架客机及多座机场遭到炸弹威胁，这是一周内第二次发生类似事件。英国政府形容这些威胁为“恶意恶作剧”。\nhttps://bbc.in/3Wv8fKn",
-  "reply": 1,
-  "like": 10,
-  "rt": 3,
-  "view": 13172,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118720094234632259",
   "src": "fxtwitter-v2"
  }
 ]
