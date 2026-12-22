@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135207939405414885",
+  "time": "Tue Dec 22 02:56:57 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "随着严冬到来，以冰雪著称的中国东北城市哈尔滨树立起了多座巨型雪人雕塑。在太阳岛，一座名为“雪人先生”的雪人高达23.8米，使用了5800立方米的雪制成。\n\n这些雪人由人工造雪制成，因为人工雪比天然雪更容易凝结，也能维持更长时间。",
+  "reply": 2,
+  "like": 5,
+  "rt": 0,
+  "view": 2749,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135207880148013056/vid/avc1/608x1080/XIjDUFqQeohe24hM.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135207939405414885",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135170315365863706",
   "time": "Tue Dec 22 00:27:27 +0000 2026",
   "user": "bbcchinese",
@@ -7923,21 +7940,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118693861992304863",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118689880863559937",
-  "time": "Fri Nov 06 13:00:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国中期选举民主党取得两院多数后，专家普遍认为，特朗普以个人外交主导的中国政策与对台军售节奏将面临国会更多监督与拉锯，但总统仍掌握主要决策权。https://bbc.in/4sGJcjw",
-  "reply": 1,
-  "like": 14,
-  "rt": 0,
-  "view": 20073,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118689880863559937",
   "src": "fxtwitter-v2"
  }
 ]
