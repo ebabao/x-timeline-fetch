@@ -1,5 +1,40 @@
 [
  {
+  "id": "2135362666650914962",
+  "time": "Tue Dec 22 13:11:47 +0000 2026",
+  "user": "yijiangren",
+  "name": "Metamental | 方外之域 | #rToken体验官",
+  "text": "为什么我判断 $ANT  在纳入纳指 100 之后，反而会出现回调？\n\n昨天上午 10:54，我就在群里说，ANT 大概率会回调到 140 。\n结果昨晚最低跌到了 136.66 。\n\n给大家复盘一下当时的分析逻辑。\n12 月 3 日，纳斯达克宣布 Anthropic 将于 12 月 21 日正式纳入纳指 100。\n\n从消息公布到上周五收盘，ANT 已经累计上涨约 28%。\n这期间，市场一直在提前交易指数基金带来的百亿美元级别被动买盘。\n真正让我确定回调概率较高的，是上周五的量价关系。\n\n周四，ANT 最高价为 139.89 ，成交量约 1.36 亿股。\n周五，ANT 大涨 12.78%，收于 155.07 ，成交量暴增至 5.66 亿股，大量涨幅集中在尾盘最后十几分钟。\n\n为什么偏偏是尾盘？\n因为跟踪纳指 100 的指数基金，为了尽可能降低跟踪误差，往往会选择在调仓日的收盘竞价阶段集中完成买入。\n由此，我判断 140 上方有相当一部分买盘来自指数调仓。\n\n这里有一个很容易被大家忽略的细节。\n指数基金可以持有 ANT 很多年，但从零建仓到目标权重，只需要完成一次。\n当被动买盘集中释放完毕，提前埋伏的资金又开始获利了结，原有的供需平衡就会发生变化。\n一旦缺乏新的增量资金，股价就容易回吐这部分涨幅，回踩调仓前的高点，也就是 140 美元附近。\n\n这也是我经常跟大家讲的预期差。\n研究一笔交易，除了研究基本面，还要研究资金从哪里来，什么时候来，又能持续多久。\n\n说到流动性，今天看到我们的 @Bitget_zh 公布了一组数据。\nrToken 累计交易额正式突破 100 亿美元。\n\n11 月 23 日，这个数字还只有约 64 亿美元，不到一个月又增加了约 36 亿美元。\n作为首批 rToken 体验官，我由衷的为它感到高兴。\n\n财报、指数调仓、重大宏观事件这类行情，价格可能在短短几分钟内发生剧烈变化。\n\n方向判断对了，能不能在预期的价格完成建仓，同样重要。\n对于交易员而言，流动性的价值，往往在市场波动最剧烈的时候才会体现出来。\n\n#rToken体验官",
+  "reply": 5,
+  "like": 5,
+  "rt": 0,
+  "view": 258,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaJUj9obYAAfcOn.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaJUqVvbcAEucC_.png?name=orig"
+  ],
+  "url": "https://x.com/yijiangren/status/2135362666650914962",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2135358732666106028",
+  "time": "Tue Dec 22 12:56:09 +0000 2026",
+  "user": "togetherdotfun",
+  "name": "togetherdotfun",
+  "text": "TOFU TRADING ARENA: INVITATIONALS BETA\n\nWe're bringing traders, creators, and communities together for a new social trading experience.\n\nTrade live. Showcase your skills. Build your reputation. Let the community witness your next move.\n\nThe Invitationals are invite-only, and applications are now open.\n\nReady to take the stage?\n\nApply for a seat via our official Telegram bot: @tofu_arena_bot",
+  "reply": 1,
+  "like": 6,
+  "rt": 1,
+  "view": 324,
+  "lang": "en",
+  "media": [
+   "https://pbs.twimg.com/media/HaJRXpFWgAA66Vc.jpg?name=orig"
+  ],
+  "url": "https://x.com/togetherdotfun/status/2135358732666106028",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135348897958486468",
   "time": "Tue Dec 22 12:17:04 +0000 2026",
   "user": "yijiangren",
