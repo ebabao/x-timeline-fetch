@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135178312133849341",
+  "time": "Tue Dec 22 00:59:13 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国众议院刚刚以331票赞成、0票反对的结果，通过了《2026年出口管制现代化法案》。该法案此前已在参议院获得全票通过，现在将送交特朗普总统签署。\n\n法案将迫使包括荷兰和日本在内的盟友采取更严格的出口管制措施，否则将面临美国对其设备的单方面限制，其中包括ASML公司的DUV光刻设备。\n\n法案条款整合了《人工智能监管法案》、《芯片安全法案》和《MATCH法案》的内容，这三项独立法案是此前为加强出口管制法律而推动的。\n\n欧盟对此表示反对，认为法律将“引入具有域外效力的出口管制措施，甚至针对其最亲密的合作伙伴”，并指出在相关规定生效前，欧盟和美国仍有机会寻求共识。\n\n荷兰政府称该立法“既不必要也不明智”。荷兰政府表示，“国会试图迫使荷兰等盟友修改其出口管制政策，或对该政策的制定施加深远影响，没有任何正当理由。”\n\n共和党众议员Michael McCaul表示，“正是英伟达的丑闻才让美国民众清醒过来，因此这些出口管制至关重要，以确保此类事件不再发生。当行政部门未能履行职责时，国会必须挺身而出。”",
+  "reply": 6,
+  "like": 11,
+  "rt": 2,
+  "view": 3532,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaGrtDzbIAA9bGx.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2135178312133849341",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135169977120600336",
   "time": "Tue Dec 22 00:26:06 +0000 2026",
   "user": "fxtrader",
@@ -8152,25 +8169,6 @@
    "https://pbs.twimg.com/media/HXZ44b_aEAE17S8.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123017305580003780",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123002606360646101",
-  "time": "Wed Nov 18 10:37:19 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "根据行程，特朗普将下榻深圳东海朗廷酒店。\n酒店与东海缤纷天地商场连通。虽然酒店大楼外面被围蔽，但商场照常营业，出现市民在围蔽板内照常用餐的景象。",
-  "reply": 1,
-  "like": 2,
-  "rt": 0,
-  "view": 1850,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122999263626174464/vid/avc1/640x360/nXc6ESVChkoPHejV.mp4?tag=29",
-   "https://pbs.twimg.com/media/HXZqJU_aIAAMiXw.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXZqM6Sa4AANHce.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123002606360646101",
   "src": "fxtwitter-v2"
  }
 ]
