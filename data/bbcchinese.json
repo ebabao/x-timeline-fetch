@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135265243454439730",
+  "time": "Tue Dec 22 06:44:40 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国国会通过新一轮晶片出口管制法案，进一步限制中国取得美国先进AI晶片及相关制造设备，并要求美国盟友配合收紧出口限制。北京扬言采取“坚决措施”反制。https://bbc.in/4u9JAI5",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 474,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135265243454439730",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135228713596035379",
   "time": "Tue Dec 22 04:19:30 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2118720094234632259",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118704973718376611",
-  "time": "Fri Nov 06 14:00:04 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "塞尔维亚公共广播机构于武契奇败选后直播道歉，承认多年偏颇报导、视而不见。新闻室内部不满累积十年，编辑与高层请辞，反对派声音开始出现，但分析指此举象征意义大于结构性改革。https://bbc.in/3X9K3gP",
-  "reply": 3,
-  "like": 30,
-  "rt": 2,
-  "view": 28882,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2118704973718376611",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135260390309429368",
+  "time": "Tue Dec 22 06:25:22 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "FT翻了Anthropic内部时间表，按他们自己估算，最早明年夏天AI就能抛开人类干预，开始大幅度自我进化。\n\nFT援引Anthropic内部预测报道称，公司预计最早在2027年夏季，就会出现无需人类干预即可显著自我改进的AI系统。报道同时提到，Anthropic认为到明年年中，“递归自我改进（recursive self-improvement，简称RSI）”技术将足以训练出胜任最具经济价值工作的AI模型。\n\n这个时间点之所以引发市场重视，是因为Anthropic近两个月连续放出的内部数据都在暗示研发明显加速。\n\n11月IPO前夕，公司已因“用一年压缩过去两年进度”触发了2023年定下的负责任扩展政策（RSP）新增风控。\n\n12月10日，Anthropic披露一款未公开内部模型Model 7已跨过“加速AI研究”的观察门槛，公司整体能力进展速度达到2025年10月前的2.17倍。\n\nAnthropic联创Jack Clark早在10月就把完全自主RSI的预期从2028年底提前到2027年，12月15日接受Sky News采访时更直接提醒大家“趁圣诞节多睡点觉，明年感觉会像今年的10倍”。\n\n在Anthropic上个月IPO前夕，由AI安全中心牵头的一批安全研究者发表联合声明，直接点名批评Anthropic“一边警告递归自我改进可能集中权力并脱离人类控制，一边又抢着第一个把它造出来”。\nhttps://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+  "reply": 2,
+  "like": 12,
+  "rt": 0,
+  "view": 4293,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaH3_7DakAAKbM4.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2135260390309429368",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135219665228153082",
   "time": "Tue Dec 22 03:43:33 +0000 2026",
   "user": "fxtrader",
@@ -8156,21 +8173,6 @@
    "https://video.twimg.com/amplify_video/2123023593324040192/vid/avc1/1920x1080/YqNLFQ7gDnF5ODTF.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123024050482295275",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123023363232936150",
-  "time": "Wed Nov 18 11:59:48 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "英国计划抵制欧盟要求，拒绝在对华商品关税上与欧盟保持一致，担心这可能招致北京的报复。https://www.ft.com/content/6b278daf-6fdf-4951-af8a-227f25c4e0b7",
-  "reply": 0,
-  "like": 14,
-  "rt": 1,
-  "view": 5004,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123023363232936150",
   "src": "fxtwitter-v2"
  }
 ]
