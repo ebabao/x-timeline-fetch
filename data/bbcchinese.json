@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135646640925036692",
+  "time": "Wed Dec 23 08:00:12 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名男子因不满前座乘客将椅背向后调低而挥拳打人，导致原定飞往印度的酷航客机折返新加坡。他其后还袭击了另一名乘客及一名警员。https://bbc.in/3WLDQb9",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 257,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135646640925036692",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135631498959032539",
   "time": "Wed Dec 23 07:00:02 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7942,6 @@
    "https://video.twimg.com/amplify_video/2119653434966114304/vid/avc1/1080x1920/fclNEt2yw92HIEBo.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2119653764843929771",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119607677097500907",
-  "time": "Mon Nov 09 01:47:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国科技巨头英伟达（Nvidia）将就公司行政总裁黄仁勋（Jensen Huang）与一名疑似中国间谍的婚外情展开独立调查。黄仁勋承认自己对妻子“不忠”，并就伤害妻子及子女一事道歉。https://bbc.in/3WAqSwu",
-  "reply": 16,
-  "like": 31,
-  "rt": 5,
-  "view": 9769,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119607677097500907",
   "src": "fxtwitter-v2"
  }
 ]
