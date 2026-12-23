@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135730364379447314",
+  "time": "Wed Dec 23 13:32:53 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 美国11月核心PCE物价指数年率录得3.4%，创三年来新高，符合市场普遍预期。",
+  "reply": 0,
+  "like": 12,
+  "rt": 0,
+  "view": 4776,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaOjSq8akAAI0J8.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2135730364379447314",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135674612172325048",
   "time": "Wed Dec 23 09:51:21 +0000 2026",
   "user": "fxtrader",
@@ -8144,25 +8161,6 @@
    "https://video.twimg.com/amplify_video/2123296641914458112/vid/avc1/1280x720/wb6tas17aC0Zhsrw.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123299684521288132",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123298858662805764",
-  "time": "Thu Nov 19 06:14:31 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普： 我和习近平主席建立了出色的人际关系。有些人听到这个会不高兴，但我就非常高兴。 世界上没有其他地方能做到我们能做的事，美国和中国。 在我看来，我们将保持强大。\n\n与中国的最初关系非常不平衡。 前任总统们没有做好他们的工作。 但我们让它成为一种公平的关系。\n\n中国有着永不满足的胃口，而我们能够填满这个胃口。\nhttps://x.com/clashreport/status/2123294983088394500/video/1\nhttps://x.com/clashreport/status/2123295739522789756/video/1\nhttps://x.com/clashreport/status/212329614326651728/video/1 https://x.com/clashreport/status/2123294728624169213/video/1",
-  "reply": 4,
-  "like": 16,
-  "rt": 1,
-  "view": 7186,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123294866574643200/vid/avc1/1920x1080/6eZNzWPEocApDttc.mp4?tag=29",
-   "https://video.twimg.com/amplify_video/2123295562128601088/vid/avc1/1920x1080/q0aI0Eqkrho68YJ_.mp4?tag=29",
-   "https://video.twimg.com/amplify_video/2123294546658205697/vid/avc1/1920x1080/Rhus_AndkTexXVnT.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123298858662805764",
   "src": "fxtwitter-v2"
  }
 ]
