@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135676848075882594",
+  "time": "Wed Dec 23 10:00:14 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "加拿大新公布的网路攻击应变指引，引发各界讨论如何做好准备，以应对可能利用人工智能（AI）发动的网路攻击。https://bbc.in/4uelfAL",
+  "reply": 2,
+  "like": 3,
+  "rt": 2,
+  "view": 2362,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135676848075882594",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135661700145639800",
   "time": "Wed Dec 23 09:00:02 +0000 2026",
   "user": "bbcchinese",
@@ -7923,23 +7938,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119705039681847532",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119676561162920222",
-  "time": "Mon Nov 09 06:20:48 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "“黄仁勋被人算计了，他上当了。”美国调查记者、《黄仁勋传》作者史帝芬·维特（Stephen Witt）对BBC说。\n\n美国科技巨头英伟达表示，已对公司CEO黄仁勋展开调查。黄仁勋已在公司内部信中承认对妻子“不忠”。\n\n此前，《纽约时报》报导称黄仁勋的外遇对象是名为Alice Huang（中文名音译：黄乐）的商人，美国情报部门认定她是中国间谍，而中国否认该指控。",
-  "reply": 24,
-  "like": 73,
-  "rt": 7,
-  "view": 24894,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2119675904053870592/vid/avc1/1080x1920/_lItNQFUiPREtE9N.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119676561162920222",
   "src": "fxtwitter-v2"
  }
 ]
