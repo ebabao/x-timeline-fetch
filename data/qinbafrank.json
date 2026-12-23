@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135521200038355437",
+  "time": "Tue Dec 22 23:41:44 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "不容易，Anthropic这一次终于不再是加密砸盘的信息源头而是变身成了拉盘的催化剂。Anthropic官方GitHub仓库凌晨发布了“anthropics/crypto-notes”，存放Claude生成的密码学研究草稿和想法。\n1）Bitcoin笔记（000011）是Claude对Antoine Poinsot等10名开发者提出的比特币密码学升级设计的详细技术评审，核心目标是评估该设计能否真正实现“未来软分叉禁用日常椭圆曲线路径而不没收资金”；\n\n2）Zcash笔记（000012）称“Zcash运行或许是有史以来部署的最复杂密码学”，并探索其shielded支付、Tachyon协议及后量子（PQ）升级方案。\n\n消息出来，加密普遍大涨，zec立马旱地拔葱最多涨了30%。\n\n到这一步，最大的破坏者都开始来搞建设了，那么可以说月初以来加密在密码学、量子攻击上的恐慌应该真的就是基本消除，后面就是看社区何时在升级方案和节奏上达成共识了，等待联储紧缩预期的peak、那么才会迎来真正的拐点。",
+  "reply": 4,
+  "like": 6,
+  "rt": 1,
+  "view": 1396,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaLkLAPagAAr7Ut.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2135521200038355437",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135398680995983775",
   "time": "Tue Dec 22 15:34:53 +0000 2026",
   "user": "qinbafrank",
