@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135577418081722481",
+  "time": "Wed Dec 23 03:25:08 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "随着低温席卷中国北方，位于山东省的泰山鹦鹉崖形成冰瀑景观。往日奔腾的瀑布定格在崖壁上，形成冰帘和冰柱。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 1518,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135577043211517952/vid/avc1/1080x1920/8MkmLoXvN3afpKMs.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135577418081722481",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135526061718823169",
   "time": "Wed Dec 23 00:01:03 +0000 2026",
   "user": "bbcchinese",
@@ -7925,23 +7942,6 @@
    "https://video.twimg.com/ext_tw_video/2119428103457898496/pu/vid/avc1/608x1080/TaivECi4YkVm1HYM.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2119428139562549398",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119399846121509059",
-  "time": "Sun Nov 08 12:01:14 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "内尔（Nell）在澳大利亚布里斯班带狗散步时，看见一只考拉宝宝被蟒蛇缠住，她决定路见不平，拔刀相助——不过昆士兰州政府劝谕群众寻求专业协助。",
-  "reply": 9,
-  "like": 39,
-  "rt": 1,
-  "view": 27989,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/ext_tw_video/2119399796427440129/pu/vid/avc1/608x1080/XIMa-XYKBZWyoCGs.mp4?tag=12"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119399846121509059",
   "src": "fxtwitter-v2"
  }
 ]
