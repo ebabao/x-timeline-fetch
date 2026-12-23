@@ -1,5 +1,23 @@
 [
  {
+  "id": "2135660425605714420",
+  "time": "Wed Dec 23 08:54:58 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#突发 税务部门提醒潘石屹配偶潘张欣等人办理离岸信托个税申报。若经税务机关通知申报仍然拒不申报的，根据税收征管法相关规定，税务机关将依法立案调查并予以处理处罚。\n\n新华社了解到，潘张欣将其自身持有的SOHO中国有限公司股权和潘石屹赠予的该公司股权一并装入离岸信托并共同取得收益。按照中国现行法律法规，潘张欣、潘石屹都应依法申报缴纳个人所得税。目前仅对潘张欣公告送达《税务事项通知书》，说明税务机关已经和潘石屹取得联系，因此无需采取公告送达的方式。",
+  "reply": 5,
+  "like": 2,
+  "rt": 0,
+  "view": 1608,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaNjjEtbYAAN9fx.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaNj1LmaUAAM4S6.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2135660425605714420",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135651096894832975",
   "time": "Wed Dec 23 08:17:54 +0000 2026",
   "user": "fxtrader",
@@ -8147,23 +8165,6 @@
    "https://video.twimg.com/amplify_video/2123274044069883905/vid/avc1/1280x720/q5ZDxzQ5NtZsyGa3.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123275678544171352",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123275044789035115",
-  "time": "Thu Nov 19 04:39:53 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普与普京握手致意：“我们彼此认识很久了，我认为会有很多好事发生。”",
-  "reply": 3,
-  "like": 58,
-  "rt": 3,
-  "view": 18898,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123272941018169344/vid/avc1/1280x720/UKxf5qSrqN_QtGJG.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123275044789035115",
   "src": "fxtwitter-v2"
  }
 ]

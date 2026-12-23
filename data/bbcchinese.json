@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135661700145639800",
+  "time": "Wed Dec 23 09:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "科学家表示，查明中国三宗中东呼吸综合征（MERS）病例的感染源头是当务之急。这三宗由呼吸道病毒引起的病例中，有一人死亡。\nhttps://bbc.in/4k4RmhI",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 648,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135661700145639800",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135646640925036692",
   "time": "Wed Dec 23 08:00:12 +0000 2026",
   "user": "bbcchinese",
@@ -7925,23 +7940,6 @@
    "https://video.twimg.com/amplify_video/2119675904053870592/vid/avc1/1080x1920/_lItNQFUiPREtE9N.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2119676561162920222",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119653764843929771",
-  "time": "Mon Nov 09 04:50:13 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国总统特朗普（Donald Trump）周日回应黄仁勋疑与中国间谍有婚外情的指控时表示，他尚未与黄仁勋谈论此事，但称赞黄仁勋是一个“很好的人”。\n\n英伟达（Nvidia）周日表示，正就CEO黄仁勋是否成为外国情报机构目标展开独立调查。黄仁勋则承认曾对妻子不忠，并表示会对自己的行为承担“全部责任”。",
-  "reply": 30,
-  "like": 76,
-  "rt": 6,
-  "view": 30622,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2119653434966114304/vid/avc1/1080x1920/fclNEt2yw92HIEBo.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119653764843929771",
   "src": "fxtwitter-v2"
  }
 ]
