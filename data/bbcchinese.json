@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135691910308417608",
+  "time": "Wed Dec 23 11:00:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "🎅🏻韩国首尔周末一座热门山丘提前迎来圣诞气氛，多名登山爱好者穿上圣诞老人服装攀爬岩壁，为首都增添节日欢乐气氛。\n\n数十名登山者身穿红色圣诞老人装、戴上白色胡须和挂着铃铛的帽子，攀登位于首尔市区、高295.5公尺的鞍山，并从山上俯瞰首尔市景。\n\n参与活动的包括多名资深登山家以及1977年圣母峰远征队的成员，他们借此纪念该次远征即将届满50周年，并祈愿新的一年更加幸福。",
+  "reply": 3,
+  "like": 7,
+  "rt": 0,
+  "view": 3895,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135650962505400320/vid/avc1/720x1280/TYwJhNrqJ4YVBTDZ.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135691910308417608",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135676848075882594",
   "time": "Wed Dec 23 10:00:14 +0000 2026",
   "user": "bbcchinese",
@@ -7923,21 +7940,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119727787883765903",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119705039681847532",
-  "time": "Mon Nov 09 08:13:58 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "现今游戏中许多我们习以为常的设计，例如骑马、使用剑与盾战斗，或按一下按钮便能锁定敌人，都是由《时之笛》率先引入或加以完善。\nhttps://bbc.in/4sMnH0V",
-  "reply": 2,
-  "like": 4,
-  "rt": 0,
-  "view": 6280,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119705039681847532",
   "src": "fxtwitter-v2"
  }
 ]
