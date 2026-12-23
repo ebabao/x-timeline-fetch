@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135669305668767792",
+  "time": "Wed Dec 23 09:30:15 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "German minister urges TikTok to open European ownership talks https://www.reuters.com/world/china/german-minister-urges-tiktok-open-european-ownership-talks-2026-12-23/?taid=6b2b94a7058468000133d33a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 432,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2135669305668767792",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135661724485202419",
   "time": "Wed Dec 23 09:00:08 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2118236981633192321",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118206731142512941",
-  "time": "Thu Nov 05 05:00:13 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "HP Inc on Wednesday named former GSK chief and Microsoft board member Emma Walmsley as CEO to steer the PC maker through a memory-chip crunch that has driven up prices and triggered a steep industry downturn. https://www.reuters.com/business/hp-names-emma-walmsley-ceo-2026-11-04/?taid=6aec0d5dc6a02200012fc17a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 1,
-  "like": 2,
-  "rt": 1,
-  "view": 1636,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2118206731142512941",
   "src": "fxtwitter-v2"
  }
 ]
