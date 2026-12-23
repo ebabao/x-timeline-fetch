@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135737858833211614",
+  "time": "Wed Dec 23 14:02:40 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "比利时当局表示，两名囚犯利用床单从一所监狱越狱。他们锯断囚室铁栏，再利用床单攀越监狱外墙。\n\n警方已公开呼吁民众协助寻人。两名在逃男子分别是43岁的阿尔巴尼亚籍男子克莱安特·卡贾吉（Kleant Qahjaj），以及28岁的法国籍男子塞缪尔·莫尔扎（Samuel Molza）。",
+  "reply": 1,
+  "like": 7,
+  "rt": 0,
+  "view": 5070,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135737775198740480/vid/avc1/608x1080/yz31nPZJ4OxLcBpW.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135737858833211614",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135725660945404223",
   "time": "Wed Dec 23 13:14:12 +0000 2026",
   "user": "bbcchinese",
@@ -7923,23 +7940,6 @@
    "https://video.twimg.com/amplify_video/2119777235133722624/vid/avc1/1080x1920/TL5l-Wbhl0mGp34W.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2119777553309466953",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119750485062377979",
-  "time": "Mon Nov 09 11:14:33 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在媒体曝出美国科技巨头英伟达首席执行官黄仁勋与一名疑似是中国间谍的女商人Alice Huang有婚外情后，英伟达已展开调查。\n\n与许多居于幕后的科技公司高管不同，黄仁勋行事高调，也广受欢迎。台湾媒体甚至创造了“仁来疯”一词用来形容他造访出生地台湾时所引发的热潮。",
-  "reply": 5,
-  "like": 10,
-  "rt": 2,
-  "view": 2377,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2119750020417347584/vid/avc1/1080x1920/vZrJ-S5TE0EfPM-N.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119750485062377979",
   "src": "fxtwitter-v2"
  }
 ]
