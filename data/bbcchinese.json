@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135609695071051925",
+  "time": "Wed Dec 23 05:33:23 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在香港被囚的民主派传媒大亨黎智英据报入院后，英国呼吁“立即释放”他。星期二，法新社及香港传媒报导，黎智英数日前已从监狱被送往香港岛的玛丽医院。\nhttps://bbc.in/4DmVS4e",
+  "reply": 4,
+  "like": 12,
+  "rt": 0,
+  "view": 4710,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135609695071051925",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135577418081722481",
   "time": "Wed Dec 23 03:25:08 +0000 2026",
   "user": "bbcchinese",
@@ -7925,23 +7940,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119586568507719987",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119428139562549398",
-  "time": "Sun Nov 08 13:53:40 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "匈牙利已开始将其完整的国家安全纪录档案库上载至网上，这些档案可能揭示在1989年前40年的共产主义统治期间，谁曾监视邻居、同事、朋友和亲属。 https://bbc.in/4eqWQBr",
-  "reply": 3,
-  "like": 11,
-  "rt": 2,
-  "view": 3795,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/ext_tw_video/2119428103457898496/pu/vid/avc1/608x1080/TaivECi4YkVm1HYM.mp4?tag=12"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119428139562549398",
   "src": "fxtwitter-v2"
  }
 ]
