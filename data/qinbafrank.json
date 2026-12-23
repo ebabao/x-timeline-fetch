@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135627236304736307",
+  "time": "Wed Dec 23 06:43:05 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "感觉市场对这块讨论并不多：同等流量下GPT-Ada生成的代码有望将1亿美元的硬件费用降至最低 2800 万美元。用软件来优化硬件性能，这不就是会导致硬件的通缩么？\n\nGPT-Ada可以自动改写GPU程序，让原本需要大量工程适配才能运行的AMD芯片，也能释放出更高的推理效率。SemiAnalysis测试显示，优化后的AMD MI355X每美元推理性能达到英伟达GB300公开方案的2.09倍，而在英伟达自己的硬件上，GPT-Ada同样实现了显著的性能提升；\n\n前后出口管制法案限制现金芯片出口、\n中间还有大科技资本开支的自然降速；\n后有前沿大模型在优化性能上不断提升，\n这些都是对硬件的压制因素\n\n还是回到主线迁移上，多看大云、Agent、应用、Ai for Science/Bio这些，找新趋势和新增量\n\n本条由@bitget_zh赞助，「Bitget 买美股：秒级入场，丝滑交易",
+  "reply": 7,
+  "like": 10,
+  "rt": 0,
+  "view": 2994,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaNFpckaMAAt8tN.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2135627236304736307",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135548104384692292",
   "time": "Wed Dec 23 01:28:39 +0000 2026",
   "user": "qinbafrank",

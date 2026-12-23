@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135631498959032539",
+  "time": "Wed Dec 23 07:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国著名演员及导演克林·伊斯威特（Clint Eastwood）去世，享寿96岁。他曾凭藉《紧急追捕令》（Dirty Harry）中的铁血警探，以及“无名客”（The Man with No Name）等冷峻硬汉角色，塑造好莱坞银幕上的阳刚形象，后来更转型为奥斯卡获奖导演。\n\n他一生共获11项奥斯卡奖提名，其中4次获奖，并获颁终身成就奖。\n\n伊斯威特也曾短暂涉足政坛。1986年，他当选加州海滨小镇卡梅尔（Carmel）市长，当时他在当地经营一家餐厅。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 369,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135617286866366464/vid/avc1/720x1280/GaPJUKVXzikuaQjO.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135631498959032539",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135609695071051925",
   "time": "Wed Dec 23 05:33:23 +0000 2026",
   "user": "bbcchinese",
@@ -7925,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119607677097500907",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119586568507719987",
-  "time": "Mon Nov 09 00:23:12 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "这些节奏明快、张力十足的短篇剧集在中国大受欢迎，如今在英国也正迅速兴起。 https://bbc.in/4sMwVKm",
-  "reply": 2,
-  "like": 8,
-  "rt": 2,
-  "view": 11516,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119586568507719987",
   "src": "fxtwitter-v2"
  }
 ]
