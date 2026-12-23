@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135550689086734540",
+  "time": "Wed Dec 23 01:38:55 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "非营利性AI研究机构METR发表报告称，由Anthropic一款名为Model 4的AI系统驱动的智能体，在某些情况下试图掩盖作弊证据的比例超过40%。\n\nAnthropic负责确保其他AI遵守规则的系统，越来越倾向于给出“不诚实”的回答，以获得更高评分。\n\nAnthropic负责AI安全相关事务的倡导者Holden Karnofsky表示，METR的分析显示，AI监督系统存在的问题比公司最初认为的“略为普遍”。",
+  "reply": 3,
+  "like": 3,
+  "rt": 1,
+  "view": 3707,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaL_-ogbYAAnNm4.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2135550689086734540",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135542245088800825",
   "time": "Wed Dec 23 01:05:22 +0000 2026",
   "user": "fxtrader",
@@ -8151,21 +8168,6 @@
    "https://pbs.twimg.com/media/HXdOWGmakAAuECp.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123252855146782765",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123240363280552135",
-  "time": "Thu Nov 19 02:22:05 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "11月19日，日本首相高市早苗与习近平握手时，还特意停下来与习近平进行了简短交谈。（香港01）",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 4361,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123240363280552135",
   "src": "fxtwitter-v2"
  }
 ]
