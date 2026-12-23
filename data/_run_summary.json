@@ -1,19 +1,19 @@
 {
- "ran_at": "2026-12-23T00:32:30Z",
+ "ran_at": "2026-12-23T01:02:41Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 2,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 495,
-   "cn_new": 2
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -30,11 +30,11 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 2,
    "total": 500,
    "cn": 489,
-   "cn_new": 36
+   "cn_new": 2
   },
   {
    "handle": "CrushTheShorts",
@@ -48,8 +48,8 @@
   {
    "handle": "ReutersChina",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 0,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -57,20 +57,20 @@
   {
    "handle": "nytchinese",
    "ok": true,
-   "src": "guest-gql",
-   "new": 0,
-   "total": 343,
-   "cn": 343,
-   "cn_new": 0
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 344,
+   "cn": 344,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 40
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -130,10 +130,10 @@
    "handle": "Kay2289123",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 45,
-   "cn": 45,
-   "cn_new": 1
+   "new": 3,
+   "total": 47,
+   "cn": 47,
+   "cn_new": 3
   },
   {
    "handle": "maojietrading",
@@ -192,10 +192,10 @@
    "handle": "ArtofSpecuycky",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 75,
-   "cn": 72,
-   "cn_new": 0
+   "new": 1,
+   "total": 76,
+   "cn": 73,
+   "cn_new": 1
   },
   {
    "handle": "tig88411109",
@@ -227,10 +227,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 285,
    "cn": 284,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
@@ -344,10 +344,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 68,
-   "cn": 68,
-   "cn_new": 0
+   "new": 1,
+   "total": 69,
+   "cn": 69,
+   "cn_new": 1
   },
   {
    "handle": "investingcn",

@@ -1,5 +1,37 @@
 [
  {
+  "id": "2135537342727561550",
+  "time": "Wed Dec 23 00:45:53 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "黄仁勋表示，已与董事会组建了临时运营管理团队，以便在自己突然无法继续领导公司时接手工作。\n黄仁勋在播客节目中表示，团队由CFO克雷斯与负责芯片和系统业务的销售及供应链高管共同组成，以确保公司季度业绩能够“不受丝毫影响”。最近已向管理团队和董事会提交了一份书面接班计划，今后将不断完善。",
+  "reply": 2,
+  "like": 2,
+  "rt": 0,
+  "view": 3583,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135536661081812992/vid/avc1/1920x1080/u7ep78cfVgW8_1ic.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2135537342727561550",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2135529505343279252",
+  "time": "Wed Dec 23 00:14:44 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "被问及是否会签署美国国会通过的旨在限制出口先进AI芯片的法案时，特朗普表示，“我们拭目以待”。\n特朗普表示，他刚刚收到该法案，“现在正在研究”。",
+  "reply": 6,
+  "like": 9,
+  "rt": 1,
+  "view": 7884,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2135529505343279252",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135338296876372404",
   "time": "Tue Dec 22 11:34:57 +0000 2026",
   "user": "fxtrader",
@@ -8134,40 +8166,6 @@
    "https://pbs.twimg.com/media/HXdCq_Xb0AASv2P.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123239705471013103",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123230326956970303",
-  "time": "Thu Nov 19 01:42:12 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "被问及黄乐（Alice Huang）的问题时，特朗普表示自己并未听说这件事构成国家安全威胁，并调侃“任何中国美女都会被美国视为间谍”。\n\n特朗普不希望，英伟达能够生产芯片，却不允许向海外销售。还暗示两三年后，自己还在的话，可能放宽Blackwell芯片的出口。",
-  "reply": 6,
-  "like": 21,
-  "rt": 0,
-  "view": 7242,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123227552777109504/vid/avc1/1920x1080/a3xI5N4DANfKgqSP.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123230326956970303",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123224351969558729",
-  "time": "Thu Nov 19 01:18:27 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普接受采访时表示，昨天习近平亲自接机的安排对美国以及中美双方而言，是一场“巨大的胜利”。\n\n“你昨晚看到了座位安排和迎接仪式，在中国历史上，从未发生过这样的事情。”\n\n“从未有任何一位总统享此礼遇。这次接待规格极高。这位主席是一位伟大的领导人，是中国最伟大的领导人之一。”",
-  "reply": 9,
-  "like": 36,
-  "rt": 3,
-  "view": 8135,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123223612366946304/vid/avc1/1920x1080/mQyBIBFpOyyVDYfx.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123224351969558729",
   "src": "fxtwitter-v2"
  }
 ]
