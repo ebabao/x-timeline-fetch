@@ -1,5 +1,23 @@
 [
  {
+  "id": "2135542245088800825",
+  "time": "Wed Dec 23 01:05:22 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "SpaceX完成了Starship第16次综合试飞（Flight 16）中最具标志性的任务，先后将超重型助推器和星舰飞船上级从太空任务中完整带回，并用机械臂分别成功接住，首次实现了一二级同次回收，从此人类航天进入可重复使用新阶段。\n\n在第15次试飞时，虽然成功接住了飞船，但一级返航时燃料不够，发动机提前熄火，机载电脑只能放弃进塔，掉进墨西哥湾。这次发射，SpaceX做了针对性的改进，在火箭上升的时候，让一级的大部分发动机早关1秒，让燃料足够飞回发射塔。\n\n下一次发射最快在明年1月底，星舰将转到佛罗里达州，面朝大西洋，火箭可以直接往东飞，不用再费燃料绕开加勒比海的岛屿。 https://x.com/cb_doge/status/2135464888843849862/video/1",
+  "reply": 3,
+  "like": 14,
+  "rt": 0,
+  "view": 3716,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaL3Wb5aMAA1r4U.jpg?name=orig",
+   "https://video.twimg.com/amplify_video/2135464855607906304/vid/avc1/720x720/VIWHzOLKzwRig6Sw.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2135542245088800825",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135537342727561550",
   "time": "Wed Dec 23 00:45:53 +0000 2026",
   "user": "fxtrader",
@@ -8148,24 +8166,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123240363280552135",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123239705471013103",
-  "time": "Thu Nov 19 02:19:28 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "APEC领导人非正式会议合照与欢迎晚宴大合照",
-  "reply": 1,
-  "like": 6,
-  "rt": 0,
-  "view": 3975,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXdCpXGb0AAjete.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXdCq_Xb0AASv2P.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123239705471013103",
   "src": "fxtwitter-v2"
  }
 ]
