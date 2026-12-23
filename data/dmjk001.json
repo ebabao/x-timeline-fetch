@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135717845170557391",
+  "time": "Wed Dec 23 12:43:08 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "联合早报：中国半导体行业协会吁反制美国新法案 声明已下架",
+  "reply": 0,
+  "like": 9,
+  "rt": 0,
+  "view": 2845,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaOX8XDa8AAJrQx.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2135717845170557391",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135680654528721278",
   "time": "Wed Dec 23 10:15:21 +0000 2026",
   "user": "dmjk001",
@@ -8212,23 +8229,6 @@
    "https://pbs.twimg.com/media/HWaxPe_aIAA6ufv.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2118575609425346891",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118575444006203806",
-  "time": "Fri Nov 06 05:25:21 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：中国为何动用“国家队”影响交易",
-  "reply": 0,
-  "like": 24,
-  "rt": 5,
-  "view": 12430,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWaxF5XawAA91mu.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2118575444006203806",
   "src": "fxtwitter-v2"
  }
 ]
