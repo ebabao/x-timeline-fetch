@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T21:47:48Z",
+ "ran_at": "2026-12-24T22:17:38Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -148,10 +148,10 @@
    "handle": "wufantouzi",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 253,
    "cn": 249,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "RichTerry123",
