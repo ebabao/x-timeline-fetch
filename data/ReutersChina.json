@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136031650634981610",
+  "time": "Thu Dec 24 09:30:05 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The United States and China agreed to extend their trade truce by six months, although the threat of more friction persisted as Beijing weighed retaliation against new US legislation curbing China's access to advanced artificial intelligence chips. https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/?taid=6b2ce61d2716c60001def885&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 429,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2136031650634981610",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136024180080398658",
   "time": "Thu Dec 24 09:00:24 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2118599328050688212",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118569168144331099",
-  "time": "Fri Nov 06 05:00:25 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "China's largest flash memory chipmaker, Yangtze Memory Technologies Co (YMTC), plans to source as much as 70% of the equipment for a planned fourth factory from domestic suppliers, two people familiar with the matter said. https://www.reuters.com/world/china/chinas-top-flash-memory-chipmaker-targets-more-homegrown-tools-new-factory-2026-11-06/?taid=6aed5ee993ecc90001db6954&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 1,
-  "like": 11,
-  "rt": 3,
-  "view": 3556,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2118569168144331099",
   "src": "fxtwitter-v2"
  }
 ]
