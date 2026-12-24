@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135903930995650560",
+  "time": "Thu Dec 24 01:02:34 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "约有250只吉娃娃在墨西哥城参与了一场名为“Pastorela”的圣诞剧演出。“Pastorela”是墨西哥圣诞期间的传统戏剧，内容重现了耶稣诞生的故事。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 2410,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135903844500709376/vid/avc1/608x1080/VTscwGSHRgshP7wk.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135903930995650560",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135737858833211614",
   "time": "Wed Dec 23 14:02:40 +0000 2026",
   "user": "bbcchinese",
@@ -7923,23 +7940,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119789356785287344",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119777553309466953",
-  "time": "Mon Nov 09 13:02:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "谁将成为美国下一任总统？\n\n美国中期选举刚刚落幕，但美国政坛的焦点已经开始转向2028年的总统大选。\n\n民主党在中期选举中凭借“蓝色浪潮”气势大振，但其能否乘胜追击、从共和党手中夺得白宫宝座仍有待观察。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1724,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2119777235133722624/vid/avc1/1080x1920/TL5l-Wbhl0mGp34W.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2119777553309466953",
   "src": "fxtwitter-v2"
  }
 ]
