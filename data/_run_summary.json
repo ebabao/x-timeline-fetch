@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-24T07:47:32Z",
+ "ran_at": "2026-12-24T08:17:51Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -31,25 +31,25 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 2,
    "total": 500,
    "cn": 489,
-   "cn_new": 0
+   "cn_new": 2
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 314,
-   "cn": 275,
+   "total": 315,
+   "cn": 276,
    "cn_new": 1
   },
   {
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -58,10 +58,10 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 354,
-   "cn": 354,
-   "cn_new": 0
+   "new": 1,
+   "total": 355,
+   "cn": 355,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
@@ -103,10 +103,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 261,
-   "cn": 257,
-   "cn_new": 0
+   "new": 1,
+   "total": 262,
+   "cn": 258,
+   "cn_new": 1
   },
   {
    "handle": "tychozzz",
@@ -291,8 +291,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 174,
-   "cn": 167,
+   "total": 175,
+   "cn": 168,
    "cn_new": 1
   },
   {
@@ -344,10 +344,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 91,
    "cn": 91,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "investingcn",

@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136008450127933659",
+  "time": "Thu Dec 24 07:57:54 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普多次暗示可能采取军事行动，推翻古巴的共产主义政府。\n\n特朗普政府一直警告古巴对美国国家安全构成威胁。华盛顿升级对古巴的“极限施压”政策，包括今年1月实施的石油封锁，令古巴经济进一步陷入危机。\n\n特朗普星期二接受《Politico》访问时表示，目前古巴并没有出现需要美国立即采取军事行动的“紧急情况”，但他亦暗示，相关计划仍有可能改变。",
+  "reply": 2,
+  "like": 4,
+  "rt": 0,
+  "view": 2640,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136007803542409216/vid/avc1/1080x1920/BUOsxcssx7ZI4BE5.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136008450127933659",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136002236052615451",
   "time": "Thu Dec 24 07:33:12 +0000 2026",
   "user": "bbcchinese",
@@ -7927,23 +7944,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120062073224740937",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120044824900571608",
-  "time": "Tue Nov 10 06:44:09 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "披萨到底该不该加凤梨？🍍🍕\n\n一名意大利籍主厨因拒绝在披萨上加凤梨，遭澳洲一家餐厅解雇。他表示，这种配料是对他自身文化的“侮辱”。\n\n这名主厨大卫·坦布雷拉（David Tamburella）遭解雇的经历，直到他向澳洲公平工作委员会提出申诉后才曝光。他认为自己遭到不当解雇，但最终申诉失败。",
-  "reply": 0,
-  "like": 1,
-  "rt": 1,
-  "view": 1100,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120044684265590785/vid/avc1/1080x1920/pK8AVqYf7ubHlpxf.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120044824900571608",
   "src": "fxtwitter-v2"
  }
 ]
