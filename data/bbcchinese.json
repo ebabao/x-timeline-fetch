@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136002236052615451",
+  "time": "Thu Dec 24 07:33:12 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普多次暗示可能采取军事行动，推翻古巴的共产主义政府。\n\n特朗普政府一直警告古巴对美国国家安全构成威胁。华盛顿升级对古巴的“极限施压”政策，包括今年1月实施的石油封锁，令古巴经济进一步陷入危机。\n\n特朗普星期二接受《Politico》访问时表示，目前古巴并没有出现需要美国立即采取军事行动的“紧急情况”，但他亦暗示，相关计划仍有可能改变。",
+  "reply": 4,
+  "like": 5,
+  "rt": 1,
+  "view": 2447,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136000680326508545/vid/avc1/1080x1920/w5EE6fGyOEGjbX7H.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136002236052615451",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135983821082214636",
   "time": "Thu Dec 24 06:20:02 +0000 2026",
   "user": "bbcchinese",
@@ -7927,23 +7944,6 @@
    "https://video.twimg.com/amplify_video/2120044684265590785/vid/avc1/1080x1920/pK8AVqYf7ubHlpxf.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120044824900571608",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120012864035725376",
-  "time": "Tue Nov 10 04:37:09 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国科技巨头英伟达（Nvidia）老板黄仁勋被指控与一名疑似为中国从事间谍活动的女子有染，此事已引发当局与公司的调查。\n\n那么，这名中国女商人Alice Huang是谁？",
-  "reply": 1,
-  "like": 7,
-  "rt": 0,
-  "view": 4037,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120012297875980288/vid/avc1/1080x1920/g1Zy5ciwM_41wHNf.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120012864035725376",
   "src": "fxtwitter-v2"
  }
 ]
