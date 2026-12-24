@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136023203692900390",
+  "time": "Thu Dec 24 08:56:31 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普周三（12月23日）宣布，美中两国同意把根据《釜山协议》达成的贸易休战再延长6个月，这意味着这项原本明年1月10日到期的协议，将延长到7月10日。\n\n中国商务部证实了两国延长贸易休战，称其“符合两国人民期待，将为中美经贸合作与世界经济注入更多确定性和稳定性”。\n\n2025年，美中贸易摩擦急剧升级，一度互征超100%的惩罚性关税。两国随后达成休战协议，大幅下调关税，从而缓和了局势并恢复了部分双边贸易。",
+  "reply": 1,
+  "like": 6,
+  "rt": 0,
+  "view": 3502,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136021529091883008/vid/avc1/1080x1920/Oisu7AU0t3d4nTkp.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136023203692900390",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136008450127933659",
   "time": "Thu Dec 24 07:57:54 +0000 2026",
   "user": "bbcchinese",
@@ -7929,21 +7946,6 @@
    "https://video.twimg.com/amplify_video/2120081263138942976/vid/avc1/1080x1920/pKsT-BvoQviO7zdw.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120081471813943349",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120062073224740937",
-  "time": "Tue Nov 10 07:52:41 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "简和埃尔斯在幸福地生活了50年后，选择接受安乐死，留下了他们唯一的孩子。https://bbc.in/4iOCkfy",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 2433,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120062073224740937",
   "src": "fxtwitter-v2"
  }
 ]
