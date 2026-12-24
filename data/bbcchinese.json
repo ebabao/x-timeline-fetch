@@ -1,5 +1,22 @@
 [
  {
+  "id": "2135948581227950501",
+  "time": "Thu Dec 24 04:00:00 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "冰岛近日罕见出现两只北极熊，据信是一对母子。当局经过数小时搜索后，最终将牠们射杀。\n\n这两只北极熊于周日上午在冰岛北部斯卡吉半岛（Skagi Peninsula）被发现。约100名人员，包括警方及海岸防卫队，出动无人机和热成像摄影机展开搜索，当局同时要求当地居民留在室内。\n\n冰岛没有原生北极熊族群，这是自2010年以来第五次有北极熊现身。\n\n根据冰岛法律，北极熊属于受保护动物，但若对人类或牲畜构成威胁，法律允许将其射杀。\n\n警方表示，由于北极熊是“行为难以预测的掠食性动物”，当局认为有必要将牠们射杀，且没有其他可行的处置方式。",
+  "reply": 3,
+  "like": 5,
+  "rt": 1,
+  "view": 2786,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2135928926556069888/vid/avc1/608x1080/Ne9Z4nbh0EqfnLPt.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2135948581227950501",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135920280249717106",
   "time": "Thu Dec 24 02:07:32 +0000 2026",
   "user": "bbcchinese",
@@ -7925,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2119953903181611228",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119943394399003098",
-  "time": "Tue Nov 10 00:01:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "白金汉宫一名幕僚表示，若安迪·伯纳姆首相向王室提议查尔斯三世访华，国王将“小心考虑”。 https://bbc.in/4ixhBhl",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1485,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119943394399003098",
   "src": "fxtwitter-v2"
  }
 ]
