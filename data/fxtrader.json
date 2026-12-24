@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136072603978621402",
+  "time": "Thu Dec 24 12:12:49 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "韩国首尔市政府今日公布，2027年1月4日起，开放面向首尔居住青年的“青年AI成长券”申请。\n\n项目面向19至29岁青年，共50万人，全年预算266亿韩元（约合1.3亿元）。项目入选者将获得可使用商用AI付费版功能的专属账号，从2027年2月至2028年1月共12个月免费使用高性能生成式AI模型。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 794,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaTarvFbMAAr8pi.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136072603978621402",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136015297819865489",
   "time": "Thu Dec 24 08:25:06 +0000 2026",
   "user": "fxtrader",
@@ -8141,21 +8158,6 @@
    "https://video.twimg.com/amplify_video/2123335627395538944/vid/avc1/1920x1080/haWh2iQbwFLnwH6-.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123336501744558456",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123332347739418801",
-  "time": "Thu Nov 19 08:27:35 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "11月19日下午，国家主席习近平在深圳同俄罗斯总统普京、美国总统特朗普举行中俄美元首会晤。（央视）\n\n🗒较日程晚了2小时。",
-  "reply": 0,
-  "like": 5,
-  "rt": 1,
-  "view": 2472,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123332347739418801",
   "src": "fxtwitter-v2"
  }
 ]
