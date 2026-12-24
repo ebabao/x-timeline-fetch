@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135983821082214636",
+  "time": "Thu Dec 24 06:20:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "世界各国纷纷谴责美国进一步限制向海外销售最强大人工智能芯片的计划。在新加坡和马来西亚，专家警告，限制中国取得这些芯片的努力将徒劳无功。\nhttps://bbc.in/4B58XgX",
+  "reply": 2,
+  "like": 8,
+  "rt": 0,
+  "view": 3695,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2135983821082214636",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135964743370498349",
   "time": "Thu Dec 24 05:04:13 +0000 2026",
   "user": "bbcchinese",
@@ -7929,21 +7944,6 @@
    "https://video.twimg.com/amplify_video/2120012297875980288/vid/avc1/1080x1920/g1Zy5ciwM_41wHNf.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120012864035725376",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119991476130046107",
-  "time": "Tue Nov 10 03:12:10 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "黄仁勋一直穿梭华盛顿和北京之间，展开外交斡旋，希望找到获美国政府批准、重返中国市场的途径，但这名科技业亿万富豪老板如今陷入一场涉及私人生活与国家安全的丑闻。https://bbc.in/3UEqblm",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 865,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2119991476130046107",
   "src": "fxtwitter-v2"
  }
 ]
