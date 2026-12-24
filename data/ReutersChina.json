@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136114877743739003",
+  "time": "Thu Dec 24 15:00:48 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Wall Street's main indexes opened higher on Thursday, as an extension of the trade truce between Washington and Beijing lifted sentiment in a truncated Christmas Eve session. https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/?taid=6b2d33a0ee45b30001cc68ae&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 458,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2136114877743739003",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136099710104400093",
   "time": "Thu Dec 24 14:00:32 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2118621973542518900",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118614463381196822",
-  "time": "Fri Nov 06 08:00:24 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "The rebuke President Donald Trump suffered in the US midterm elections could prompt him to step up efforts to re-engage North Korea, but any willingness to make major concessions risks creating friction with regional allies. https://www.reuters.com/world/china/trump-could-woo-north-korea-after-midterm-setback-kim-may-not-respond-2026-11-06/?taid=6aed891853d11a0001a89bea&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 1,
-  "rt": 1,
-  "view": 1692,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2118614463381196822",
   "src": "fxtwitter-v2"
  }
 ]
