@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136097223289250067",
+  "time": "Thu Dec 24 13:50:39 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "为争夺高质量AI训练数据，Anthropic等美国科技巨头已将触角延伸至亚洲传统出版市场，以\"买书—切脊—扫描—销毁\"的流水线方式系统性地将纸质书转化为训练语料，规模之大令出版业始料未及。\n\n韩国出版协会发布的调查报告显示，在受访的121家出版社中，逾四分之一曾在过去三年内收到来自陌生客户的大批量购书请求，但多数出版社当时并未意识到这些订单与AI训练有关。据媒体对国际货运数据库的调查，Anthropic代号\"巴拿马计划\"（Project Panama）的图书采购项目已从韩国、日本等国家与地区累计购入超850吨纸质书。\n\n对全球出版市场而言，上述采购行为已开始扰动供应链秩序。从德国古旧书店到日本东京神保町的二手书摊，来自身份不明买家的批量订单频繁出现；稀缺出版物一旦遭到破坏性扫描，将永久退出实体流通市场。",
+  "reply": 4,
+  "like": 14,
+  "rt": 4,
+  "view": 4921,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaTpcOVbgAAoOt3.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136097223289250067",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136072603978621402",
   "time": "Thu Dec 24 12:12:49 +0000 2026",
   "user": "fxtrader",
@@ -8140,24 +8157,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123343947061919796",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123336501744558456",
-  "time": "Thu Nov 19 08:44:06 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普中俄美元首会晤开场白：\n我们真的在创造历史。\n过去领导人往往回避与有分歧的国家对话。对此我们持相反看法。\nhttps://x.com/clashreport/status/2123335500111216767/video/1 \n",
-  "reply": 4,
-  "like": 30,
-  "rt": 4,
-  "view": 8835,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123335445912141824/vid/avc1/1920x1080/B3nOroJ2G_QJfds7.mp4?tag=29",
-   "https://video.twimg.com/amplify_video/2123335627395538944/vid/avc1/1920x1080/haWh2iQbwFLnwH6-.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123336501744558456",
   "src": "fxtwitter-v2"
  }
 ]
