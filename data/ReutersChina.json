@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136016588285378578",
+  "time": "Thu Dec 24 08:30:14 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Stocks climbed on Christmas Eve and China's currency jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years. https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/?taid=6b2cd816a19a8700019d02cf&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 458,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2136016588285378578",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136009067327803410",
   "time": "Thu Dec 24 08:00:21 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2118561614056083896",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118554034751615097",
-  "time": "Fri Nov 06 04:00:17 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "EXCLUSIVE: Nvidia chips pile up in Hong Kong as China withholds import approval https://www.reuters.com/world/china/nvidia-chips-pile-up-hong-kong-china-withholds-import-approval-2026-11-05/?taid=6aed50d15609e00001c61266&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 2,
-  "rt": 1,
-  "view": 1583,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2118554034751615097",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136015297819865489",
+  "time": "Thu Dec 24 08:25:06 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "法国内政部表示，遭到网络攻击。\n\n🗒️上周四，法国内政部长曾承认，部门遭受了一次大规模网络攻击， “事件非常严重”，造成数十份机密文件被窃取，而且黑客黑进了犯罪记录数据库和通缉犯数据库，从系统中至少删除了几十条犯罪记录。",
+  "reply": 1,
+  "like": 3,
+  "rt": 0,
+  "view": 2510,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaSmfhVagAE0vBd.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136015297819865489",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136010185340825918",
   "time": "Thu Dec 24 08:04:47 +0000 2026",
   "user": "fxtrader",
@@ -8139,23 +8156,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123332347739418801",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123331823153651965",
-  "time": "Thu Nov 19 08:25:30 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "根据特朗普的日程安排，与习近平的午餐会安排在下午3点。\n特朗普将在美东时间周四17:30（北京时间周五6:30）返回白宫见记者。",
-  "reply": 0,
-  "like": 8,
-  "rt": 3,
-  "view": 3190,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXeWXQdbwAAottF.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123331823153651965",
   "src": "fxtwitter-v2"
  }
 ]
