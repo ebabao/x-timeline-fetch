@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136039227318018176",
+  "time": "Thu Dec 24 10:00:12 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "新加坡一名私人巴士司机在警察追捕期间，驾车沿该国快速公路横冲直撞，冲撞其他车辆，最终遭警员开枪击中身亡。警察在声明中表示，事件造成45辆车受损，21人受伤送医，没有生命危险。https://bbc.in/4uaN2C9",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 2311,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2136039227318018176",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136023203692900390",
   "time": "Thu Dec 24 08:56:31 +0000 2026",
   "user": "bbcchinese",
@@ -7929,23 +7944,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120097048816939184",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120081471813943349",
-  "time": "Tue Nov 10 09:09:46 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国陕西省一名男子周一驾驶挖掘机冲入一处政务服务中心。现场画面显示，挖掘机拆毁了大楼入口，并导致台阶受损。\n\n当地警方称，这名47岁男子已被拘留。官方没有透露这名男子的动机。但据中国媒体报导，事件源于拆迁赔偿问题。",
-  "reply": 2,
-  "like": 10,
-  "rt": 0,
-  "view": 2556,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120081263138942976/vid/avc1/1080x1920/pKsT-BvoQviO7zdw.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120081471813943349",
   "src": "fxtwitter-v2"
  }
 ]
