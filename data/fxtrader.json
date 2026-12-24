@@ -1,5 +1,20 @@
 [
  {
+  "id": "2135925478691377650",
+  "time": "Thu Dec 24 02:28:12 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#后续 OpenAI表示，已重启EIM-1内部实验。尚未发现证据表明EIM-1事件影响了公司以外的任何人，也没有迹象显示EIM-1自行突破了隔离措施。已关闭与该事件有关的所有已知未经授权的连接，并决定在更严格的条件下恢复内部使用EIM-1。",
+  "reply": 3,
+  "like": 4,
+  "rt": 0,
+  "view": 2976,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2135925478691377650",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2135880973531390103",
   "time": "Wed Dec 23 23:31:21 +0000 2026",
   "user": "fxtrader",
@@ -8143,21 +8158,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123314331718914048",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123314201028628874",
-  "time": "Thu Nov 19 07:15:29 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "11月19日下午，国家主席习近平将在深圳同俄罗斯总统普京、美国总统特朗普举行中俄美元首会晤（央视）",
-  "reply": 1,
-  "like": 6,
-  "rt": 0,
-  "view": 4586,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123314201028628874",
   "src": "fxtwitter-v2"
  }
 ]
