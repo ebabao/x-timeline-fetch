@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136408967278715002",
+  "time": "Fri Dec 25 10:29:25 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在圣诞节来临之际，一支乌克兰业余合唱团在基辅的地铁站内唱起传统的圣诞颂歌。\n\n乌克兰与俄罗斯两国从周三晚上开始将进行为期48小时的圣诞停火。但停火生效前，俄罗斯发动了一轮夜间大规模空袭，造成十余人身亡。",
+  "reply": 2,
+  "like": 13,
+  "rt": 0,
+  "view": 2625,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136408931098607616/vid/avc1/608x1080/GbDA1kYZvKJtrahC.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136408967278715002",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136392418916549011",
   "time": "Fri Dec 25 09:23:39 +0000 2026",
   "user": "bbcchinese",
@@ -7927,23 +7944,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120480849728614564",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120453066436878355",
-  "time": "Wed Nov 11 09:46:21 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "这段震撼的缩时摄影捕捉了雾气席卷列支敦士登一处村庄的景象。\n\n由于冷空气往往滞留在山谷底部，当气温逐渐降低时，空气中的水气会凝结，进而形成雾气。",
-  "reply": 2,
-  "like": 8,
-  "rt": 0,
-  "view": 2121,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120452604493008896/vid/avc1/608x1080/9zEKjn58khqi2JXZ.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120453066436878355",
   "src": "fxtwitter-v2"
  }
 ]
