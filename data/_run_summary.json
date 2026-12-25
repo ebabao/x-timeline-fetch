@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T03:17:40Z",
+ "ran_at": "2026-12-25T03:47:41Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -40,7 +40,7 @@
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 318,
    "cn": 278,
    "cn_new": 0
@@ -67,10 +67,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -167,8 +167,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 284,
-   "cn": 247,
+   "total": 285,
+   "cn": 248,
    "cn_new": 1
   },
   {
@@ -227,10 +227,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 293,
    "cn": 292,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
@@ -290,10 +290,10 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 176,
-   "cn": 169,
-   "cn_new": 0
+   "new": 1,
+   "total": 177,
+   "cn": 170,
+   "cn_new": 1
   },
   {
    "handle": "brantchinesefn",
@@ -344,10 +344,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 110,
-   "cn": 110,
-   "cn_new": 0
+   "new": 1,
+   "total": 111,
+   "cn": 111,
+   "cn_new": 1
   },
   {
    "handle": "investingcn",

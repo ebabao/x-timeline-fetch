@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136306590810886389",
+  "time": "Fri Dec 25 03:42:36 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "自1997年第一本《哈利波特》小说出版，至今将近30年，这个魔法世界依然吸引着来自世界各地的粉丝。\n\n我们走访伦敦牛津街新开幕的哈利波特商店，了解这位年轻巫师的魔法世界，对粉丝们而言有着怎样的意义。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 931,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136306519981629440/vid/avc1/608x1080/KrZVsKcIKQqHFwu4.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136306590810886389",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136272667988881476",
   "time": "Fri Dec 25 01:27:48 +0000 2026",
   "user": "bbcchinese",
@@ -7929,21 +7946,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120367558289154144",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120331420409184279",
-  "time": "Wed Nov 11 01:42:59 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "BBC中文采访多名政治分析人士，拆解这场善后操作背后所反映的维稳管治逻辑，以及又与即将举行的选委会及特首选举有何深层连结。https://bbc.in/48b1WhK",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 2467,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120331420409184279",
   "src": "fxtwitter-v2"
  }
 ]
