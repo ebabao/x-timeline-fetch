@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136291281731227735",
+  "time": "Fri Dec 25 02:41:46 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "含“Christmas”的帖文，点赞的红心会变成圣诞老人的红鼻子驯鹿鲁道夫😃",
+  "reply": 1,
+  "like": 29,
+  "rt": 0,
+  "view": 1023,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaWfqkfbkAAmoMD.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136291281731227735",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136276441495109944",
   "time": "Fri Dec 25 01:42:48 +0000 2026",
   "user": "fxtrader",
@@ -8144,21 +8161,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123357973980570013",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123357064831631772",
-  "time": "Thu Nov 19 10:05:48 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "阿里巴巴第二财季营收2715.2亿元，预估2705.3亿元。\n净利润645亿元，预估235.2亿元。\n调整后每ADS收益 8.10元。\nAI相关产品收入连续第十三个季度实现三位数增长。\n\n#行情 阿里巴巴美股盘前涨超2%。",
-  "reply": 2,
-  "like": 14,
-  "rt": 1,
-  "view": 4944,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123357064831631772",
   "src": "fxtwitter-v2"
  }
 ]
