@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136352438672097688",
+  "time": "Fri Dec 25 06:44:47 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国上海公布新修订的出租车规定，重点清退无证网约车，惩治平台违规派单等行为，触发社会两极意见，当中有人关注被清退的网约车司机生计。https://bbc.in/4uhP1Vw",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 440,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2136352438672097688",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136324317851881921",
   "time": "Fri Dec 25 04:53:03 +0000 2026",
   "user": "bbcchinese",
@@ -7929,23 +7944,6 @@
    "https://video.twimg.com/amplify_video/2120408606986452993/vid/avc1/608x1080/JWIcZTKc6rvzgtNu.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120408710795477076",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120393207645376998",
-  "time": "Wed Nov 11 05:48:30 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在美国奥勒冈州，监视器拍下电动自行车电池突然爆炸并引发火灾的瞬间。火势迅速蔓延，最终导致住宅被焚毁。\n\n据当地媒体报导，屋内六人全数成功逃生，但一只猫在火灾中丧生。",
-  "reply": 1,
-  "like": 2,
-  "rt": 1,
-  "view": 3032,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120393151487844353/vid/avc1/608x1080/GH2hQkumLThxAxMO.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120393207645376998",
   "src": "fxtwitter-v2"
  }
 ]
