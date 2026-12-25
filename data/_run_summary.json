@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T13:17:49Z",
+ "ran_at": "2026-12-25T13:47:52Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -67,10 +67,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 498,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -104,8 +104,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 267,
-   "cn": 263,
+   "total": 268,
+   "cn": 264,
    "cn_new": 1
   },
   {
