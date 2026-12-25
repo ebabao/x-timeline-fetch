@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136346861888008539",
+  "time": "Fri Dec 25 06:22:37 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "韩国关税厅今日表示，22日发现网站存在疑似利用AI技术实施的异常访问，约86万人的个人信息疑似泄露，随即采取紧急拦截等安全措施。\n\n泄露的信息包括姓名、出生日期、部分护照号码、部分海关申报记录、同行家属人数及乘务员身份等。",
+  "reply": 1,
+  "like": 4,
+  "rt": 1,
+  "view": 5316,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaXUIMaa8AAlOkx.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136346861888008539",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136340886913237095",
   "time": "Fri Dec 25 05:58:53 +0000 2026",
   "user": "fxtrader",
@@ -8149,21 +8166,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123367914204201109",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123358060748165541",
-  "time": "Thu Nov 19 10:09:46 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://x.com/WHPressPool/status/2123357380201095214?a=PQ_bRf5FnYhw3cjSsUs&s=20",
-  "reply": 0,
-  "like": 5,
-  "rt": 0,
-  "view": 1992,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123358060748165541",
   "src": "fxtwitter-v2"
  }
 ]
