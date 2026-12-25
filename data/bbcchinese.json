@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136392418916549011",
+  "time": "Fri Dec 25 09:23:39 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "上个月，一名在韩国税务考试中取得最高分的考生坦承，自己利用生成式AI进行作弊。近期，印度和墨西哥等地也传出利用AI辅助作弊的指控。\n\n随着生成式AI撰写文章与完成作业的能力日益精进，且越来越多学生利用它来应付课业。那么，在AI时代，考试与评量该如何确保公平性？",
+  "reply": 1,
+  "like": 6,
+  "rt": 0,
+  "view": 3781,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136391226891059200/vid/avc1/608x1080/fpMv96C8QRPakpED.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136392418916549011",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136374421392675059",
   "time": "Fri Dec 25 08:12:08 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7944,6 @@
    "https://video.twimg.com/amplify_video/2120452604493008896/vid/avc1/608x1080/9zEKjn58khqi2JXZ.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120453066436878355",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120432595422822529",
-  "time": "Wed Nov 11 08:25:01 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "黄仁勋并不掩饰他的立场，他认为，中国使用美国的芯片并非国家安全挑战，反而让包括中国在内的全世界都依赖美国的系统，对美国更有利。这些系统被称为“美国科技堆叠”，而英伟达的芯片正是其中的核心。https://bbc.in/4sXzh9A",
-  "reply": 7,
-  "like": 3,
-  "rt": 1,
-  "view": 2668,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120432595422822529",
   "src": "fxtwitter-v2"
  }
 ]
