@@ -1,5 +1,23 @@
 [
  {
+  "id": "2136340886913237095",
+  "time": "Fri Dec 25 05:58:53 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "印度银行的披露文件显示，检测到一起网络安全事件，部分客户的账户信息疑似遭到泄露，暂时停止了资金转账和添加收款人的服务。\n\n近期，已有包括印度国家银行等7家印度银行报告了网络安全事件，其中Bank of Maharashtra一度发生未经授权资金转移，涉案金额₹92.54亿卢比（约 6.66亿元）。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 2488,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaXNKgraMAA7bwR.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaXOG4zboAA5HoV.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136340886913237095",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136291281731227735",
   "time": "Fri Dec 25 02:41:46 +0000 2026",
   "user": "fxtrader",
@@ -8146,21 +8164,6 @@
   "lang": null,
   "media": [],
   "url": "https://x.com/fxtrader/status/2123358060748165541",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123357973980570013",
-  "time": "Thu Nov 19 10:09:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "华盛顿邮报记者Riley Beggin：车队于下午6:00离开麒麟山庄前往机场，特朗普将乘坐空军一号返回安德鲁斯联合基地。",
-  "reply": 1,
-  "like": 7,
-  "rt": 0,
-  "view": 4016,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123357973980570013",
   "src": "fxtwitter-v2"
  }
 ]
