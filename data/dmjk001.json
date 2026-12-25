@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136253081700700512",
+  "time": "Fri Dec 25 00:09:58 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "",
+  "reply": 0,
+  "like": 5,
+  "rt": 0,
+  "view": 1597,
+  "lang": null,
+  "media": [
+   "https://pbs.twimg.com/media/HaV-2IwawAAX7GX.png?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2136253081700700512",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136086975325339822",
   "time": "Thu Dec 24 13:09:56 +0000 2026",
   "user": "dmjk001",
@@ -8206,23 +8223,6 @@
    "https://pbs.twimg.com/media/HWe6FZzbQAAtJSi.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2118866962885554600",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2118732374343389568",
-  "time": "Fri Nov 06 15:48:56 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：英伟达人工智能芯片出口成为民主党国会关注目标\n英伟达公司预计将面临国会新民主党多数派更严格的审查，焦点在于该公司是否采取了足够措施，防止其人工智能芯片落入中国及其他美国对手之手。\n民主党人准备利用其权力，传唤英伟达及其他硅谷公司的高管公开作证，并为针对行业做法的调查提供信息。\n英伟达对美国旨在阻止其 AI 芯片流入中国的出口限制的遵守情况，预计将成为即将上任的民主党领导层的重点关注事项，参议员伊丽莎白·沃伦此前已要求首席执行官黄仁勋就该公司在中国的业务向国会作证。",
-  "reply": 0,
-  "like": 4,
-  "rt": 1,
-  "view": 2392,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWc_wJ3bQAA2tbF.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2118732374343389568",
   "src": "fxtwitter-v2"
  }
 ]
