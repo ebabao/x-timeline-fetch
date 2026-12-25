@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136324317851881921",
+  "time": "Fri Dec 25 04:53:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "日本虽仅约1%人口为基督徒，却以炸鸡、草莓蛋糕与圣诞灯光打造节日仪式感：从家庭聚餐到情侣约会，甚至单身者的“一人圣诞”都是日式圣诞节的风景。https://bbc.in/3VMRVF3",
+  "reply": 3,
+  "like": 24,
+  "rt": 1,
+  "view": 3881,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2136324317851881921",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136306590810886389",
   "time": "Fri Dec 25 03:42:36 +0000 2026",
   "user": "bbcchinese",
@@ -7931,21 +7946,6 @@
    "https://video.twimg.com/amplify_video/2120393151487844353/vid/avc1/608x1080/GH2hQkumLThxAxMO.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120393207645376998",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120367558289154144",
-  "time": "Wed Nov 11 04:06:35 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国正加快大规模发展可再生能源，碳排放增长可能已几乎停滞。该国最近达到一个重要里程碑：2026年上半年，中国首次有超过一半的电力来自非燃煤发电。https://bbc.in/4eoRHKm",
-  "reply": 0,
-  "like": 9,
-  "rt": 1,
-  "view": 1638,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120367558289154144",
   "src": "fxtwitter-v2"
  }
 ]

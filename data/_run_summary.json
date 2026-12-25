@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-25T04:47:36Z",
+ "ran_at": "2026-12-25T05:17:39Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -40,10 +40,10 @@
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 319,
    "cn": 279,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -67,10 +67,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -237,8 +237,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 316,
-   "cn": 288,
+   "total": 317,
+   "cn": 289,
    "cn_new": 1
   },
   {
@@ -290,19 +290,19 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 177,
-   "cn": 170,
-   "cn_new": 0
+   "new": 2,
+   "total": 179,
+   "cn": 172,
+   "cn_new": 2
   },
   {
    "handle": "brantchinesefn",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 120,
    "cn": 119,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "DeItaone",
