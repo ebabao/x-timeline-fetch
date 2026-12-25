@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136272667988881476",
+  "time": "Fri Dec 25 01:27:48 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "新加坡一名私人巴士司机在警方追捕期间遭开枪击中，送院后不治。事发时，该司机驾驶巴士在当地快速公路上横冲直撞，撞向多辆车辆。\n\n警方表示，事件于周三晚发生，造成45辆车受损，另有21人受伤，伤势均无生命危险。\n\n据当地媒体报道，司机的雇主周三傍晚曾向警方求助，表示担心他的精神状况。雇主称，司机曾表示想开车去“见外星人”。\n\n相关报导：https://bbc.in/4AHh5mI",
+  "reply": 2,
+  "like": 2,
+  "rt": 0,
+  "view": 3322,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136272402065842176/vid/avc1/1080x1920/Acn6ztIZ7owcRRnW.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136272667988881476",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136257097998160335",
   "time": "Fri Dec 25 00:25:56 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7944,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120331420409184279",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120312031559483495",
-  "time": "Wed Nov 11 00:25:56 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "卡西姆·乔杜里（Kashim Chowdhury）在三年内将纳税人的钱挪用28.4万英镑后，被判犯有欺诈罪。 https://bbc.in/4iHzRDp",
-  "reply": 1,
-  "like": 0,
-  "rt": 0,
-  "view": 1613,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120312031559483495",
   "src": "fxtwitter-v2"
  }
 ]

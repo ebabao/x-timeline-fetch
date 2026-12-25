@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136276441495109944",
+  "time": "Fri Dec 25 01:42:48 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 日本总务省今日公布的数据显示，首都东京12月份剔除生鲜食品的CPI同比上涨 3.1%，高于11月份修正后的 2.8%，创下2025年6月以来的最快涨幅。数据略低于3.2%的预期。\n\n东京CPI可被视为日本全国CPI的领先指标，进一步印证了持续的通胀压力。\n\n虽然全球油价下跌，但日本以日元计价的原油进口价格上月仍创下历史新高。日元再度走弱或将加重家庭生活成本负担。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 752,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaWTYrHaQAAQOni.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136276441495109944",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136263829738938870",
   "time": "Fri Dec 25 00:52:41 +0000 2026",
   "user": "fxtrader",
@@ -8142,21 +8159,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123357064831631772",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123356259638542403",
-  "time": "Thu Nov 19 10:02:37 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "法新社记者Aurelia End：中俄美三方会议于下午5:50结束，下午5:57车队向机场移动。",
-  "reply": 1,
-  "like": 17,
-  "rt": 0,
-  "view": 6778,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123356259638542403",
   "src": "fxtwitter-v2"
  }
 ]
