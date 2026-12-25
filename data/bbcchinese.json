@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136504336448430113",
+  "time": "Fri Dec 25 16:48:22 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "“科技的炽热光芒愈发耀眼，我们绝不能让它掩盖所有光芒中最明亮的一道：我们内心的人性之光”——英王查尔斯三世 https://bbc.in/4fQxaPt",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 3214,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2136504336448430113",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136465246558556328",
   "time": "Fri Dec 25 14:13:03 +0000 2026",
   "user": "bbcchinese",
@@ -7927,21 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120523682036723968",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120520648669712453",
-  "time": "Wed Nov 11 14:14:54 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "一名曾被控为中国从事间谍活动的英国男子告诉BBC，他成为了英国警方及情报部门“方便拿来顶罪的替罪羊”。他认为，当局希望借此让外国间谍活动构成的威胁受到更多关注。\nhttps://bbc.in/4iRdP1i",
-  "reply": 0,
-  "like": 2,
-  "rt": 1,
-  "view": 1882,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120520648669712453",
   "src": "fxtwitter-v2"
  }
 ]
