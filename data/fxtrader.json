@@ -1,5 +1,23 @@
 [
  {
+  "id": "2136783568504607174",
+  "time": "Sat Dec 26 11:17:56 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "声湃的创始人 @zhufengme  解释采取行动屏蔽Claude的原因——过去一年多来，越来越频繁地观察到Claude旗下自动化爬虫对声湃内容进行大规模、高强度的抓取。所有与Claude相关的音频请求中，超过99.2%都是美国云机房里的自动化爬虫，而非真实听众。\n\n“当一家AI公司可以无限制地获取中文创作者的音频、文案与平台算力沉淀的结构化数据，用于训练、蒸馏并完善其高度封闭的商业模型，却既因地区限制无法为这些创作者及其核心受众提供发现与流量回馈，又在行业层面大搞「只许自己加速、不许他人研究」的双标封闭时，这种单向的数据流动显然既缺乏合理性，也违背了最起码的商业与生态伦理。”\nhttps://x.com/zhufengme/status/2135308128698941447",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 951,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hadf4hMaMAAxwcJ.jpg?name=orig",
+   "https://pbs.twimg.com/media/Hadg5MxaYAAozDZ.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2136783568504607174",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136778835177906507",
   "time": "Sat Dec 26 10:59:08 +0000 2026",
   "user": "fxtrader",
@@ -8149,21 +8167,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123372675750141995",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123372418853224651",
-  "time": "Thu Nov 19 11:06:49 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "习近平：今天的中俄美元首会晤是积极的、建设性的，也是富有成果的，三国在维护世界和平上看法是一致的。我们都认为合作是应对挑战的必由之路，要基于共同利益加强合作，以合作促和平、谋共赢。今天三国会晤播下的种子，必将生根发芽、开花结果。\n\n中俄美三国要落实好会晤共识，继续加强沟通，以对话聚共识，以担当迎挑战，以合作促和平，共同推动建设一个更加美好的世界。",
-  "reply": 0,
-  "like": 8,
-  "rt": 3,
-  "view": 4193,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123372418853224651",
   "src": "fxtwitter-v2"
  }
 ]
