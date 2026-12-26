@@ -1,5 +1,22 @@
 [
  {
+  "id": "2136673179485802668",
+  "time": "Sat Dec 26 03:59:18 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "2026年是动荡的一年。世界多地爆发冲突、天灾频传，人们对AI潜在风险也越来越忧虑。但今年也有一些带来希望的消息。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 500,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2136672996404441088/vid/avc1/608x1080/qmr-myHevs9cBARZ.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2136673179485802668",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136636478792810621",
   "time": "Sat Dec 26 01:33:27 +0000 2026",
   "user": "bbcchinese",
@@ -7925,23 +7942,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120710972763525402",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120683646755782676",
-  "time": "Thu Nov 12 01:02:36 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "BBC Eye最新一项调查揭露，一名现任顶尖模特经纪人曾与在欧洲发掘的女性签约，随后又将她们安排去为杰弗里·爱泼斯坦（Jeffrey Epstein）工作。\n\n杰夫·富勒（Jeff Fuller）曾任美国“MC Squared”公司总裁，该公司曾获爱泼斯坦秘密注资；在司法部公布的文件中，他的名字出现了200多次。",
-  "reply": 5,
-  "like": 10,
-  "rt": 1,
-  "view": 13451,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120683292790075392/vid/avc1/608x1080/xtanCEEJAQjWZYV9.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120683646755782676",
   "src": "fxtwitter-v2"
  }
 ]
