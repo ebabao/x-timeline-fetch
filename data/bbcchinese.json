@@ -1,5 +1,20 @@
 [
  {
+  "id": "2136726220939178093",
+  "time": "Sat Dec 26 07:30:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "🪄 时隔25年，霍格沃茨再次打开大门！新版《哈利波特》电视剧首播，有粉丝感动落泪，盛赞新剧更忠于原著，也有剧评人认为它失去了电影版的魔力。你又怎么看？⚡\nhttps://bbc.in/4m9fna1",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 480,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2136726220939178093",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136711126482092418",
   "time": "Sat Dec 26 06:30:05 +0000 2026",
   "user": "bbcchinese",
@@ -7923,23 +7938,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120788792948728047",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120771517500010543",
-  "time": "Thu Nov 12 06:51:46 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国国防部长皮特·赫格塞斯（Pete Hegseth）等一行人周三（11月11日）在阿灵顿国家公墓的无名战士墓前，遭到一名卫兵出言喝斥。\n\n当时，他们参加完一场纪念退伍军人节的献花圈仪式。赫格塞斯与众人一起拍照，期间有人笑了出来，随即引来负责守卫墓地的美国陆军卫兵大声喝止。",
-  "reply": 62,
-  "like": 777,
-  "rt": 69,
-  "view": 112380,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120771056080408576/vid/avc1/1080x1920/B4m7UXf3dUml3RRY.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120771517500010543",
   "src": "fxtwitter-v2"
  }
 ]
