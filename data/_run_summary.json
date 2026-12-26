@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-26T14:47:41Z",
+ "ran_at": "2026-12-26T15:17:38Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -236,10 +236,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 323,
-   "cn": 293,
-   "cn_new": 0
+   "new": 1,
+   "total": 324,
+   "cn": 294,
+   "cn_new": 1
   },
   {
    "handle": "octopusycc",
