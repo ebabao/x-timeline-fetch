@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-26T17:49:42Z",
+ "ran_at": "2026-12-26T18:17:53Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -32,10 +32,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 2,
    "total": 500,
    "cn": 490,
-   "cn_new": 0
+   "cn_new": 2
   },
   {
    "handle": "CrushTheShorts",
@@ -309,8 +309,8 @@
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 376,
+   "new": 2,
+   "total": 378,
    "cn": 0,
    "cn_new": 0
   },
