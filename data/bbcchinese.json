@@ -1,5 +1,37 @@
 [
  {
+  "id": "2137043315702866050",
+  "time": "Sun Dec 27 04:30:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "韩剧和《黑白大厨》等节目让韩国料理风靡全球，但在本土，因为食材成本上涨、员工青黄不接、疫情后外卖文化、预制菜盛行等因素，传统韩式餐厅越来越难以生存。\nhttps://bbc.in/4AFOxKh",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 2949,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137043315702866050",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137041121016434962",
+  "time": "Sun Dec 27 04:21:22 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "三年前，两位朋友在工作时滑TikTok，意外发现一股正在兴起的食品潮流：酸黄瓜。\n\n受到Z世代越来越热衷这款零食的启发，她们决定创立自己的酸黄瓜品牌。",
+  "reply": 1,
+  "like": 4,
+  "rt": 0,
+  "view": 3753,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137040802903638016/vid/avc1/608x1080/0LSRQQT3rGhzECnR.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137041121016434962",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137024475375796720",
   "time": "Sun Dec 27 03:15:13 +0000 2026",
   "user": "bbcchinese",
@@ -7906,36 +7938,6 @@
    "https://video.twimg.com/amplify_video/2120871264671944704/vid/avc1/720x1280/Apchd5B-S0ZiPQBk.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120872584237773195",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120852522889892023",
-  "time": "Thu Nov 12 12:13:39 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中美之间的博弈可能会对能源成本产生重大影响，但谁会最终获胜？https://bbc.in/4exBGli",
-  "reply": 6,
-  "like": 7,
-  "rt": 2,
-  "view": 18183,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120852522889892023",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120831457870369021",
-  "time": "Thu Nov 12 10:49:57 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "数以万计民众参与这场由西班牙主要工会发起的工业行动，抗议住房问题及生活成本高涨。https://bbc.in/4iQ9yv6",
-  "reply": 3,
-  "like": 8,
-  "rt": 0,
-  "view": 6318,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120831457870369021",
   "src": "fxtwitter-v2"
  }
 ]
