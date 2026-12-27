@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137066019126464993",
+  "time": "Sun Dec 27 06:00:18 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "这款搭载人工智能的眼镜内建镜头，已成为全球消费者团体隐私疑虑的焦点，但这是迄今对该产品最严厉的限制之一。https://bbc.in/4Ds98EK",
+  "reply": 1,
+  "like": 1,
+  "rt": 1,
+  "view": 3163,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137066019126464993",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137043315702866050",
   "time": "Sun Dec 27 04:30:05 +0000 2026",
   "user": "bbcchinese",
@@ -7921,23 +7936,6 @@
    "https://pbs.twimg.com/media/HW7gRU0aQAAiBGa.jpg?name=orig"
   ],
   "url": "https://x.com/bbcchinese/status/2120879076051390787",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120872584237773195",
-  "time": "Thu Nov 12 13:33:22 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "英国议会前研究员克里斯·卡什（Chris Cash）接受BBC采访，谈及自己被指控为中国从事间谍活动一事，并提供了数千则与此案密切相关的讯息纪录。\n\n2023年，卡什与他的朋友克里斯·贝里（Chris Berry）因涉嫌为中国从事间谍活动而被捕，但去年此案突然被撤诉，两人也获判无罪。",
-  "reply": 4,
-  "like": 21,
-  "rt": 2,
-  "view": 23139,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2120871264671944704/vid/avc1/720x1280/Apchd5B-S0ZiPQBk.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120872584237773195",
   "src": "fxtwitter-v2"
  }
 ]
