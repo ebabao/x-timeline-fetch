@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137009340829650954",
+  "time": "Sun Dec 27 02:15:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "从柏林墙倒塌、苏联解体，到今天中国与俄罗斯面临的挑战，BBC世界事务编辑约翰·辛普森以60年采访经历，剖析看似坚不可摧的强权为什么可能比想象中更脆弱。\nhttps://bbc.in/4AInqOQ",
+  "reply": 0,
+  "like": 1,
+  "rt": 1,
+  "view": 456,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137009340829650954",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2136726220939178093",
   "time": "Sat Dec 26 07:30:04 +0000 2026",
   "user": "bbcchinese",
@@ -7923,21 +7938,6 @@
    "https://video.twimg.com/amplify_video/2120805953079844864/vid/avc1/608x1080/OAd4pWhMf8cULRz3.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2120805999485546813",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120788792948728047",
-  "time": "Thu Nov 12 08:00:25 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "卷入婚外情、被指涉入中国间谍活动的女子黄乐（音译）据报已经返回中国。近年来，她曾十次入境美国、八次入境台湾。https://bbc.in/4f6toB1",
-  "reply": 13,
-  "like": 40,
-  "rt": 4,
-  "view": 21851,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120788792948728047",
   "src": "fxtwitter-v2"
  }
 ]
