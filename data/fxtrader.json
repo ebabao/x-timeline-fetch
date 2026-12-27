@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137329827946668057",
+  "time": "Sun Dec 27 23:28:35 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普表示，他不会签署《芯片法案》，但会“允许这项错误的立法继续推进”。这一切，仅仅是为了让某些参议员虚张声势，展示他们有多么「强硬」。现在，几乎所有的芯片都是在中国（台湾！）制造的。我们原本可以让全球超过50%的芯片在美国本土生产。由于这项充满敌意和侮辱性的立法，这一切以及规模最大的一笔农产品订单都将化为乌有！中国最终将自行制造芯片，完全不再像现在这样依赖美国。",
+  "reply": 6,
+  "like": 10,
+  "rt": 1,
+  "view": 3707,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HalQ2eWa0AAVkMp.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137329827946668057",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137069033434616019",
   "time": "Sun Dec 27 06:12:17 +0000 2026",
   "user": "fxtrader",
@@ -8152,21 +8169,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123434329003245935",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123431912429764878",
-  "time": "Thu Nov 19 15:03:14 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Anthropic美国IPO首日有望高开20%至100美元。 $ANT",
-  "reply": 2,
-  "like": 4,
-  "rt": 0,
-  "view": 4068,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123431912429764878",
   "src": "fxtwitter-v2"
  }
 ]

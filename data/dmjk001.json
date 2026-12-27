@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137330701699813759",
+  "time": "Sun Dec 27 23:32:03 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "特朗普：我不会签署《2026 年出口管制现代化法案》，因为它没有必要，而且会严重损害我们与中国的关系——在对待中国的问题上，没有人比唐纳德·J·特朗普总统更强硬。\n因此，我会允许这项错误的立法继续推进，但不会签署它，因为它对我们的国家和国家安全来说太糟糕、太危险了。",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 1017,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HalSx8PbgAAs2zq.png?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2137330701699813759",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137158487776059781",
   "time": "Sun Dec 27 12:07:44 +0000 2026",
   "user": "dmjk001",
@@ -8207,23 +8224,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/dmjk001/status/2119684511550337122",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119667938978582604",
-  "time": "Mon Nov 09 05:46:32 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：英伟达 CEO 承认婚外情，与此前关于关系的表态相矛盾",
-  "reply": 0,
-  "like": 2,
-  "rt": 1,
-  "view": 3984,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWqSsGXb0AAe19y.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2119667938978582604",
   "src": "fxtwitter-v2"
  }
 ]
