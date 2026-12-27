@@ -1,14 +1,14 @@
 {
- "ran_at": "2026-12-27T13:47:39Z",
+ "ran_at": "2026-12-27T14:18:15Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 8,
    "total": 500,
-   "cn": 490,
-   "cn_new": 34
+   "cn": 489,
+   "cn_new": 7
   },
   {
    "handle": "dmjk001",
@@ -237,8 +237,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 333,
-   "cn": 303,
+   "total": 334,
+   "cn": 304,
    "cn_new": 1
   },
   {
