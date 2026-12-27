@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137081065286091046",
+  "time": "Sun Dec 27 07:00:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "在日本别府市的铁轮地区，过去的旅客会在当地住上好几周，泡温泉，还用地热蒸汽做饭。现在，当地旅馆老板正试着调整这项传统，让它融入现代生活。\nhttps://bbc.in/4DgIjTD",
+  "reply": 1,
+  "like": 1,
+  "rt": 1,
+  "view": 2826,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137081065286091046",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137066019126464993",
   "time": "Sun Dec 27 06:00:18 +0000 2026",
   "user": "bbcchinese",
@@ -7919,23 +7934,6 @@
    "https://pbs.twimg.com/media/HW7lPUTbcAAfur_.jpg?name=orig"
   ],
   "url": "https://x.com/bbcchinese/status/2120884678781788359",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120879076051390787",
-  "time": "Thu Nov 12 13:59:10 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "【最新消息】英伟达（Nvidia）董事会宣布，黄仁勋已辞去他在该公司的首席执行官职务。",
-  "reply": 231,
-  "like": 1111,
-  "rt": 122,
-  "view": 270203,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW7gRU0aQAAiBGa.jpg?name=orig"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120879076051390787",
   "src": "fxtwitter-v2"
  }
 ]
