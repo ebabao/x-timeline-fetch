@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137301633490936271",
+  "time": "Sun Dec 27 21:36:33 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "$GOOGL - GOOGLE RESTRICTS GEMINI OVER ENCRYPTION-BREAKING RISKS\n\nGoogle DeepMind is rolling out new safeguards for its Gemini Carbon and Neon models to prevent their use in breaking widely deployed encryption systems, Reuters reports.\n\nGoogle will also tighten its AI usage policy while continuing to allow defensive cybersecurity and post-quantum cryptography work.\n\nThe move follows an NSA warning that undisclosed AI breakthroughs pose a significant threat to sensitive information systems.\n\nMajor technology companies are urging an accelerated transition to post-quantum encryption.",
+  "reply": 14,
+  "like": 89,
+  "rt": 10,
+  "view": 39480,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2137301633490936271",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137277026255933847",
   "time": "Sun Dec 27 19:58:46 +0000 2026",
   "user": "DeItaone",
