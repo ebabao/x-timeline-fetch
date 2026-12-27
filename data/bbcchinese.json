@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137096174125371787",
+  "time": "Sun Dec 27 08:00:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "乌克兰军人表示，对于在如此残酷、危机四伏的环境中作战的士兵而言，暂时停火带来了喘息机会，让他们得以撤离伤员、运回阵亡者遗体、向前线运送弹药，以及最重要的是，轮换进出“杀戮区”的士兵。https://bbc.in/4AP3ry3",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 3325,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137096174125371787",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137081065286091046",
   "time": "Sun Dec 27 07:00:05 +0000 2026",
   "user": "bbcchinese",
@@ -7917,23 +7932,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2120895055682531757",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120884678781788359",
-  "time": "Thu Nov 12 14:21:26 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "英伟达（辉达）董事会宣布，该公司首席执行官黄仁勋已经辞职。\n\n董事会表示，科莱特·克雷斯（Colette Kress）已同意出任临时首席执行官。她此前一直担任英伟达执行副总裁兼首席财务官。\n\n阅读报导：https://bbc.in/4khNmwh",
-  "reply": 64,
-  "like": 275,
-  "rt": 40,
-  "view": 70167,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW7lPUTbcAAfur_.jpg?name=orig"
-  ],
-  "url": "https://x.com/bbcchinese/status/2120884678781788359",
   "src": "fxtwitter-v2"
  }
 ]
