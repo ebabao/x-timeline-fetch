@@ -1,5 +1,38 @@
 [
  {
+  "id": "2137493583875964955",
+  "time": "Mon Dec 28 10:19:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 LSEG Lipper数据显示，截至12月23日当周，美股投资者当周净买入美国股票基金344.5亿美元，创下自11月18日以来最大单周净买入规模。\n\n大盘股基金当周吸引561.9亿美元，创下自6月24日以来最大流入规模。\n\n小盘股基金净流出71.5亿美元，从中盘股基金撤出20亿美元。\n\n科技行业基金流出59.8亿美元，创下自11月25日以来最大单周流出规模。\n\n医疗保健和金融行业基金也分别录得13.7亿美元和10.9亿美元的净卖出。",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 1897,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137493583875964955",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137489241416618246",
+  "time": "Mon Dec 28 10:02:02 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#突发 新加坡警察部队表示，Megaspeed International今日被正式起诉，面临两项刑事指控，其中涉及576台搭载英伟达芯片的服务器，总价值约1.6184亿美元。\n\nMegaspeed涉嫌与新加坡企业Aperia International合谋，将服务器非法转移给Superphi。\n\n目前新加坡方面已有5名个人、7家公司因这起案件被起诉。",
+  "reply": 2,
+  "like": 7,
+  "rt": 2,
+  "view": 4460,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaniTU1bUAEL81f.jpg?name=orig",
+   "https://pbs.twimg.com/media/HanivubaIAABiOv.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137489241416618246",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137473148794843645",
   "time": "Mon Dec 28 08:58:05 +0000 2026",
   "user": "fxtrader",
@@ -8141,40 +8174,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123751374236373400",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123706202895077464",
-  "time": "Fri Nov 20 09:13:09 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "市场监管总局：对百度（香港）有限公司收购欢聚集团部分业务违法实施经营者集中案作出行政处罚决定，对百度香港处以50万元人民币罚款。",
-  "reply": 2,
-  "like": 5,
-  "rt": 1,
-  "view": 3173,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXjrBmCaYAAEKRF.png?name=orig",
-   "https://pbs.twimg.com/media/HXjrO24agAAv0tt.png?name=orig",
-   "https://pbs.twimg.com/media/HXjrdWUbcAAM4cc.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123706202895077464",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123703420469268884",
-  "time": "Fri Nov 20 09:02:06 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 Anthropic盘前股价报91.21美元，下跌6.4%。\n$ANT",
-  "reply": 3,
-  "like": 7,
-  "rt": 0,
-  "view": 3289,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123703420469268884",
   "src": "fxtwitter-v2"
  }
 ]
