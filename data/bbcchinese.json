@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137450828260679917",
+  "time": "Mon Dec 28 07:29:24 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "【最新消息】美国总统特朗普（Donald Trump；川普）称，美军已按照其指示，对古巴策动攻击。\n\nhttps://bbc.in/4Dnh6ii",
+  "reply": 4,
+  "like": 27,
+  "rt": 3,
+  "view": 10714,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137450828260679917",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137443442405814480",
   "time": "Mon Dec 28 07:00:03 +0000 2026",
   "user": "bbcchinese",
@@ -7919,23 +7934,6 @@
    "https://pbs.twimg.com/media/HW_OPe7bcAE2eog.jpg?name=orig"
   ],
   "url": "https://x.com/bbcchinese/status/2121141075104637157",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121117231782437116",
-  "time": "Fri Nov 13 05:45:31 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "黄仁勋黯然辞职后，英伟达能重回正轨吗？\n\n科技巨头英伟达董事会表示，执行长黄仁勋已辞去职务，财务长科莱特·克雷斯则获任命为临时执行长。",
-  "reply": 6,
-  "like": 12,
-  "rt": 3,
-  "view": 6663,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2121116504825683968/vid/avc1/1080x1920/HkFgzsfsOi2qGaRd.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2121117231782437116",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,37 @@
 [
  {
+  "id": "2137449013054181378",
+  "time": "Mon Dec 28 07:22:11 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "https://x.com/i/article/2137447530300682240",
+  "reply": 2,
+  "like": 6,
+  "rt": 2,
+  "view": 4788,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137449013054181378",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137448294913905058",
+  "time": "Mon Dec 28 07:19:20 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#突发 特朗普刚刚宣布，美军对古巴发动了精确打击，旨在摧毁其规模巨大的进攻性无人机和导弹计划，摧毁了位于哈瓦那港的军事设施和海军造船厂，“古巴政权一直在那里建造、组装和测试各种两栖和空中攻击型无人机，这些无人机可能直接威胁美国。”\n“对古巴的打击取得了彻底的成功，所有进攻性武器（数量众多）均已被摧毁。如果古巴胆敢对美国采取任何进攻行动，我们将对其发起更加强大和严厉的反击。我们已做好充分准备，随时可以行动！古巴不可能在不付出代价的情况下建造和储存强大的武器。古巴官员与其把钱花在武器上，不如集中精力帮助他们伟大的人民。自1959年1月1日起，68年来，古巴人民遭受酷刑、监禁、杀戮、饥饿等种种苦难，其程度堪比世界上极少数国家的人民。这是一个残酷的独裁政权，绝不能被允许继续存在。美国随时准备、愿意且有能力帮助古巴获得自由、幸福和成功。”",
+  "reply": 5,
+  "like": 28,
+  "rt": 3,
+  "view": 13941,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ham9cqKasAAgWLJ.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137448294913905058",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137446280326688929",
   "time": "Mon Dec 28 07:11:19 +0000 2026",
   "user": "fxtrader",
@@ -8143,38 +8175,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123670850889298150",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123668167205814409",
-  "time": "Fri Nov 20 06:42:01 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "又一家公司加入到AI基建IPO延期潮。原计划在美国纳斯达克上市的新加坡数据中心运营商DayOne，据悉暂停了上市计划。字节跳动是公司最大的客户。\n\n在此之前，澳大利亚数据中心Firmus Technologies撤回了上市计划；\n黑石旗下的数据中心运营商AirTrunk将新加坡REIT IPO推迟至明年；\n菲律宾电信集团旗下的VITRO REIT将IPO推迟至明年；\n软银旗下的能源及AI数据中心开发企业SB Energy推迟至12月或明年。\n英国Nscale将纽约上市的计划推迟至明年。\n\n#观察 资本开支巨大且尚未产生现金流的公司，正在面临市场惩罚。 且在长债收益率上升的预期下，REIT的吸引力下降。",
-  "reply": 0,
-  "like": 7,
-  "rt": 1,
-  "view": 3386,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXjGdXsaUAAkpyg.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123668167205814409",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123636696613048327",
-  "time": "Fri Nov 20 04:36:58 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国创业板指（KOSDAQ） 触发SideCar",
-  "reply": 2,
-  "like": 5,
-  "rt": 0,
-  "view": 4469,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123636696613048327",
   "src": "fxtwitter-v2"
  }
 ]
