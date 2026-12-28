@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137552757922070707",
+  "time": "Mon Dec 28 14:14:25 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "五角大楼将长鑫存储CXMT从名单中移除的官方文件",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1399,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Haock0gbAAADT3h.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2137552757922070707",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137490519161004241",
   "time": "Mon Dec 28 10:07:07 +0000 2026",
   "user": "dmjk001",
@@ -8209,21 +8226,6 @@
    "https://pbs.twimg.com/media/HWu2uppWAAA1quM.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2119989025167610269",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119987937139888620",
-  "time": "Tue Nov 10 02:58:06 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "英伟达据悉有意放缓芯片订单\n据报道援引供应链消息称，英伟达近期有意放缓芯片订单，其砍单风险有所上升，台积电、日月光等上游供应链企业或将受到影响。不过，英伟达释放的产能有利于AMD以及博通、联发科等ASIC阵营厂商获得更多产能支持。ASIC厂商人士表示，只要台积电能够提供产能，终端客户均有意愿全数承接。 （台湾工商时报）",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 1141,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/dmjk001/status/2119987937139888620",
   "src": "fxtwitter-v2"
  }
 ]
