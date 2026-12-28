@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137413248466997384",
+  "time": "Mon Dec 28 05:00:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统唐纳德·特朗普表示，他不会签署一项将进一步收紧人工智慧晶片出口限制的法案，称这项法案“没有必要”，并认为它将对美中关系造成“严重损害”。https://bbc.in/4APQpA5",
+  "reply": 2,
+  "like": 2,
+  "rt": 0,
+  "view": 3767,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137413248466997384",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137398133420429613",
   "time": "Mon Dec 28 04:00:00 +0000 2026",
   "user": "bbcchinese",
@@ -7919,21 +7934,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2121071219164242094",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121038859719078315",
-  "time": "Fri Nov 13 00:34:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "财务长科莱特·克雷斯将暂时接替黄仁勋，但还有几个人被认为是可能的正式接班人。\nhttps://www.bbc.com/zhongwen/articles/cm894lw1925eo/simp",
-  "reply": 7,
-  "like": 6,
-  "rt": 2,
-  "view": 4765,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121038859719078315",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137409970597671313",
+  "time": "Mon Dec 28 04:47:02 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "来自支付、银行、企业等多方信源表示，近期国内部分企业OA（办公自动化）、ERP（企业资源计划）等系统被入侵，黑客伪造支付指令，利用银企直联等渠道窃取企业账户资金，造成损失。\n\n随着相关系统被入侵，财务软件公司金蝶与某股份行的银企直联接口被攻破，企业损失金额合计已超过千万元。\n（财经）",
+  "reply": 2,
+  "like": 15,
+  "rt": 0,
+  "view": 4804,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hama1GnakAAdlKK.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137409970597671313",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137408969660624961",
   "time": "Mon Dec 28 04:43:04 +0000 2026",
   "user": "fxtrader",
@@ -8155,23 +8172,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123603996325937548",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123601207826825415",
-  "time": "Fri Nov 20 02:15:57 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "NBC在深圳三方峰会后采访了特朗普，特朗普对这次会谈给出很高评价，称满分10分的话，这次打12分，会谈非常成功。\n\n乌克兰战争是本次会谈的主要议题，几乎没有讨论伊朗。\n\n和习近平讨论了AI领域的一些限制性措施（通稿未提及），也谈及中国是否会购买更多美国农产品的问题。\nhttps://x.com/fxtrader/status/1983758361859436859",
-  "reply": 1,
-  "like": 4,
-  "rt": 1,
-  "view": 4420,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123598484461010944/vid/avc1/1920x1080/3iZgBOKb53tF5y7F.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2123601207826825415",
   "src": "fxtwitter-v2"
  }
 ]
