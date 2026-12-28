@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137458457523749343",
+  "time": "Mon Dec 28 07:59:42 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#后续 CNN消息，美国与古巴两国官员已进行沟通，目前传达的信息是，美国目前暂无进一步发动打击的计划，除非古巴进行报复。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 2481,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137458457523749343",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137449013054181378",
   "time": "Mon Dec 28 07:22:11 +0000 2026",
   "user": "fxtrader",
@@ -8160,21 +8175,6 @@
    "https://pbs.twimg.com/media/HXjJql-bEAAKO3n.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123672684789977552",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123670850889298150",
-  "time": "Fri Nov 20 06:52:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 临近收盘，多只热门宽基ETF再度放量。上证50指数快速拉升转涨，抹去超过2%的跌幅，多只红利股逆势拉升。",
-  "reply": 1,
-  "like": 6,
-  "rt": 0,
-  "view": 1571,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123670850889298150",
   "src": "fxtwitter-v2"
  }
 ]

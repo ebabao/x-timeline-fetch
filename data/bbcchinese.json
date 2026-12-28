@@ -1,5 +1,23 @@
 [
  {
+  "id": "2137460044358651995",
+  "time": "Mon Dec 28 08:06:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普（Donald Trump；川普）称，美军已按照其指示，对古巴策动攻击。\n\n特朗普于美东时间星期一（12月28日）凌晨在“真相社交”（TRUTH Social）发文称：“美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。”\n\n特朗普声称，攻击行动“彻底成功”，美方已清除古方“数量相当庞大”的武器。\n\n目前未知攻击对古巴造成的破坏情况，但古巴总统米格尔·迪亚斯—卡内尔（Miguel Díaz-Canel）稍早前表示，面对“潜在的侵略危险”，古巴不会投降。",
+  "reply": 1,
+  "like": 18,
+  "rt": 4,
+  "view": 6261,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HanIkZcbEAAdbSf.jpg?name=orig",
+   "https://pbs.twimg.com/media/HanIk2ebkAAuPw9.jpg?name=orig"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137460044358651995",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137450828260679917",
   "time": "Mon Dec 28 07:29:24 +0000 2026",
   "user": "bbcchinese",
@@ -7917,23 +7935,6 @@
    "https://pbs.twimg.com/media/HW_RmNmaAAAGyv3.jpg?name=orig"
   ],
   "url": "https://x.com/bbcchinese/status/2121144411124105592",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121141075104637157",
-  "time": "Fri Nov 13 07:20:15 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "微软系统大规模中断，包括Teams、Outlook、Copilot在内的服务都出现“连线问题”，也影响OpenAI、Anthropic等AI服务连线。\n\n据报全球数以万计用户受影响，范围涵盖美国、日本、香港、台湾、新加坡等。监测网站Downdetector数据显示，这次微软服务中断在大约一小时内波及74个国家。\n\n微软在X平台表示，这次中断的原因是多部伺服器“意外无法使用”，令其余系统承受压力；公司正在抢修并已有“正面成果”，但警告部分已恢复的服务“可能再次失去回应”。\n\n阅读报导：https://bbc.in/4BUDTkF",
-  "reply": 6,
-  "like": 4,
-  "rt": 2,
-  "view": 3081,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW_OPe7bcAE2eog.jpg?name=orig"
-  ],
-  "url": "https://x.com/bbcchinese/status/2121141075104637157",
   "src": "fxtwitter-v2"
  }
 ]
