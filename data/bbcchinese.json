@@ -1,5 +1,35 @@
 [
  {
+  "id": "2137549173226373252",
+  "time": "Mon Dec 28 14:00:11 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "“捏捏乐”软胶玩具成为今年最热门的玩具潮流之一，热潮最初由儿童带起，如今连成年人也纷纷加入。https://bbc.in/4ulU47t",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 551,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137549173226373252",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137534133307879702",
+  "time": "Mon Dec 28 13:00:25 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山体滑坡（山泥倾泻），造成至少12人死亡，交通亦受到阻碍。https://bbc.in/4ajZ4zZ",
+  "reply": 1,
+  "like": 8,
+  "rt": 1,
+  "view": 9638,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137534133307879702",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137519705900327353",
   "time": "Mon Dec 28 12:03:05 +0000 2026",
   "user": "bbcchinese",
@@ -7899,40 +7929,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2121224823120572726",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121213446977184037",
-  "time": "Fri Nov 13 12:07:50 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "他是全球科技界最具影响力的人物之一，一手将英伟达（辉达）推上全球市值最高企业的宝座，成为AI革命的核心推手。\n\n黄仁勋曾凭着独特魅力与商业眼光，在科技界似乎“呼风唤雨”。那么，黄仁勋的突然离场意味着什么？",
-  "reply": 5,
-  "like": 10,
-  "rt": 1,
-  "view": 6525,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2121211049353609216/vid/avc1/1080x1920/n2bUyWgEzYaWUk_A.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2121213446977184037",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121198648541560914",
-  "time": "Fri Nov 13 11:09:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "黄仁勋的婚外情风波意外地在网络上引发了一场玩梗和创作热潮。但这也引发了一些华人的不安，认为这是一种歧视。\n\n有网民表示失望：大家没有去声讨科技巨头的男性CEO们，反而借机继续嘲笑亚裔女性。还有人追问：“黄仁勋出轨已经辞职，那么爱泼斯坦名单上的人呢？”\n\n阅读报导：https://bbc.in/3WzY1sk",
-  "reply": 5,
-  "like": 20,
-  "rt": 3,
-  "view": 4878,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXAC6craQAAxv1X.jpg?name=orig"
-  ],
-  "url": "https://x.com/bbcchinese/status/2121198648541560914",
   "src": "fxtwitter-v2"
  }
 ]
