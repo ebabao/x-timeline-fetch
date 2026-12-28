@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137345056675664209",
+  "time": "Mon Dec 28 00:29:06 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。 https://bbc.in/4ugVFLw",
+  "reply": 1,
+  "like": 5,
+  "rt": 2,
+  "view": 2650,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137345056675664209",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137096174125371787",
   "time": "Sun Dec 27 08:00:07 +0000 2026",
   "user": "bbcchinese",
@@ -7917,21 +7932,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2121015197267550394",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120895055682531757",
-  "time": "Thu Nov 12 15:02:40 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "财务长科莱特·克雷斯将暂时接替黄仁勋，但还有几个人被认为是可能的正式接班人。",
-  "reply": 8,
-  "like": 27,
-  "rt": 1,
-  "view": 32364,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2120895055682531757",
   "src": "fxtwitter-v2"
  }
 ]

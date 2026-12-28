@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137343492993212870",
+  "time": "Mon Dec 28 00:22:53 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "马来亚银行新加坡公告表示，发生网络安全事件，影响其Maybank2u SG网上银行平台。约有1160名客户受到未经授权活动的影响。\n\n银行表示，将向138名遭遇未经授权资金转账的客户退还损失，涉及金额22.7万新元（17.464万美元）。自12月25日起，网上银行访问受限，手机银行、银行卡和ATM服务仍然可用。",
+  "reply": 3,
+  "like": 8,
+  "rt": 0,
+  "view": 3954,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137343492993212870",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137329827946668057",
   "time": "Sun Dec 27 23:28:35 +0000 2026",
   "user": "fxtrader",
@@ -8154,21 +8169,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123461511280783610",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123434329003245935",
-  "time": "Thu Nov 19 15:12:50 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "持有Anthropic股票的封闭式基金在Anthropic上市前股价下跌，Fundrise Innovation Fund下跌8.6%，Destiny Tech100下跌4.8%。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 513,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123434329003245935",
   "src": "fxtwitter-v2"
  }
 ]
