@@ -1,5 +1,38 @@
 [
  {
+  "id": "2137418432606065020",
+  "time": "Mon Dec 28 05:20:40 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "FT：OpenAI营收增长放缓，落后于自设的四季度目标。\nOpenAI的投资者表示，如果该公司希望明年成功实现估值超过1万亿美元的IPO，就必须削减成本，并证明其能够将庞大的用户群转化为实际收入。知情人士透露，自今年夏季年化营收达到500亿美元以来，OpenAI的营收增长速度已经放缓，且第四季度业绩未达到公司自身设定的目标。\n知情人士透露，OpenAI今年6月已秘密提交IPO相关文件，但目前将上市目标调整至2027年上半年。OpenAI总裁格雷格·布罗克曼在一份内部备忘录中建议，OpenAI今后的首要任务将从扩大用户规模转向增加营收。",
+  "reply": 0,
+  "like": 7,
+  "rt": 0,
+  "view": 3248,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137418432606065020",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137417672208089297",
+  "time": "Mon Dec 28 05:17:39 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "国家计算机病毒应急处理中心：在境内发现针对Windows平台AI开发环境的木马病毒，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。\n\n相关木马病毒采用ConfuserEx代码保护及敏感数据二次加密，运行后通过延时休眠、反调试、伪造签名证书、进程镂空加载与多级持久化机制等防御规避手段对抗检测。\n\n木马病毒依托加密WebSocket C2及多节点容灾架构维持隐蔽通信，主动避让进程监测工具并可根据GPU温度、系统资源空闲状态等多变量调节挖矿活动强度。\n\n相关木马病毒可窃取谷歌Chrome、微软Edge等主流网络浏览器中保存的Cookie并获取相关网络服务或系统的登录凭据，攻击者可仿冒用户身份登录相关网络服务或系统进而窃取更多敏感信息。",
+  "reply": 0,
+  "like": 10,
+  "rt": 1,
+  "view": 4126,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HamhkQsakAAjJ_J.png?name=orig",
+   "https://pbs.twimg.com/media/HamhyTIbYAAdzl2.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137417672208089297",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137409970597671313",
   "time": "Mon Dec 28 04:47:02 +0000 2026",
   "user": "fxtrader",
@@ -8142,36 +8175,6 @@
    "https://pbs.twimg.com/media/HXiWZHiagAAKo3-.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2123612601016111507",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123610585174769970",
-  "time": "Fri Nov 20 02:53:12 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#讨论 今年内，Anthropic会跌破发行价吗？ $ANT \n（2026年还剩28个交易日）",
-  "reply": 1,
-  "like": 2,
-  "rt": 0,
-  "view": 2160,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123610585174769970",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123603996325937548",
-  "time": "Fri Nov 20 02:27:02 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 上证综指跌幅扩大至2%，深证成指跌2.68%，创业板指跌2.85%。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 821,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123603996325937548",
   "src": "fxtwitter-v2"
  }
 ]
