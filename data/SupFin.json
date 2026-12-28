@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137349373315145922",
+  "time": "Mon Dec 28 00:46:15 +0000 2026",
+  "user": "FinWorld",
+  "name": "金融世界 Financial World",
+  "text": "不要小看@BrandLLM目前仅80个粉丝，它的亲爹@Brand有60万粉丝，在品牌营销赛道，特别是AI/AEO/GEO垂直领域，已遥遥领先。目前所谓GEO，多数到各大AI大模型灌水，到Reddit发软文，或付费修改Wikipedia，这些雕虫小技，很快会被Claude/ChatGPT/Gemini等识破。12月19日，Brand的AI爬虫月请求量刚突破1000万次，仅仅8天后就突破1500万次。Brand月度AI大模型请求量突破1亿次的里程碑，会在2027年发生。接下来，BrandLLM会100%颠覆GEO的格局。",
+  "reply": 1,
+  "like": 2,
+  "rt": 2,
+  "view": 808,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Halj7RvaIAAuctk.jpg?name=orig"
+  ],
+  "url": "https://x.com/FinWorld/status/2137349373315145922",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137330458866405393",
   "time": "Sun Dec 27 23:31:05 +0000 2026",
   "user": "AsiaFinance",
@@ -14,6 +31,23 @@
    "https://video.twimg.com/amplify_video/1718985722248458240/vid/avc1/874x484/YVq5pcphsmSUHSx4.mp4?tag=14"
   ],
   "url": "https://x.com/AsiaFinance/status/2137330458866405393",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137067007564812699",
+  "time": "Sun Dec 27 06:04:14 +0000 2026",
+  "user": "Brand",
+  "name": "BrandAI",
+  "text": "Is The New York Times Liquidating Its Own Brand? Why does The New York Times seem unbothered by the erosion of its own brand? A legacy paper's greatest asset is institutional neutrality, yet its recent coverage of Nvidia and Jensen Huang falls far short of that standard.\n\nIn a single podcast, NYT contributor Jasmine Sun showed a glaring double standard 28 minutes apart. At minute 13, she praised Anthropic CEO Dario Amodei for centralizing power around his personal will to attract talent. At minute 41, she attacked Jensen Huang for concentrating power and engineering a structure so he can never be ousted.\n\nThe actual corporate governance data compiled by @BrandLLM tells the opposite story:\n\nNvidia operates on a strict one-share, one-vote structure, and Huang holds just 3.58%.\n \nAnthropic uses five share classes, with Amodei and his co-founders controlling 50.1% of general voting power via a special Class F share.\n\nThe New York Times itself is controlled by the Sulzberger family, who hold 94.6% of Class B shares and elect roughly 70% of the board.\n\nThe only company without special founder voting rights is the one she accused of entrenching personal power.\n\nFollow the money, and the credibility gap widens. Sun accepted a $50,000 Omidyar Network fellowship, and Omidyar and the Ford Foundation co-funded her magazine Reboot; both bought millions in Anthropic stock in 2024. Yet while on Omidyar's stipend, she defended Anthropic without disclosing the tie, claiming \"completely independent\" journalism. On Anthropic's IPO day, the Times ran her feature, again omitting the link.\n\nThe Guardian, which also takes Omidyar funding, handled it differently. Its Reworked AI series explicitly disclosed Omidyar's Anthropic stake and linked to the announcement. Brand equity in media depends on verifiable neutrality. The Guardian tells readers who funds its work; the Times lets a contributor certify her own independence. Abandoning basic disclosure and normalizing double standards is not just an editorial lapse. It is the slow erosion of an authoritative brand.",
+  "reply": 33,
+  "like": 216,
+  "rt": 33,
+  "view": 36817,
+  "lang": "en",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137066932180602881/vid/avc1/1320x608/lOW67fBE0go2oviG.mp4?tag=29"
+  ],
+  "url": "https://x.com/Brand/status/2137067007564812699",
   "src": "fxtwitter-v2"
  },
  {

@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137355660622983643",
+  "time": "Mon Dec 28 01:11:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "马来亚银行新加坡公告表示，发生网络安全事件，影响其Maybank2u SG网上银行平台。约有1160名客户受到未经授权活动的影响。\n\n银行表示，将向138名遭遇未经授权资金转账的客户退还损失，涉及金额22.7万新元（17.464万美元）。自12月25日起，网上银行访问受限，手机银行、银行卡和ATM服务仍然可用。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 713,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HalpmbjagAA7Pvc.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137355660622983643",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137343492993212870",
   "time": "Mon Dec 28 00:22:53 +0000 2026",
   "user": "fxtrader",
@@ -8154,21 +8171,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123571348689805382",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123461511280783610",
-  "time": "Thu Nov 19 17:00:50 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Anthropic(ANT.O)美股IPO首日开盘价报111.50美元，较IPO发行价83美元上涨34.34%。",
-  "reply": 2,
-  "like": 8,
-  "rt": 1,
-  "view": 2417,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123461511280783610",
   "src": "fxtwitter-v2"
  }
 ]
