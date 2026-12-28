@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137443442405814480",
+  "time": "Mon Dec 28 07:00:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "最近两、三个月，香港几乎每一日都有个人资料外泄事件。由政府部门、金融机构、大专、医院、航空公司、网购平台，一一失守，过百万的个人资料外泄。\n\n这一波严重的网络攻击不只在香港发生，邻近的台湾，以至全球都有份受害。\n\nAI时代下的网络攻击发展速度愈来愈快、愈来愈频密，除了提高防骗意识外，你还可以做这些行动保障自己。",
+  "reply": 0,
+  "like": 6,
+  "rt": 2,
+  "view": 3713,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137411315429941248/vid/avc1/1080x1920/4enYyMEakjbIK_NN.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137443442405814480",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137428370228904406",
   "time": "Mon Dec 28 06:00:09 +0000 2026",
   "user": "bbcchinese",
@@ -7919,21 +7936,6 @@
    "https://video.twimg.com/amplify_video/2121116504825683968/vid/avc1/1080x1920/HkFgzsfsOi2qGaRd.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2121117231782437116",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121087760157069598",
-  "time": "Fri Nov 13 03:48:24 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "微软系统大规模中断，包括Teams、Outlook、Copilot在内的服务都出现“连线问题”，也影响OpenAI、Anthropic等AI服务连线。\nhttps://bbc.in/48QDkLr",
-  "reply": 5,
-  "like": 25,
-  "rt": 2,
-  "view": 14005,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121087760157069598",
   "src": "fxtwitter-v2"
  }
 ]

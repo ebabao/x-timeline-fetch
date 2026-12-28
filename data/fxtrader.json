@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137446280326688929",
+  "time": "Mon Dec 28 07:11:19 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "财经自媒体“兽爷”被微博禁言。\n\n微博讨论迅速将矛头指向兽爷近期的两篇调查报道。一篇是5月发布的《清华天才“崩老头”》，质疑追觅创始人俞浩通过体外孵化大量空壳公司套取地方国资。另一篇是11月的《我疆画地为牢》，聚焦大疆前员工被索赔250万元竞业违约金一事。",
+  "reply": 0,
+  "like": 9,
+  "rt": 0,
+  "view": 2249,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ham7bVebQAAFeo9.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137446280326688929",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137418432606065020",
   "time": "Mon Dec 28 05:20:40 +0000 2026",
   "user": "fxtrader",
@@ -8158,23 +8175,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123636696613048327",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123612601016111507",
-  "time": "Fri Nov 20 03:01:13 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国KOSPI指数日内跌幅扩大至5%，触发SideCar机制，暂停程序化卖出报价的效力5分钟。",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 1061,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXiWZHiagAAKo3-.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123612601016111507",
   "src": "fxtwitter-v2"
  }
 ]

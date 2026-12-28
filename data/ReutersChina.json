@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137443510584238405",
+  "time": "Mon Dec 28 07:00:19 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/?taid=6b320903058468000133f87b&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 531,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2137443510584238405",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137405740532781363",
   "time": "Mon Dec 28 04:30:14 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2119633648441852141",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119626167292506592",
-  "time": "Mon Nov 09 03:00:33 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Trump calls Nvidia's Huang 'honorable,' says he has not discussed allegations with him https://www.reuters.com/world/china/trump-calls-nvidias-huang-honorable-says-he-has-not-discussed-allegations-with-2026-11-08/?taid=6af1375149b1f20001a938e9&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 2,
-  "like": 4,
-  "rt": 2,
-  "view": 2004,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2119626167292506592",
   "src": "fxtwitter-v2"
  }
 ]
