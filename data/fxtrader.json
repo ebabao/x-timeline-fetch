@@ -1,5 +1,56 @@
 [
  {
+  "id": "2137371409265643586",
+  "time": "Mon Dec 28 02:13:49 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#日程 国家统计局发布2027年主要统计信息发布日程表，2026年国民经济和社会发展统计公报将于2027年2月28日9:30公布。",
+  "reply": 1,
+  "like": 0,
+  "rt": 0,
+  "view": 594,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hal34JgbAAAuTon.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137371409265643586",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137370784217854089",
+  "time": "Mon Dec 28 02:11:20 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "国家出入境管理局：2026年12月28日起，将往来港澳人才签注政策实施范围扩大至全国。内地居民中的杰出、科研、文教、卫健、法律和其他6类人才往来港澳开展交流活动，凭有关部门认定材料或符合要求的证明材料，可申请有效期为5年、3年或1年的多次往来港澳人才签注。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1218,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hal2yZGaIAAC1hO.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137370784217854089",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137366729290617230",
+  "time": "Mon Dec 28 01:55:13 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "国家统计局：经最终核实，2025年，GDP现价总量为1400573亿元，比初步核算数减少1306亿元；按不变价格计算，比上年增长5.0%，与初步核算数相同。",
+  "reply": 2,
+  "like": 3,
+  "rt": 0,
+  "view": 3126,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Halzn_9asAAKsT1.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137366729290617230",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137355660622983643",
   "time": "Mon Dec 28 01:11:14 +0000 2026",
   "user": "fxtrader",
@@ -8121,56 +8172,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2123592240409018373",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123588861687402538",
-  "time": "Fri Nov 20 01:26:53 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 A股开盘，上证指数低开1.41%，深证成指低开1.71%，创业板指低开2.15%。",
-  "reply": 0,
-  "like": 4,
-  "rt": 0,
-  "view": 1377,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123588861687402538",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123585145567658294",
-  "time": "Fri Nov 20 01:12:07 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "继英伟达后，AMD成为被做空目标。Hunterbrook Capital发布调查报告，提出三大指控，质疑AMD存在与中国受美国制裁企业的业务关联，以及AI业务中存在潜在的循环融资风险。\n\n第一项指控是，被美国拉黑的中国服务器制造商浪潮信息，旗下服务器仍然在持续使用AMD的新版本固件。与Maginfra、Kaytus和Aivres的三家关联企业也使用了几乎相同的AMD固件。（Hunterbrook承认不能证明AMD违反了出口管制规定）\n\n第二项指控是，AMD与中国受制裁芯片企业存在收入联系。通过对比海光此前的招股书及财报，发现相关款项与AMD的知识产权授权费用记录吻合。推断AMD仍在从这两家中国合资企业获得知识产权授权收益。估算2021—2025 年累计支付约2.7亿美元，与AMD披露的同期约 2.63 亿美元授权收益接近。\n\n第三项指控是，AMD的AI业务可能存在循环融资。AMD向客户与合作伙伴作出的承诺规模已远超英伟达，而其现金储备却相对不足。警告如果围绕英伟达的相关风险持续发酵、演变为AI基础设施建设的一场更大危机，AMD将难以幸免。\n\nAMD盘中一度大跌11%，尾盘收窄跌幅，但盘后继续下跌。\n\nAMD对此回应称，Hunterbrook的指控歪曲了AMD的业务实践与合作关系。",
-  "reply": 2,
-  "like": 15,
-  "rt": 2,
-  "view": 4664,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123580444113608704/vid/avc1/1532x1328/98wodbhdGs_IBJcb.mp4?tag=29",
-   "https://pbs.twimg.com/media/HXh6rgubYAARHWW.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXh6uDubcAA-D6a.jpg?name=orig",
-   "https://pbs.twimg.com/media/HXh7_n3bYAAGKM_.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123585145567658294",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123571348689805382",
-  "time": "Fri Nov 20 00:17:18 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 日韩股市周五低开，日经225指数开跌1.57%，韩国KOSPI指数跌超4%，三星电子跌4.4%，SK海力士跌6%。",
-  "reply": 0,
-  "like": 6,
-  "rt": 0,
-  "view": 2900,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123571348689805382",
   "src": "fxtwitter-v2"
  }
 ]

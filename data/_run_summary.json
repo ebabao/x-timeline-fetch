@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-28T01:47:50Z",
+ "ran_at": "2026-12-28T02:17:58Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -31,10 +31,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 3,
    "total": 500,
    "cn": 490,
-   "cn_new": 0
+   "cn_new": 3
   },
   {
    "handle": "CrushTheShorts",
@@ -49,7 +49,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -58,10 +58,10 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 357,
-   "cn": 357,
-   "cn_new": 0
+   "new": 1,
+   "total": 358,
+   "cn": 358,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
@@ -263,10 +263,10 @@
    "handle": "SupFin",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 216,
    "cn": 194,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "LeoYuen13",
