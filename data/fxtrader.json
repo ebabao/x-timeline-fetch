@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137408969660624961",
+  "time": "Mon Dec 28 04:43:04 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "一个用了五个月的Claude Ultra账号在12月16日被封，这名中国作者随后逆向了Claude Desktop，翻出一个叫Umber Finch的加密模块。这件事在X上传开后，Anthropic员工回应说，这是为了抓账号农场和转卖Claude访问权限的人做的测试，已经关掉。\n\nUmber Finch是Claude Desktop里一个加密模块的内部名字。把它拆开的是GitHub上的开源项目LiteLoaderCC。项目作者表示，自己当时正在调试代码，输入框突然被锁，申诉后没有解封，然后第二天又注册了一个Pro账号，只活了三天。作者气不过，随后做了这个插件框架，开始逆向，在Claude Desktop中发现了一个加密文件。\n\n用户登录Claude Desktop后，客户端向Anthropic服务器请求设备检查授权。服务器根据账号情况及远程开关，决定是否触发检查，并提供解密所需的授权信息。客户端解密并运行本地检查模块、打包检查结果，并提交给Anthropic服务器。\n\n研究者还发现，这项测试会检查Clash、Sing-box等代理工具特征、识别VMware等虚拟机和调试环境，甚至甚至检查键盘和鼠标活动（5秒内键盘/鼠标操作次数）。\n\nClaude Code工程师 @addyosmani 对此回应，这是针对部分Claude Desktop账户进行的测试，旨在识别违反政策的用户行为，并未读取聊天记录，目前已经关闭了这项测试。Addy进一步表示，自己并未参与相关改动，但在得知情况后推动关闭，并要求公司未来提高标准\n\n评论区继续炸锅， 认为这种做法不合适，并将此与FBI监听类比。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 937,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HamaHMFboAAnthb.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137408969660624961",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137372750939599049",
   "time": "Mon Dec 28 02:19:08 +0000 2026",
   "user": "fxtrader",
@@ -8155,23 +8172,6 @@
    "https://video.twimg.com/amplify_video/2123598484461010944/vid/avc1/1920x1080/3iZgBOKb53tF5y7F.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123601207826825415",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123595469976903939",
-  "time": "Fri Nov 20 01:53:09 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普刚刚回到白宫，对记者表示，将于东部时间周五中午（北京时间21日凌晨1:00）举行新闻发布会，并表示这将是一场“真正具有历史意义”的发布会。",
-  "reply": 11,
-  "like": 30,
-  "rt": 2,
-  "view": 11152,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123592630634237952/vid/avc1/1280x720/z6OayMHFSk7Wz16A.mp4?tag=16"
-  ],
-  "url": "https://x.com/fxtrader/status/2123595469976903939",
   "src": "fxtwitter-v2"
  }
 ]
