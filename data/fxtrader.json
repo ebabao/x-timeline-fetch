@@ -1,5 +1,53 @@
 [
  {
+  "id": "2137514485262983358",
+  "time": "Mon Dec 28 11:42:21 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "据总台记者了解到的最新消息，古巴宣布将予以军事回应。（央视）",
+  "reply": 6,
+  "like": 21,
+  "rt": 1,
+  "view": 8182,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137514485262983358",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137514108245389774",
+  "time": "Mon Dec 28 11:40:51 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "路透：中国工商银行、农业银行及建设银行拟应对AI安全风险，将2027年网络安全预算提高10%-15%，以升级计算机系统、加强安全控制并扩大旨在抵御未来量子计算机攻击的加密技术的试验。\n\n消息称，银行员工不得使用OpenAI和Anthropic等外国AI模型， 转而使用服务器部署的DeepSeek等国产模型。\n\n报道引述消息人士的话称，中国的银行认为，由于依赖国内开发的操作系统和专用计算机网络，它们受到AI辅助攻击的风险低于国际同行。",
+  "reply": 10,
+  "like": 21,
+  "rt": 2,
+  "view": 7427,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Han4eSJbgAAPFzx.jpg?name=orig",
+   "https://pbs.twimg.com/media/Han5nVqakAAtazi.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137514108245389774",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137508766715429336",
+  "time": "Mon Dec 28 11:19:37 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "古巴国家主席迪亚斯-卡内尔说，古巴热爱和平，将尽一切努力避免军事冲突升级。他还警告说，美国政府正试图将美国人民拖入另一场战争。",
+  "reply": 8,
+  "like": 22,
+  "rt": 0,
+  "view": 8893,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137508766715429336",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137493583875964955",
   "time": "Mon Dec 28 10:19:17 +0000 2026",
   "user": "fxtrader",
@@ -8129,51 +8177,6 @@
    "https://video.twimg.com/amplify_video/2123845363136393216/vid/avc1/1920x1080/2bImz328igGe5zKH.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2123940614496752015",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123937835380293996",
-  "time": "Sat Nov 21 00:33:35 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "财政部：前10个月个人所得税增长22.9%，其中10月份增长89.6%，主要是加强离岸信托个人所得税征管等因素带动。",
-  "reply": 1,
-  "like": 9,
-  "rt": 0,
-  "view": 2115,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123937835380293996",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123756299838271739",
-  "time": "Fri Nov 20 12:32:14 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 Anthropic盘前跌10%",
-  "reply": 3,
-  "like": 4,
-  "rt": 0,
-  "view": 4259,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123756299838271739",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123751374236373400",
-  "time": "Fri Nov 20 12:12:39 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "也门胡塞武装：沙特利雅得阿卜杜拉国王金融区是打击目标，敦促中心所有员工、工作人员及民众立即远离该设施。",
-  "reply": 0,
-  "like": 4,
-  "rt": 0,
-  "view": 2821,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2123751374236373400",
   "src": "fxtwitter-v2"
  }
 ]
