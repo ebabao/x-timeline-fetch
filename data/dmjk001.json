@@ -1,5 +1,39 @@
 [
  {
+  "id": "2137365161875067077",
+  "time": "Mon Dec 28 01:48:59 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "日经亚洲：中国的 DeepSeek 和月之暗面采用华为芯片以减少对英伟达的依赖",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 3052,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HalyHbTbUAE-VeZ.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2137365161875067077",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137345650006327696",
+  "time": "Mon Dec 28 00:31:27 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "按美国宪法的规则（不含特殊决议），分四种情况：\n1. 收到法案后 10 天内（周日除外），国会仍在开会，总统既不签字、也不退回否决：法案自动生效，不需要总统签字。\n2. 总统正式否决，把法案退回国会并附上理由：法案本身不生效；但参众两院各自以三分之二多数再次投票通过，可以推翻否决，法案直接生效。\n3. 收到法案 10 天内不签字，同时国会已经休会：属于口袋否决（pocket veto），法案作废、不能靠国会复议推翻。\n4. 少数决议类型（共同决议 concurrent resolution）本来就不需要总统签字，和他签不签字无关；联合决议一般走标准立法流程。",
+  "reply": 0,
+  "like": 7,
+  "rt": 4,
+  "view": 7724,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HalgiF-bkAE_kbz.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2137345650006327696",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137330701699813759",
   "time": "Sun Dec 27 23:32:03 +0000 2026",
   "user": "dmjk001",
@@ -8192,38 +8226,6 @@
    "https://pbs.twimg.com/media/HWrIgMdWgAA4p2E.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2119727156435603546",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119715421024612636",
-  "time": "Mon Nov 09 08:55:13 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "路透：关于英伟达对首席执行官黄仁勋展开调查，我们目前了解到的信息",
-  "reply": 0,
-  "like": 2,
-  "rt": 1,
-  "view": 1033,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HWq95SgaoAA_tvt.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2119715421024612636",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119684511550337122",
-  "time": "Mon Nov 09 06:52:24 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "14:50【黄仁勋婚外情事件继续发酵，英伟达夜盘跌幅扩大至近6%】11月9日，英伟达在目前的夜盘交易中进一步跳水，目前跌幅扩大至近6%，报175.74美元。消息面上，11月8日，据Axios等多家媒体获取的一份英伟达内部发给员工的邮件草案显示，黄仁勋在信中坦承自己存在婚外情，并表示：“我对我的家人和你们所有人深表歉意。”随后，英伟达董事会宣布将对此事展开调查，公司同时也表明黄仁勋将继续出任行政总裁。美国半导体领域投资研究公司Citrini Research分析师Jukan在社交平台发文称，英伟达CEO黄仁勋存在辞职或被迫下台的可能性。若黄仁勋最终卸任，对正处于爆发期的全球AI产业而言可能带来“灾难性后果”。(财闻)",
-  "reply": 0,
-  "like": 3,
-  "rt": 1,
-  "view": 4855,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/dmjk001/status/2119684511550337122",
   "src": "fxtwitter-v2"
  }
 ]
