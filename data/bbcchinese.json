@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137398133420429613",
+  "time": "Mon Dec 28 04:00:00 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国田纳西州一名法官推翻了一名男子的谋杀罪判决，并在庭上发表感人谈话。这名男子因遭错误定罪，在狱中度过近20年。\n\n安德鲁·海斯（Andrew Hayes）于2007年被裁定谋杀罪成立，但后来出现的新证据证明，他因一项自己并未犯下的罪行而蒙冤入狱。\n\n田纳西州法官哈维尔·贝利二世（Javier Bailey II）在法庭上对他说：“你的存在被看见，你的声音被听见。你值得被重视，你的生命同样重要。”",
+  "reply": 2,
+  "like": 6,
+  "rt": 0,
+  "view": 2920,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137379191863873536/vid/avc1/608x1080/F_8mE6bXnmKaw1bX.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137398133420429613",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137345056675664209",
   "time": "Mon Dec 28 00:29:06 +0000 2026",
   "user": "bbcchinese",
@@ -7917,21 +7934,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2121038859719078315",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121015197267550394",
-  "time": "Thu Nov 12 23:00:04 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "短短几天内，黄仁勋作为全球科技竞赛领军人物、看似无可撼动的地位便迅速崩塌。\nhttps://bbc.in/4ezsw7T",
-  "reply": 18,
-  "like": 29,
-  "rt": 5,
-  "view": 12392,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121015197267550394",
   "src": "fxtwitter-v2"
  }
 ]
