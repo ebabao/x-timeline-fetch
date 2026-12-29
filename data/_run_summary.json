@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-29T16:47:45Z",
+ "ran_at": "2026-12-29T17:17:49Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -254,7 +254,7 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 377,
    "cn": 354,
    "cn_new": 0
