@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137912334093787320",
+  "time": "Tue Dec 29 14:03:15 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "安迪·伯纳姆称，英国政府尚未看到足以证明美国采取军事行动有正当理由的证据。 https://bbc.in/4gy8cod",
+  "reply": 2,
+  "like": 3,
+  "rt": 0,
+  "view": 5685,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137912334093787320",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137896479083635036",
   "time": "Tue Dec 29 13:00:15 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122162788357255486",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122147704918675796",
-  "time": "Mon Nov 16 02:00:15 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "中国、俄罗斯和美国领导人正筹备首次三方会晤，引发欧洲忧虑。一些人认为，这令人联想到第二次世界大战后，大国将世界划分为不同势力范围的历史。https://bbc.in/4zHzPlL",
-  "reply": 2,
-  "like": 3,
-  "rt": 2,
-  "view": 3005,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122147704918675796",
   "src": "fxtwitter-v2"
  }
 ]
