@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137719952044126643",
+  "time": "Tue Dec 29 01:18:48 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "马斯克在回复一个引述“Grok 4.8在CursorBench 4.1上以更低的成本，超越GPT-6.3 Astra、Gemini Neon和Opus 5.6”传言的推文时表示，Grok4.8在Codebench基准测试上进步太大，v4已经不够用了，要升级到更难的v5。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 1549,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2137719952044126643",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137708313261617237",
   "time": "Tue Dec 29 00:32:33 +0000 2026",
   "user": "fxtrader",
@@ -8158,23 +8173,6 @@
    "https://pbs.twimg.com/media/HXu26byagAA9G3m.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2124492831054282892",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123951631029194899",
-  "time": "Sat Nov 21 01:28:24 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "纽约时报再发负面报道《威胁、辱骂、妥协：黄仁勋是如何将羞辱变成日常行为的》\nhttps://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html",
-  "reply": 2,
-  "like": 9,
-  "rt": 1,
-  "view": 3039,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXnKeFPaQAAhx0s.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2123951631029194899",
   "src": "fxtwitter-v2"
  }
 ]
