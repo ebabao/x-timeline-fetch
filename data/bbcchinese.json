@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137836038525698099",
+  "time": "Tue Dec 29 09:00:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国周一（12月28日）对古巴发动军事打击后，全球多地爆发示威。抗议民众走上意大利罗马、德国柏林、哥伦比亚波哥大及法国巴黎的街头，反对美军袭击古巴首都哈瓦那的一处军事基地。\n\n这次军事行动也引发国际社会批评，包括欧洲多国领导人，以及中国、俄罗斯等国均公开谴责美方的行动。",
+  "reply": 12,
+  "like": 2,
+  "rt": 0,
+  "view": 4924,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137820719455338496/vid/avc1/720x1280/squNdD9pgAmDgoMX.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137836038525698099",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137805836781052007",
   "time": "Tue Dec 29 07:00:04 +0000 2026",
   "user": "bbcchinese",
@@ -7914,21 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122120900598243390",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121952663797387742",
-  "time": "Sun Nov 15 13:05:13 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "乌克兰总统泽连斯基称，美国谈判代表曾提出乌克兰从东部顿巴斯地区撤出剩余部队、以换取加入北约的想法，美国尚未确认泽连斯基的说法。\nhttps://bbc.in/3V1Z2Jd",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 485,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121952663797387742",
   "src": "fxtwitter-v2"
  }
 ]
