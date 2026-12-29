@@ -1,5 +1,35 @@
 [
  {
+  "id": "2137805836781052007",
+  "time": "Tue Dec 29 07:00:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "特朗普表态拒绝签署国会通过的晶片出口管制法案，却又不愿否决。他强调美中关系与农民利益优先，并把台湾晶片说成“中国（台湾！）制造”。他是否真正在意的是短期贸易成果与稀土杠杆？而台湾是否被当成美中谈判的筹码？https://bbc.in/4Bf0Gam",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 773,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137805836781052007",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137790756723044429",
+  "time": "Tue Dec 29 06:00:09 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "特朗普政府指控古巴推行一项“先进”且危险的无人机计划，并表示这足以成为美国星期一（12月28日）凌晨发动军事打击的理由。然而，一些分析人士质疑，古巴军方是否有能力对美国目标发动攻击，以及古巴政权是否曾表现出采取此类行动的意图。https://bbc.in/4ukTPtf",
+  "reply": 2,
+  "like": 4,
+  "rt": 0,
+  "view": 7052,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137790756723044429",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137775674798531007",
   "time": "Tue Dec 29 05:00:13 +0000 2026",
   "user": "bbcchinese",
@@ -7899,38 +7929,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2121952663797387742",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121937094847103233",
-  "time": "Sun Nov 15 12:03:21 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "白宫发言人奥利维亚·威尔士（Olivia Wales）告诉记者，美国、俄罗斯和中国领导人的历史性会晤将在特朗普出席于深圳举行的亚太经济合作组织（APEC）峰会期间举行。https://bbc.in/4fx8drU",
-  "reply": 2,
-  "like": 4,
-  "rt": 0,
-  "view": 2233,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121937094847103233",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121890961257115947",
-  "time": "Sun Nov 15 09:00:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "深圳首次主办亚太经济合作组织（APEC）领导人峰会，成为继北京和上海后，中国的第三座主办城市。\n\n深圳的崛起被视为改革开放最成功的一场实验，在中国和世界变幻莫测的今天，这个高速发展的奇迹还能延续吗？\n\n▶️观看全片：https://bbc.in/4iOri9X",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 1571,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2121602924619137024/vid/avc1/720x1280/GQxPcLo9EFXK0Ih4.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2121890961257115947",
   "src": "fxtwitter-v2"
  }
 ]
