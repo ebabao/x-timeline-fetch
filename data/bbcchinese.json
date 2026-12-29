@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137881323146485877",
+  "time": "Tue Dec 29 12:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "目前仍不清楚特朗普究竟希望在古巴达成甚么目标，而他为这次攻击提出的理据，可能比他对伊朗开战时更难说服心存疑虑的美国民众。https://bbc.in/4kcRtrw",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 407,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137881323146485877",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137851149000622381",
   "time": "Tue Dec 29 10:00:07 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122144264188751896",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122124984994668844",
-  "time": "Mon Nov 16 00:29:58 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "深圳APEC2026到来，特朗普（川普）称将与中俄领袖在深圳会面，中俄确认正协调三方会晤。BBC中文专访APEC执行秘书长讨论敏感议，称对领导人出席保持乐观。 https://bbc.in/4zrkUvE",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 831,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122124984994668844",
   "src": "fxtwitter-v2"
  }
 ]
