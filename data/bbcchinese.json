@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137851149000622381",
+  "time": "Tue Dec 29 10:00:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "百老汇音乐剧《汉密尔顿》原计划2027年赴中国北京、上海等地巡演，但剧组日前宣布演出未获批，香港档期亦被取消。当局未有告知原因。https://bbc.in/4kahx6R",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 86,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137851149000622381",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137836038525698099",
   "time": "Tue Dec 29 09:00:05 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122124984994668844",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122120900598243390",
-  "time": "Mon Nov 16 00:13:44 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "前英伟达执行长黄仁勋（Jensen Huang）已被传唤下个月到美国参议院委员会作证，说明他与一名疑似中国间谍女性的外遇。\nhttps://bbc.in/48kuyFu",
-  "reply": 2,
-  "like": 3,
-  "rt": 0,
-  "view": 3260,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122120900598243390",
   "src": "fxtwitter-v2"
  }
 ]

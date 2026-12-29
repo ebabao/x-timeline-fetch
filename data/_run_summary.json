@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-29T09:32:35Z",
+ "ran_at": "2026-12-29T10:04:09Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -12,11 +12,12 @@
   },
   {
    "handle": "dmjk001",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 500,
+   "cn": 431,
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -49,7 +50,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -236,10 +237,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 350,
    "cn": 317,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "octopusycc",
@@ -254,10 +255,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 372,
-   "cn": 350,
-   "cn_new": 0
+   "new": 1,
+   "total": 373,
+   "cn": 351,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
@@ -290,10 +291,10 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 186,
    "cn": 179,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "brantchinesefn",
