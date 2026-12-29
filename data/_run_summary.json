@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-29T16:17:51Z",
+ "ran_at": "2026-12-29T16:47:45Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -245,19 +245,19 @@
    "handle": "octopusycc",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 314,
    "cn": 303,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 376,
+   "total": 377,
    "cn": 354,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
@@ -281,10 +281,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 292,
    "cn": 267,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xingpt",
@@ -344,10 +344,10 @@
    "handle": "WallstreetCN",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 168,
    "cn": 168,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "investingcn",
