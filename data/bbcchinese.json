@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137760526495330494",
+  "time": "Tue Dec 29 04:00:01 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普表示，美军已对古巴发动军事打击。他称，这次“精准打击”已摧毁位于哈瓦那港的一处军事设施及海军造船厂。\n\n特朗普指控古巴“制造、组装及测试各种攻击型无人机，包括水陆两栖及空中无人机”，并称这些武器可能直接威胁美国。\n\n古巴政府则表示，这次攻击违反国际法。古巴外交部副部长也在网路上发文表示：“我们终将克服难关。”",
+  "reply": 1,
+  "like": 4,
+  "rt": 1,
+  "view": 2899,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137750808737521664/vid/avc1/608x1080/QPmqkT-Qs03AgXe9.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137760526495330494",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137729189499511182",
   "time": "Tue Dec 29 01:55:30 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7933,6 @@
    "https://video.twimg.com/amplify_video/2121800392023453696/vid/avc1/1080x1920/G1xqIKkZn0ucMWde.mp4?tag=16"
   ],
   "url": "https://x.com/bbcchinese/status/2121800599649861682",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121425428779090247",
-  "time": "Sat Nov 14 02:10:11 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "选前民调显示，美国中期选举对总统特朗普（Donald Trump）所属的共和党而言将会是一场恶战。\n\n但很少有人预料到，民主党在众议院、参议院及州长选举中的胜利会如此具有压倒性。\n\n特朗普并未出现在选票上，但中期选举结果为我们提供了一些线索，显示他及其政党究竟出了什么问题。\n\nhttps://www.bbc.com/zhongwen/resources/idt-eb5702ee-a7ac-4445-8942-456df0e95f0f",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 825,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121425428779090247",
   "src": "fxtwitter-v2"
  }
 ]

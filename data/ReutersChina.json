@@ -1,5 +1,20 @@
 [
  {
+  "id": "2137760642224284096",
+  "time": "Tue Dec 29 04:00:29 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "US President Donald Trump's description of Taiwan as part of China has raised alarm in Taipei over a possible shift in Washington's policy, prompting the opposition KMT on Tuesday to demand an explanation from President Lai Ching-te. https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/?taid=6b33305d0d961800012209f1&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 515,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2137760642224284096",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137752990635212902",
   "time": "Tue Dec 29 03:30:05 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2119958415820611620",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2119807327092003037",
-  "time": "Mon Nov 09 15:00:25 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "China on Monday effectively extended its trade truce with the US by two months, after announcing it would continue to suspend certain trade measures. https://www.reuters.com/world/asia-pacific/china-extends-suspension-24-tariff-us-imports-two-months-2026-11-09/?taid=6af1e009191e680001428c9b&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 597,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2119807327092003037",
   "src": "fxtwitter-v2"
  }
 ]
