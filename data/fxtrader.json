@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137755477228597577",
+  "time": "Tue Dec 29 03:39:58 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美国商务部对进口自中国的活页文件夹反倾销案发起反规避调查，审查使用中国产纸板在马来西亚和泰国加工完成的活页文件夹是否规避了美国对中国涉案产品现行的反倾销措施。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 1092,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HarVPT2aoAAL0UB.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137755477228597577",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137735346326765841",
   "time": "Tue Dec 29 02:19:58 +0000 2026",
   "user": "fxtrader",
@@ -8160,21 +8177,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124661132187337090",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124660014065623461",
-  "time": "Mon Nov 23 00:23:16 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国首尔综指跌3%。三星电子、SK海力士跌3%。\n\n日本股市因劳动感恩节假期休市一日。",
-  "reply": 2,
-  "like": 7,
-  "rt": 1,
-  "view": 3421,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124660014065623461",
   "src": "fxtwitter-v2"
  }
 ]
