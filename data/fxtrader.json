@@ -1,5 +1,22 @@
 [
  {
+  "id": "2137919252179071351",
+  "time": "Tue Dec 29 14:30:44 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普：俄乌圣诞节停火是又一个非常积极的进展。新年停火将于莫斯科时间12月31日凌晨0时01分开始。最后1400名战俘（双方各700人）将于12月30日和31日在白俄罗斯进行交换并获释，预计在新年到来前回家。",
+  "reply": 2,
+  "like": 6,
+  "rt": 0,
+  "view": 4163,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hatp0WyawAAr9kY.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2137919252179071351",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137865076858355970",
   "time": "Tue Dec 29 10:55:28 +0000 2026",
   "user": "fxtrader",
@@ -8176,21 +8193,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124839212507857230",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124830242959499415",
-  "time": "Mon Nov 23 11:39:42 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "摩尔线程：拟以集中竞价交易方式回购股份，资金总额不低于5亿元、不超过10亿元，价格不超过511元/股，回购期限为董事会审议通过后12个月内，回购股份拟用于员工持股计划或股权激励。",
-  "reply": 4,
-  "like": 7,
-  "rt": 0,
-  "view": 3611,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124830242959499415",
   "src": "fxtwitter-v2"
  }
 ]
