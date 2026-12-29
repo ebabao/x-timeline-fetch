@@ -1,5 +1,37 @@
 [
  {
+  "id": "2137729189499511182",
+  "time": "Tue Dec 29 01:55:30 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国总统特朗普在美军对古巴发动“精准打击”的数日前，曾公开形容古巴是一个“失败的国家”。\n\n特朗普当时表示，美国一直与古巴方面接触，国务卿卢比奥也多次参与沟通。他强调，美国不希望古巴拥有任何可能对美国构成威胁的军事力量，即使威胁很小也不例外。",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 1490,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2137729049061728256/vid/avc1/720x1280/htQ-A1hud25wh1E5.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2137729189499511182",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137715242557644920",
+  "time": "Tue Dec 29 01:00:05 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。BBC中文回顾2026年台湾的重要事件与发展。https://bbc.in/4kDKwBi",
+  "reply": 2,
+  "like": 13,
+  "rt": 2,
+  "view": 7864,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2137715242557644920",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137708344232047030",
   "time": "Tue Dec 29 00:32:40 +0000 2026",
   "user": "bbcchinese",
@@ -7899,36 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2121425428779090247",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121254940286804270",
-  "time": "Fri Nov 13 14:52:43 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "台湾股市在AI浪潮下不断创下历史新高，口袋赚满的股民曾把黄仁勋戏称为“台湾干爹”。但随着他本周的黯然离场，让台湾社会对他的崇拜、政治对他的政绩绑定，以及产业对他个人的依赖都面临重新校准。https://bbc.in/4AAwq97",
-  "reply": 2,
-  "like": 3,
-  "rt": 0,
-  "view": 3837,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121254940286804270",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121238157156872545",
-  "time": "Fri Nov 13 13:46:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "BBC调查发现，有公司提供服务，协助移民假扮成具有杰出才能的艺术家或科技专才，利用英国一项快速移民计划，以虚假资料申请签证。\nhttps://bbc.in/4exhLTv",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 555,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2121238157156872545",
   "src": "fxtwitter-v2"
  }
 ]
