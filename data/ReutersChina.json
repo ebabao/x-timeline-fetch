@@ -1,5 +1,35 @@
 [
  {
+  "id": "2138122955666129287",
+  "time": "Wed Dec 30 04:00:11 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/?taid=6b3481cbee45b30001e04315&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 1,
+  "rt": 1,
+  "view": 537,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138122955666129287",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138115462416240794",
+  "time": "Wed Dec 30 03:30:25 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "North Korean leader Kim Jong Un discussed issues ranging from ballistic missiles to his \"good feelings\" towards US President Trump in a wide-ranging year-end speech to the Supreme People's Assembly. https://www.reuters.com/world/china/key-points-north-korean-leader-kim-jong-uns-year-end-policy-speech-2026-12-30/?taid=6b347ad1bf10a80001738f3b&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 1,
+  "rt": 1,
+  "view": 1342,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138115462416240794",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138107956637941844",
   "time": "Wed Dec 30 03:00:35 +0000 2026",
   "user": "ReutersChina",
@@ -7467,36 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2120169744883954172",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120154706659918304",
-  "time": "Tue Nov 10 14:00:47 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "The premium, or backwardation, on the near-term aluminium contract over the three-month benchmark on the London Metal Exchange hit its highest in five months on Tuesday at $94 a metric ton, buoyed by tight inventories. https://www.reuters.com/world/china/tight-stocks-drive-premium-near-term-lme-aluminium-five-month-high-2026-11-10/?taid=6af3238f8a00c90001582f3d&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 537,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120154706659918304",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120086583407681806",
-  "time": "Tue Nov 10 09:30:05 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "President Donald Trump on Monday said he spoke to Nvidia CEO Jensen Huang after a media report linked him to a businesswoman accused of passing information to China, and that Huang told him that he had no idea that the woman was a spy. https://www.reuters.com/world/china/trump-says-nvidia-ceo-told-him-he-did-not-know-woman-linked-him-was-spy-2026-11-09/?taid=6af2e41d22159d0001657a14&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 502,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120086583407681806",
   "src": "fxtwitter-v2"
  }
 ]
