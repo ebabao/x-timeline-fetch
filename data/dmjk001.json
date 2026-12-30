@@ -1,5 +1,39 @@
 [
  {
+  "id": "2138298367763677680",
+  "time": "Wed Dec 30 15:37:13 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "纽约时报：斯克如何抄袭 Anthropic 的人工智能并被抓包\n马斯克旗下 SpaceX 的工程师暗中使用 Anthropic 的人工智能模型来训练其 Grok 聊天机器人。Anthropic 察觉后，切断了访问权限。\n上个月，埃隆·马斯克旗下 SpaceX 和特斯拉的工程师被告知，他们对 Anthropic 人工智能模型的使用将“立即停用”。\n据六名现任和前任员工透露，工程师们高度依赖 Anthropic 的 Claude 及其他人工智能来协助工作和编程。但两名知情人士表示，SpaceX 的工程师还曾秘密利用 Anthropic 的人工智能来训练其 Grok 聊天机器人。",
+  "reply": 0,
+  "like": 11,
+  "rt": 1,
+  "view": 6985,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HazC4piaUAAimew.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138298367763677680",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138297625933914447",
+  "time": "Wed Dec 30 15:34:16 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 2533,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HazCWimaYAAT_3x.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138297625933914447",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138215553911456178",
   "time": "Wed Dec 30 10:08:08 +0000 2026",
   "user": "dmjk001",
@@ -8176,40 +8210,6 @@
    "https://pbs.twimg.com/media/HW4niEba4AAwCqs.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2120675956406780308",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120673154477793439",
-  "time": "Thu Nov 12 00:20:54 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "纽约时报：黄仁勋据称与向其汇报的英伟达高管存在恋爱关系",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 3548,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW4k7B6boAAAKx9.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120673154477793439",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120665803708334311",
-  "time": "Wed Nov 11 23:51:42 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "华尔街日报：英伟达董事会正准备罢免首席执行官黄仁勋\n此举是在公司调查其与一名据称是间谍的中国女性的婚外情之后做出的\n知情人士称，董事会最早将于周三召开会议，决定他的去留。\n据一位知情人士透露，这位英伟达首席执行官还与一名员工有过婚外情。《纽约时报》早些时候报道了第二段婚外情。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 3683,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW4d_JUb0AAG5uC.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120665803708334311",
   "src": "fxtwitter-v2"
  }
 ]
