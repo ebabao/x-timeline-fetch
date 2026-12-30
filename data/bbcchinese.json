@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138153374398697644",
+  "time": "Wed Dec 30 06:01:04 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名在美国出生的11岁男童，在蒙古国首都乌兰巴托一座寺院举行的仪式后，成为蒙古地位最高的佛教领袖。https://bbc.in/4BfhCNU",
+  "reply": 9,
+  "like": 12,
+  "rt": 1,
+  "view": 7209,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138153374398697644",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138138046696419518",
   "time": "Wed Dec 30 05:00:09 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7931,6 @@
    "https://video.twimg.com/amplify_video/2122191149628866560/vid/avc1/608x1080/J3wAzu3xY9yihPpH.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122253346425679927",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122242431093510212",
-  "time": "Mon Nov 16 08:16:39 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "周日，美国数千个航班被取消或延误，原因是美国空中交通管制系统仍在从一次技术故障中恢复，该故障曾导致罕见的全国性停飞。https://bbc.in/4AyB8nF",
-  "reply": 5,
-  "like": 0,
-  "rt": 1,
-  "view": 2487,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122242431093510212",
   "src": "fxtwitter-v2"
  }
 ]
