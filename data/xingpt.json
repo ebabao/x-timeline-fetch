@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138108715605909547",
+  "time": "Wed Dec 30 03:03:36 +0000 2026",
+  "user": "xingpt",
+  "name": "XinGPT🐶",
+  "text": "AI大厂的模型也能被盗？\nGoogle 母公司 Alphabet Inc. 于 2026 年 12 月 29 日向美国证券交易委员会（SEC）提交的一份 Form 8-K 重大事件报告：\n\n报告说明：2026 年 12 月 24 日至 25 日，Google 托管 Gemini 模型的一个独立云端测试环境遭到网络入侵。\n\n攻击者利用了一个涉及员工凭证（employee credential）的漏洞，获取了两款已公开发布的 AI 模型——Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本（copies of code）。\n\n没有迹象表明模型被篡改、有内部人员参与，或客户数据、用户数据及训练数据遭到未经授权的访问。没有迹象表明攻击者接触到了其他模型（包括尚未发布的下一代模型），Google 的产品与日常运营均保持正常。\n\n无论是 8-K 文件还是官方博客，措辞都仅限于代码副本，Google 尚未确认或否认核心的模型权重文件是否一并被盗。\n\n（所以网上的开源版本千万不要轻易下载尝试，可能是黑客又一次的攻击陷阱）。\n\n这个攻击如果是AI工具发起的，那可谓是大水冲了龙王庙，自己造的矛攻击了自己的盾。\n\n实际上AI发展下去，这一天还是会到来，在安全领域即便智能低的模型也可以抓住智能高的模型一些疏漏，攻守是不对等的。",
+  "reply": 4,
+  "like": 4,
+  "rt": 1,
+  "view": 820,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HawVGpVa8AAaYXj.png?name=orig"
+  ],
+  "url": "https://x.com/xingpt/status/2138108715605909547",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137927513158598980",
   "time": "Tue Dec 29 15:03:34 +0000 2026",
   "user": "xingpt",

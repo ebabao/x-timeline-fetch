@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138103407236042857",
+  "time": "Wed Dec 30 02:42:30 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "The Information：甲骨文借款至多 160 亿美元，用于购买 OpenAI 的 Jalapeño 芯片\n这笔交易是 OpenAI 定制设计芯片的首笔融资。其合作伙伴博通向甲骨文提供这笔贷款。\n该合作旨在减少 OpenAI 对昂贵的英伟达 GPU 的严重依赖",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 2632,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HawRkwQboAELAKW.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138103407236042857",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138064134633914760",
   "time": "Wed Dec 30 00:06:27 +0000 2026",
   "user": "dmjk001",
@@ -8198,21 +8215,6 @@
    "https://pbs.twimg.com/media/HW2Jd9SX0AIkkRl.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2120502158911058111",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120492041188901357",
-  "time": "Wed Nov 11 12:21:14 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "https://www.reuters.com/business/media-telecom/microsoft-presses-trump-scuttle-expected-ban-chinese-data-center-technology-2026-11-10/",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 904,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/dmjk001/status/2120492041188901357",
   "src": "fxtwitter-v2"
  }
 ]
