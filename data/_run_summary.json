@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-30T13:17:40Z",
+ "ran_at": "2026-12-30T13:47:51Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -13,7 +13,7 @@
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -31,10 +31,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 489,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
@@ -67,10 +67,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 498,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xiaomustock",
@@ -103,19 +103,19 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 287,
-   "cn": 283,
-   "cn_new": 0
+   "new": 1,
+   "total": 288,
+   "cn": 284,
+   "cn_new": 1
   },
   {
    "handle": "tychozzz",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 95,
-   "cn": 93,
-   "cn_new": 0
+   "new": 1,
+   "total": 96,
+   "cn": 94,
+   "cn_new": 1
   },
   {
    "handle": "TheMarketMemo",
@@ -236,10 +236,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 357,
-   "cn": 323,
-   "cn_new": 0
+   "new": 1,
+   "total": 358,
+   "cn": 324,
+   "cn_new": 1
   },
   {
    "handle": "octopusycc",
@@ -254,8 +254,8 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 382,
+   "new": 1,
+   "total": 383,
    "cn": 359,
    "cn_new": 0
   },
@@ -281,10 +281,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 301,
    "cn": 276,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "xingpt",
@@ -308,8 +308,8 @@
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 460,
+   "new": 1,
+   "total": 461,
    "cn": 0,
    "cn_new": 0
   },
