@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138183315828183076",
+  "time": "Wed Dec 30 08:00:02 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "台湾总统赖清德周二（12月29日）会见到访的美国国会议员时表示，“台湾就是台湾”。此前，美国总统特朗普将台湾描述为中国的一部分，引发台北方面担忧，华盛顿对台政策可能出现转变。\n\n美国过去多次重申反对单方面改变台海现状，但特朗普近期积极与中国国家主席习近平发展外交关系，加上今年稍早冻结一项价值140亿美元的对台军售案，引发台北方面忧虑。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 720,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138181214418964480/vid/avc1/720x1280/az8rNhyZys3Lg9FZ.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138183315828183076",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138168217936056601",
   "time": "Wed Dec 30 07:00:03 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7933,6 @@
    "https://video.twimg.com/amplify_video/2122263343801212928/vid/avc1/608x1080/ZY7N9tVOjRbLME_v.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122298654467805332",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122268461891977688",
-  "time": "Mon Nov 16 10:00:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "台湾地方选举即将到来，近年北京对台统战工作重心从政商菁英转向基层社会，而里长作为选举期间的地方“桩脚”，就成为了北京的重要接触对象。https://bbc.in/4A7FRNz",
-  "reply": 1,
-  "like": 1,
-  "rt": 1,
-  "view": 2225,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122268461891977688",
   "src": "fxtwitter-v2"
  }
 ]
