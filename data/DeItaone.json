@@ -1,5 +1,52 @@
 [
  {
+  "id": "2138220328388026762",
+  "time": "Wed Dec 30 10:27:07 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "",
+  "reply": 0,
+  "like": 33,
+  "rt": 4,
+  "view": 26792,
+  "lang": null,
+  "media": [
+   "https://pbs.twimg.com/media/Hax8DfjWUAAJKDf.jpg?name=orig"
+  ],
+  "url": "https://x.com/DeItaone/status/2138220328388026762",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138220106991739316",
+  "time": "Wed Dec 30 10:26:14 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "https://x.com/i/article/2138219969133285376",
+  "reply": 4,
+  "like": 15,
+  "rt": 2,
+  "view": 30037,
+  "lang": null,
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2138220106991739316",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138217946740560221",
+  "time": "Wed Dec 30 10:17:39 +0000 2026",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "$GOOGL - GOOGLE GEMINI CODE THEFT RAISES FEARS OF MAJOR AI SECURITY BREACH\n\nGoogle confirmed that a hacker stole code from its Gemini 4 Hydrogen and Carbon AI models after exploiting an employee credential to access a cloud-testing environment.\n\nCybersecurity experts warn that if the stolen material includes proprietary model weights, attackers could potentially remove safety restrictions and weaponize the models for large-scale cyberattacks.\n\nGoogle has not disclosed whether model weights were stolen.\n\nThe company says no customer or training data was accessed, no model tampering was detected, and the FBI is assisting its investigation.",
+  "reply": 13,
+  "like": 62,
+  "rt": 18,
+  "view": 37904,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2138217946740560221",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138042417144295908",
   "time": "Tue Dec 29 22:40:09 +0000 2026",
   "user": "DeItaone",
