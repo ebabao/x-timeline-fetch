@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138413808720982437",
+  "time": "Wed Dec 30 23:15:56 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "马斯克回应关于“Grok蒸馏Claude”的报道：“《纽约时报》真是有史以来玷污地球的最烂的一坨屎报。\n\n它的信誉应该是负数。”",
+  "reply": 5,
+  "like": 12,
+  "rt": 1,
+  "view": 1810,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2138413808720982437",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138309544480743870",
   "time": "Wed Dec 30 16:21:37 +0000 2026",
   "user": "fxtrader",
@@ -8202,21 +8217,6 @@
    "https://video.twimg.com/amplify_video/2124884536353845248/vid/avc1/1920x1080/D1-0jMJWDZtnUtAh.mp4?tag=29"
   ],
   "url": "https://x.com/fxtrader/status/2124888558335095047",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124887837359419715",
-  "time": "Mon Nov 23 15:28:33 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：副总统万斯参与了英伟达的相关决策。",
-  "reply": 0,
-  "like": 3,
-  "rt": 0,
-  "view": 2189,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124887837359419715",
   "src": "fxtwitter-v2"
  }
 ]
