@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138083227252465972",
+  "time": "Wed Dec 30 01:22:19 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "所以网安防御的主力是DeepSeek么？Ramp这个实验很有意思，他们给Deepseek、GPT Astra、Claude三个模型各1000美元，让它们扫描Ramp的一个关键基础设施代码仓库。DeepSeek不仅识别出的潜在漏洞数量是其他模型的3倍，还发现了更多高严重性漏洞。\n而OpenAI和Anthropic的模型在完成任务之前就耗尽了预算。\n\n如果能被进一步验证，说明开源模型也拥有不输于前沿模型的网络防御能力。这对近期一个普遍假设“网络安全等新兴企业支出类别将重新加速 OpenAI 和 Anthropic 的收入增长”形成了挑战。",
+  "reply": 8,
+  "like": 7,
+  "rt": 0,
+  "view": 3695,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hav9TDLaMAABVAV.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2138083227252465972",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138067238553063767",
   "time": "Wed Dec 30 00:18:47 +0000 2026",
   "user": "qinbafrank",

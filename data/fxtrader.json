@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138089005405385123",
+  "time": "Wed Dec 30 01:45:17 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#X热点信息核查 1. “谷歌确认圣诞期间有人从测试环境偷走Carbon和Hydrogen的代码” ——已证实。\n攻击发生在12月24日至25日，攻击者利用一个涉及员工凭证的漏洞，进入独立的云测试环境，拿到两款模型部分版本的代码副本。\n\n2. 权重也被盗 ——未证实。\n上面两份文件全文都没出现“weights”，既没确认，也没否认，更没说明被盗代码的范围。发帖人被引用帖首句还只说权重“极大概率”被拷走，这条推文就写成了定论，后文却又说“权重真出来的话”。\n\n3. 模型已被“开源”，5.02TB的文件挂在公开种子站——未证实。\n截图确实在网上流传，但被裁掉了网址，也没有种子链接或哈希值，无法确认文件存在。截图原发者自己用的是“It seems”（似乎），还说没接触过泄露数据。另外，该账号此前也发过类似的泄露说法：1月25日称Anthropic模型疑似泄露、2月26日称Seedance 2.0权重泄露。\n\n4. “版本号对得上” ——未证实。\n谷歌两份文件都没公布具体版本号，所以无从对照。文件名里的“rev27”确实和11月网上流传的Carbon内部代号“m-rev27”一致，但这个代号早已公开，并不能说明问题。",
+  "reply": 1,
+  "like": 9,
+  "rt": 0,
+  "view": 2702,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HawElibbYAACXwg.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138089005405385123",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138070692222640380",
   "time": "Wed Dec 30 00:32:31 +0000 2026",
   "user": "fxtrader",
@@ -8178,23 +8195,6 @@
    "https://pbs.twimg.com/media/HXzzbF1bQAA9Rt_.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2124840869811667047",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124840095694119229",
-  "time": "Mon Nov 23 12:18:51 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "知乎港交所公告：集团认购天津砺思星深股权投资合伙企业（有限合伙）的有限合伙权益，该基金已通过投资主体间接投资杭州深度求索人工智能基础技术研究有限公司（DeepSeek），获得DeepSeek低个位数百分比股权。集团于该基金的合伙权益低于30%。",
-  "reply": 1,
-  "like": 4,
-  "rt": 0,
-  "view": 1457,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HXzyx8ka0AAXhvQ.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124840095694119229",
   "src": "fxtwitter-v2"
  }
 ]
