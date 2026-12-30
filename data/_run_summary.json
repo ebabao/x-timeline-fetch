@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-30T22:02:58Z",
+ "ran_at": "2026-12-30T22:32:39Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -21,7 +21,7 @@
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 855,
    "cn": 852,
