@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138138143035396322",
+  "time": "Wed Dec 30 05:00:32 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China accused Taiwan on Wednesday of betraying its own interests for a US export-control bill aimed at restricting Beijing's access to advanced AI chips, saying that the US move will \"inevitably\" impact Taiwan's semiconductor supply chain too. https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/?taid=6b348ff0bf10a80001738fd4&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 0,
+  "rt": 0,
+  "view": 499,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138138143035396322",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138130491496661442",
   "time": "Wed Dec 30 04:30:08 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2120343358941921775",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120320785453551633",
-  "time": "Wed Nov 11 01:00:43 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "US lawmakers on Tuesday renewed calls for tighter restrictions on China's access to advanced AI chips, after allegations about Nvidia CEO Jensen Huang's ties to a Chinese spy intensified scrutiny of the world's leading AI chipmaker. https://www.reuters.com/world/schumer-says-congress-must-have-answers-trump-defense-nvidia-ceo-2026-11-10/?taid=6af3be3b22159d00010a078d&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 274,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120320785453551633",
   "src": "fxtwitter-v2"
  }
 ]

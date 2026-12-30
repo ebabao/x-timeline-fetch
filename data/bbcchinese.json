@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138138046696419518",
+  "time": "Wed Dec 30 05:00:09 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "2026年，“国家安全”仍是香港及澳门的主轴；宏福苑大火的影响亦贯穿全年。与此同时，香港逐步趋向融入中国策略。https://bbc.in/4kDTFK1",
+  "reply": 1,
+  "like": 3,
+  "rt": 1,
+  "view": 2765,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138138046696419518",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138123166299861373",
   "time": "Wed Dec 30 04:01:01 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122242431093510212",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122208124408934726",
-  "time": "Mon Nov 16 06:00:20 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "Megaspeed表示，与英伟达前掌门人黄仁勋（Jensen Huang）有关联的疑似中国间谍黄乐（Alice Huang），已于去年8月卸任该公司的高管职务。https://bbc.in/4eE4M2n",
-  "reply": 3,
-  "like": 2,
-  "rt": 1,
-  "view": 3032,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122208124408934726",
   "src": "fxtwitter-v2"
  }
 ]
