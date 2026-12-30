@@ -1,5 +1,24 @@
 [
  {
+  "id": "2138290395935281364",
+  "time": "Wed Dec 30 15:05:32 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "多位用户和博主爆料，微信iOS版已经开始灰度测试聊天记录云端备份以及优化使用空间功能，有望释放动辄几十上百GB的手机存储空间。\n\n从流出的截图看，聊天记录会加密存到云端，支持每天自动备份，也可以只备份指定的联系人或群聊。开启时要保存一个专属密码，换设备时需要输入。\n\n还有一个小细节，聊天记录云备份里还增加“优化微信使用的空间”开关。手机空间不够时，微信还能把图片、视频和文件换成较小的版本，原件留在云端，需要时再恢复。\n\n这也意味着微信终于能瘦身了。",
+  "reply": 1,
+  "like": 4,
+  "rt": 1,
+  "view": 2579,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Hay6JedakAAHvkc.jpg?name=orig",
+   "https://pbs.twimg.com/media/Hay6XuOa8AEa-7K.jpg?name=orig",
+   "https://pbs.twimg.com/media/Hay7furbQAAoEua.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138290395935281364",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138272192475623761",
   "time": "Wed Dec 30 13:53:12 +0000 2026",
   "user": "fxtrader",
@@ -8194,21 +8213,6 @@
   "lang": null,
   "media": [],
   "url": "https://x.com/fxtrader/status/2124886792281403453",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124886625176154421",
-  "time": "Mon Nov 23 15:23:44 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普承认股市影响对英伟达的决定\n“我一直在直接或间接地与英伟达董事会沟通，此前直接与英伟达董事会进行了交谈，我认为英伟达董事会（的决定）是合理的。”\n\n“股市波动‘可能’影响了我推动英伟达相关事项的决定。”",
-  "reply": 4,
-  "like": 25,
-  "rt": 2,
-  "view": 7515,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124886625176154421",
   "src": "fxtwitter-v2"
  }
 ]

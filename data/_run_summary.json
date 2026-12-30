@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-30T14:47:45Z",
+ "ran_at": "2026-12-30T15:17:57Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -12,17 +12,16 @@
   },
   {
    "handle": "dmjk001",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 500,
-   "cn": 433,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 855,
    "cn": 852,
@@ -32,10 +31,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 489,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
@@ -50,7 +49,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -104,10 +103,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 288,
-   "cn": 284,
-   "cn_new": 0
+   "new": 1,
+   "total": 289,
+   "cn": 285,
+   "cn_new": 1
   },
   {
    "handle": "tychozzz",
@@ -237,10 +236,10 @@
    "handle": "yijiangren",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 362,
    "cn": 328,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "octopusycc",
@@ -255,9 +254,9 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 384,
-   "cn": 360,
+   "new": 2,
+   "total": 386,
+   "cn": 361,
    "cn_new": 1
   },
   {
@@ -282,10 +281,10 @@
    "handle": "AntonLaVay",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 301,
-   "cn": 276,
-   "cn_new": 0
+   "new": 1,
+   "total": 302,
+   "cn": 277,
+   "cn_new": 1
   },
   {
    "handle": "xingpt",
@@ -309,7 +308,7 @@
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 464,
    "cn": 0,
    "cn_new": 0
