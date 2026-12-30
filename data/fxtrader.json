@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138272192475623761",
+  "time": "Wed Dec 30 13:53:12 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "特朗普：刚刚与普京就俄乌战争问题进行通话。强烈地感觉到，普京希望结束战争，实现和平。",
+  "reply": 1,
+  "like": 12,
+  "rt": 0,
+  "view": 3698,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HayrGe0boAAabrP.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138272192475623761",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138258072011436184",
   "time": "Wed Dec 30 12:57:05 +0000 2026",
   "user": "fxtrader",
@@ -8192,21 +8209,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124886625176154421",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124886350935871518",
-  "time": "Mon Nov 23 15:22:39 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普在最新的采访中谈及黄仁勋：黄仁勋判断失误，但并未做错任何事。已对黄仁勋进行了“非常彻底的调查”，黄仁勋脑子里装着没人知道的芯片。最大的威胁将是失去黄仁勋的智慧。已就国家安全问题向英伟达董事会作出保证。\n黄仁勋此前的不慎行为令人遗憾。黄仁勋将以更高水平重回英伟达。",
-  "reply": 2,
-  "like": 18,
-  "rt": 0,
-  "view": 8337,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124886350935871518",
   "src": "fxtwitter-v2"
  }
 ]

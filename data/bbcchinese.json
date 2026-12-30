@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138273953982431477",
+  "time": "Wed Dec 30 14:00:12 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入曾涉事的鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被重新讨论。https://bbc.in/4kjDS1L",
+  "reply": 2,
+  "like": 30,
+  "rt": 1,
+  "view": 3838,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138273953982431477",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138258904886755777",
   "time": "Wed Dec 30 13:00:24 +0000 2026",
   "user": "bbcchinese",
@@ -7920,21 +7935,6 @@
    "https://video.twimg.com/amplify_video/2122521296982491136/vid/avc1/720x1280/cxzanNpBapgjiX7Z.mp4?tag=16"
   ],
   "url": "https://x.com/bbcchinese/status/2122524854402589123",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122511062058549484",
-  "time": "Tue Nov 17 02:04:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "BBC调查发现，有中国顾问公司涉嫌协助富裕移民，伪装成艺术家以虚假资料申请英国的“全球人才签证”。报导揭露，一些移民试图钻制度漏洞，透过支付高额费用予中介伪造作品集，从而冒充为自己的作品。https://bbc.in/4t3nOFa",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 1123,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122511062058549484",
   "src": "fxtwitter-v2"
  }
 ]

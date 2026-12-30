@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138274147683680711",
+  "time": "Wed Dec 30 14:00:58 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China appointed Hong Lei as vice foreign minister on Wednesday, according to an official statement. https://www.reuters.com/world/china/china-names-hong-lei-vice-foreign-minister-2026-12-30/?taid=6b350e9aa19a870001ed5a35&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 0,
+  "rt": 0,
+  "view": 579,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138274147683680711",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138183379908436282",
   "time": "Wed Dec 30 08:00:17 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2120365950947992016",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120358388034871532",
-  "time": "Wed Nov 11 03:30:08 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "TSMC plans to invest up to $1 billion across leading AI developers Anthropic and OpenAI, highlighting the Taiwanese chipmaker's confidence in long-term demand for the technology even as concerns grow about soaring AI spending. https://www.reuters.com/world/china/tsmc-invest-up-1-billion-anthropic-openai-2026-11-10/?taid=6af3e140718669000144381e&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 1,
-  "like": 0,
-  "rt": 0,
-  "view": 453,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120358388034871532",
   "src": "fxtwitter-v2"
  }
 ]
