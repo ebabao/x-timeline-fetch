@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-30T17:18:38Z",
+ "ran_at": "2026-12-30T17:48:05Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -13,7 +13,7 @@
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -201,10 +201,10 @@
    "handle": "tig88411109",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 176,
-   "cn": 175,
-   "cn_new": 0
+   "new": 1,
+   "total": 177,
+   "cn": 176,
+   "cn_new": 1
   },
   {
    "handle": "darrencao2024",
@@ -254,10 +254,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 390,
    "cn": 365,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
