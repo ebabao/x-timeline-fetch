@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138107586474062207",
+  "time": "Wed Dec 30 02:59:07 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "葡萄牙足球巨星“C罗”克里斯蒂亚诺·罗纳尔多（Cristiano Ronaldo）在杜拜出席环球足球奖颁奖典礼时，呼吁世界各国领导人结束战争，并表示希望2027年能迎来和平。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 590,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138107444891168768/vid/avc1/720x1280/53RH8dOxRt1vdJMY.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138107586474062207",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138069796113576199",
   "time": "Wed Dec 30 00:28:57 +0000 2026",
   "user": "bbcchinese",
@@ -7916,21 +7933,6 @@
    "https://video.twimg.com/amplify_video/2122168057900720128/vid/avc1/608x1080/ZXxjioJRUWrKDF4J.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122192947596890361",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122177888338264257",
-  "time": "Mon Nov 16 04:00:11 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "黄仁勋的丑闻使外界开始关注新加坡作为半导体贸易中心的成功——以及其是否成为非法贸易行为场所的疑问。https://bbc.in/4zrW278",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1437,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122177888338264257",
   "src": "fxtwitter-v2"
  }
 ]
