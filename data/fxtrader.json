@@ -1,5 +1,42 @@
 [
  {
+  "id": "2138098650991698405",
+  "time": "Wed Dec 30 02:23:37 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "华为轮值董事长徐直军在新年致辞中表示，2026年销售收入预计超过1万亿元人民币，创历史新高。展望未来，2027年要把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来。\n\n🗒️按此推算，华为2026销售收入增速将超过13.5%，而2025年增速只有2.2%。\n\n徐直军之前曾透露，昇腾AI芯片今年发货量已突破百万，但未来几年制约发展的主要短板仍是供应不足，物料、先进制程和底层装备持续紧张。\n\n如果将资源向算力倾斜，手机等终端业务原本已经受到存储涨价和消费低迷的影响，未来可能继续承压。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 1609,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HawNXr1bsAAz2JF.jpg?name=orig",
+   "https://pbs.twimg.com/media/HawNYbAa8AAAEff.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138098650991698405",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138093073716670769",
+  "time": "Wed Dec 30 02:01:27 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "谷歌今年10月发布Gemini 4 Carbon时，把网络安全列为这款模型擅长的领域之一。两个月后的圣诞期间，Carbon和另一款模型Hydrogen的代码副本，被攻击者从谷歌的云端测试环境里拿走。\n\nCarbon和Hydrogen是谷歌已经正式发布的两款Gemini 4系列AI模型。谷歌10月28日发布Gemini 4 Carbon，称其为自家最强的模型，擅长网络安全、长时间运行的智能体任务、软件工程和科学推理。由于模型能力较强，谷歌当时选择分阶段开放，Carbon到11月10日才开始扩大供应。11月12日，谷歌推出Gemini 4 Hydrogen，取代Gemini 3.8 Flash，主打速度和较低的使用成本。\n\n12月24日和25日，也就是平安夜和圣诞节，攻击者入侵了谷歌一个部署Gemini模型的独立云端测试环境。根据谷歌官方的声明，攻击者利用了一个涉及员工凭证的漏洞，获取了这两款模型相关版本的代码副本，并称这两款模型已广泛开放使用。谷歌没有说明具体是哪一部分代码，也只给出了发生日期。谷歌安全团队随后阻断了攻击者对该测试环境的访问，具体阻断时间没有公布。\n\n当地时间12月29日，美国证券交易委员会（SEC）接收了谷歌母公司Alphabet提交的8-K文件，比当天美股开盘早6分钟。Alphabet把此事列在第1.05项“重大网络安全事件”下。同一天，谷歌安全工程副总裁Heather Adkins和谷歌云首席信息安全官Chris Betz联名发布官方博文，内容与SEC文件基本一致。\n\n谷歌在两份声明中都表示，没有发现模型被篡改、内部人员参与，或客户数据、用户数据、训练数据遭到未经授权访问的迹象，也没有发现迹象表明攻击者访问了其他模型，包括尚未发布的下一代模型。公司称产品和运营正常，正与执法部门合作调查并查明攻击者身份。\n\n目前，谷歌没有公布攻击者是谁，也没有说明被盗内容是否包括模型权重。模型权重是模型在训练中得到的大量数值参数，决定了模型如何根据输入生成回答。Alphabet在8-K中也没有给出事件造成的财务损失。\n\nBBC报道，谷歌向该台确认正在就此事与美国联邦调查局（FBI）联系，FBI拒绝置评。据FT报道，仅凭被盗代码，很难重现这两款模型中的任何一款。\n\n路透社引述专家的话报道，如果“模型代码”指的是运行训练好的模型所需的推理系统或周边系统，这件事并不太令人担心；如果指的是模型权重，风险就会上升到另一个层级。这是目前公众所知的首起头部AI公司代码被盗事件，但也可能只是因为谷歌的安全能力较强，比其他公司更容易发现这类泄露。",
+  "reply": 1,
+  "like": 3,
+  "rt": 0,
+  "view": 4146,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HawHgLsaQAAK3Rm.jpg?name=orig",
+   "https://pbs.twimg.com/media/HawHlUTboAAjkj4.jpg?name=orig",
+   "https://pbs.twimg.com/media/HawISdRbIAA8rTC.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138093073716670769",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138089005405385123",
   "time": "Wed Dec 30 01:45:17 +0000 2026",
   "user": "fxtrader",
@@ -8160,41 +8197,6 @@
    "https://pbs.twimg.com/media/HX0Kyq0aQAAH06a.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2124866484476543201",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124865970967842851",
-  "time": "Mon Nov 23 14:01:40 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#突发 英伟达董事会恢复黄仁勋总裁兼CEO职务。\n\n#行情 英伟达股价盘前拉升25%。 $NVDA",
-  "reply": 25,
-  "like": 120,
-  "rt": 10,
-  "view": 57085,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX0KUmPbkAAreof.jpg?name=orig",
-   "https://pbs.twimg.com/media/HX0KVC9bgAAEXo1.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124865970967842851",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124840869811667047",
-  "time": "Mon Nov 23 12:21:55 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "ARM公告\nhttps://newsroom.arm.com/news/arm-ceo-rene-haas-long-term-commitment-to-lead-companys-next-phase-of-growth",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 491,
-  "lang": "ja",
-  "media": [
-   "https://pbs.twimg.com/media/HXzzbF1bQAA9Rt_.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124840869811667047",
   "src": "fxtwitter-v2"
  }
 ]
