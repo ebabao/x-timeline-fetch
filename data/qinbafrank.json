@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138312643790377114",
+  "time": "Wed Dec 30 16:33:56 +0000 2026",
+  "user": "qinbafrank",
+  "name": "qinbafrank",
+  "text": "之前Anthropic说禁止利用claude进行大模型预训练的研究，然后第一刀就砍向SpaceX。这两家产品互为竞争对手（当然Claude当下还是大幅领先grok的），但SpaceX现在供给了Anthropic接近一半的算力（从三季度财报推算）。今天Anthropic切断SpaceX员工的访问权限，这两家蜜月期要结束了么？",
+  "reply": 3,
+  "like": 8,
+  "rt": 0,
+  "view": 2364,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HazOnHrbMAA4PWa.jpg?name=orig"
+  ],
+  "url": "https://x.com/qinbafrank/status/2138312643790377114",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138290192285045159",
   "time": "Wed Dec 30 15:04:44 +0000 2026",
   "user": "qinbafrank",

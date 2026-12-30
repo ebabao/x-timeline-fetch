@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138309544480743870",
+  "time": "Wed Dec 30 16:21:37 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Anthropic与马斯克SpaceX的算力合作闹掰，是因为Grok蒸馏了Claude？\n\n纽约时报报道称，Anthropic切断了马斯克旗下SpaceX与特斯拉对其AI的访问权限，原因是SpaceX工程师秘密地使用了Claude来训练Grok。\n\n此前出现过Anthropic单方面封禁账号的情况，但SpaceX工程师随后改用个人账号，甚至通过BlackboxAI等第三方加密服务绕过封锁继续访问。而在2026年11月发生的大规模切断访问权限事件，是Anthropic高层在发现违规规模后直接向SpaceX管理层提出了交涉，随后由SpaceX自己主动切断了内部员工对Claude的访问，并关停了数百名员工参与的相关蒸馏项目，同时特斯拉员工的访问权限也被一并切断。\n\n这起事件之所以引人关注，是因为两家公司在2026年原本处于深度商业合作关系中，Anthropic甚至同意在算力全部交付后，每月向SpaceX的人工智能部门支付约31亿美元用于租赁算力。此外，SpaceX针对Grok制定的用户协议中同样明确禁止客户利用Grok的输出结果来训练任何AI系统。\n\n特斯拉员工其实此前普遍更偏好使用Claude，尽管马斯克在2026年7月曾要求特斯拉员工尽量转用Grok，并对外部AI模型设置了每周200美元的报销上限，但仍有工程师每周在Anthropic模型上花费数千美元。\n\n$SPCX $ANT",
+  "reply": 3,
+  "like": 11,
+  "rt": 0,
+  "view": 3370,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HazLvIua8AAKsNy.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138309544480743870",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138307951207367011",
   "time": "Wed Dec 30 16:15:18 +0000 2026",
   "user": "fxtrader",
@@ -8200,21 +8217,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124887837359419715",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124887753645330774",
-  "time": "Mon Nov 23 15:28:13 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：我认为英伟达将公布一些非常亮眼的数字。\n昨晚与黄仁勋进行了交谈。他表示将比以往任何时候都更加努力。\n我们希望黄仁勋“站在我们这边”。投资者应该非常高兴。\n我为马斯克感到骄傲，我（在第一任期）保护了他。",
-  "reply": 1,
-  "like": 10,
-  "rt": 0,
-  "view": 2480,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124887753645330774",
   "src": "fxtwitter-v2"
  }
 ]
