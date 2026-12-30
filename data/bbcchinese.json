@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138258904886755777",
+  "time": "Wed Dec 30 13:00:24 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "部分美国民众欢迎这次军事行动，但也有人担心，美国可能因此卷入另一场冲突。https://bbc.in/4uof3pV",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 3107,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138258904886755777",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138249358848278679",
   "time": "Wed Dec 30 12:22:28 +0000 2026",
   "user": "bbcchinese",
@@ -7920,21 +7935,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122511062058549484",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122489466673647710",
-  "time": "Tue Nov 17 00:38:17 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "一些俄罗斯富豪渴望回到1990年代的寡头政治体制，当时商人掌握着权力。 https://bbc.in/4C7E7oA",
-  "reply": 4,
-  "like": 1,
-  "rt": 2,
-  "view": 2090,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122489466673647710",
   "src": "fxtwitter-v2"
  }
 ]

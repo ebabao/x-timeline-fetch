@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138258072011436184",
+  "time": "Wed Dec 30 12:57:05 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "央视旗下玉渊谭天发表文章称，智谱等国产大模型企业正在推进国产芯片适配工作，并在实际模型开发中取得成效。近期，就会有好消息发布。\n\n文章承认，美国进一步限制中国获取先进算力，会增加中国AI研发的难度，但认为从算力投入到模型产生价值，中间还有相当大的技术创新空间。\n\n智谱今年8月披露，已实现10万卡级国产芯片的规模化推理。训练方面，美团6月发布的1.6万亿参数模型LongCat-2.0，是在5万卡国产算力集群上从零完成预训练的。",
+  "reply": 2,
+  "like": 3,
+  "rt": 0,
+  "view": 3314,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HayduqXaAAAZJ1K.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138258072011436184",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138205676631421072",
   "time": "Wed Dec 30 09:28:53 +0000 2026",
   "user": "fxtrader",
@@ -8190,23 +8207,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124886350935871518",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124885499085279466",
-  "time": "Mon Nov 23 15:19:16 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国参议院银行委员会主席沃伦：“鲁莽决定让黄仁勋回归CEO职位，并不能改变一个事实：黄仁勋、英伟达高管以及公司董事会，仍需向国会交代公司遵守美国出口管制规定的情况。\n\n特朗普政府也需要向国会解释，为支持他的复职，美国政府高级官员提供了什么样的‘意见’，以及具体是哪些官员提供的。\n\n黄仁勋的回归，只会进一步增加通过两党出口管制法案的紧迫性，并确保英伟达不会游说扼杀这些立法、从而将国家安全置于风险之中。” https://x.com/Dareasmunhoz/status/2124881434527850978/photo/1",
-  "reply": 4,
-  "like": 35,
-  "rt": 2,
-  "view": 10147,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX0YUD0XoAAJR1k.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124885499085279466",
   "src": "fxtwitter-v2"
  }
 ]
