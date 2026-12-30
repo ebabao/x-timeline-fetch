@@ -1,5 +1,69 @@
 [
  {
+  "id": "2138064134633914760",
+  "time": "Wed Dec 30 00:06:27 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "FT：联邦调查局调查谷歌最先进人工智能模型被盗事件\n一名黑客窃取了Gemini4Carbon模型的代码，该模型在网络安全、编程和科学推理方面具备先进能力",
+  "reply": 0,
+  "like": 2,
+  "rt": 2,
+  "view": 1642,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Havt3tybAAA06wQ.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138064134633914760",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138057216062345534",
+  "time": "Tue Dec 29 23:38:58 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "路透：英伟达对AI 市场的掌控松动，黄仁勋的麻烦仍在持续\n消息人士称，英伟达芯片客户越来越愿意讨论将谷歌和AMD 作为替代选择\n较小的云服务公司此前担心，如果它们采用竞争性处理器，就会失去获取英伟达芯片的渠道\n消息人士称，谷歌预计明年芯片产量将与英伟达持平\n消息人士称，Meta 同意从谷歌与黑石集团的合资企业租用谷歌TPU 芯片2027 年的大部分产能",
+  "reply": 0,
+  "like": 5,
+  "rt": 0,
+  "view": 3333,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Havnl4kbcAEU9YZ.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138057216062345534",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137928399876502005",
+  "time": "Tue Dec 29 15:07:05 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "SeedWorld世界模型发布\nhttps://mp.weixin.qq.com/s/VaHAb42hmulKEKkz_8ZdrQ?scene=1",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 4928,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/dmjk001/status/2137928399876502005",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2137927915090411882",
+  "time": "Tue Dec 29 15:05:10 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "22:55【字节跳动Seed：SeedWorld世界模型发布】字节跳动Seed发布公告：今天，我们正式推出 SeedWorld 世界模型。世界模型要模拟的，不只是一个世界的样貌，还有它运转的内在规律。这些规律受复杂的逻辑支配，传统的提示式世界模型难以精确呈现。SeedWorld 模拟的世界具备高真实感、自然的原生音效，以及清晰的几何结构。除此之外，SeedWorld 探索了 Programmable World Model 的新范式，它允许用户精准控制世界中的空间布局、物体运动、相机视角及事件逻辑，而且这种控制能力还可以开放为接口，供下一代世界模型使用。",
+  "reply": 0,
+  "like": 11,
+  "rt": 2,
+  "view": 5604,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/dmjk001/status/2137927915090411882",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2137926040924340608",
   "time": "Tue Dec 29 14:57:43 +0000 2026",
   "user": "dmjk001",
@@ -8149,76 +8213,6 @@
   "lang": null,
   "media": [],
   "url": "https://x.com/dmjk001/status/2120492041188901357",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120491941075067301",
-  "time": "Wed Nov 11 12:20:50 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "路透关于微软FCC的报道更新增加了这一段话",
-  "reply": 0,
-  "like": 1,
-  "rt": 1,
-  "view": 1745,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW2AEGzbAAASZ2f.png?name=orig",
-   "https://pbs.twimg.com/media/HW2AGoxaQAEqiz1.jpg?name=orig",
-   "https://pbs.twimg.com/media/HW2AIDSasAAABsq.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120491941075067301",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120471133438738608",
-  "time": "Wed Nov 11 10:58:09 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：字节跳动准备未来几周推出类似 Muse 的智能体，以缩小人工智能差距",
-  "reply": 0,
-  "like": 5,
-  "rt": 0,
-  "view": 1186,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW1tEgwbAAAg9v_.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120471133438738608",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120441967092146421",
-  "time": "Wed Nov 11 09:02:15 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "华尔街日报：孙正义押注电力涡轮机的豪赌遭遇重挫\n软银预订了足以产生相当于六座胡佛大坝发电量的燃气轮机。这给公司带来了数十亿美元的损失。\n这家全球科技投资公司周二转变了方向，报告称其盈利受到 37 亿美元的损失 ，主要原因是取消了发电设备的预留订单。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 374,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW1ShB8WwAA3UA7.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120441967092146421",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120432526561022038",
-  "time": "Wed Nov 11 08:24:44 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：知情人士透露，长江存储技术股份有限公司计划最早于2027年第一季度在上海证券交易所进行首次公开​​募股。",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 1109,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW1KIkFacAAkK9m.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120432526561022038",
   "src": "fxtwitter-v2"
  }
 ]
