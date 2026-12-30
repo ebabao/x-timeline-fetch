@@ -1,5 +1,57 @@
 [
  {
+  "id": "2138189909152444918",
+  "time": "Wed Dec 30 08:26:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Don Tzu翻译为“懂子”好像更顺口一点",
+  "reply": 0,
+  "like": 5,
+  "rt": 1,
+  "view": 1248,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaxgBZQb0AA884z.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138189909152444918",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138189341159829880",
+  "time": "Wed Dec 30 08:23:59 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "上海提出到2030年全市智能算力规模力争突破500EFLOPS（FP16），接近今年9月170EFLOPS的3倍；探索多轨星座联动和算力星座规划，上海企业运营在轨卫星力争超3000颗，星座网络容量150Tbps以上。\n\n上海市经信委今日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》。方案提出，在青浦、松江、金山、临港、嘉定等核心承载区，依托现有基础力争打造十万卡级超大规模智算集群，支撑十万亿参数大模型训练。最新的“模塑申城”方案也提出实施“攀峰”计划，攻关十万亿参数级基础模型。\n\n此外，上海将推动传统数据中心和通信机房改造为边缘智算中心，探索天基算力与地面智算协同，并提升自主AI芯片部署率，推动智算芯片兼容自主训推框架。据中国信通院介绍，上海国产化算力占比已超过50%，而三年前还不足10%。\n\n文件计划加快卫星互联网组网部署。完善手机直连卫星（NTN）网络服务能力，推进卫星物联网商用试验。到2030年，本市企业运营在轨卫星力争超3000颗，星座网络容量150Tbps以上。（作为参照，上海的主力星座千帆计划今年底完成324颗的首阶段组网，相当于当前的十倍，发射节奏需要大幅提速）",
+  "reply": 0,
+  "like": 4,
+  "rt": 0,
+  "view": 1513,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaxemreasAAczbH.jpg?name=orig",
+   "https://pbs.twimg.com/media/HaxevisbMAAR9D2.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138189341159829880",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138185684384944630",
+  "time": "Wed Dec 30 08:09:27 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "《晚点LatePost》报道，字节跳动视频生成模型Seedance的年化经常性收入（ARR）从年初的8000万美元，涨到下半年一度接近45亿美元，约为6月的两倍多，但目前已经回落。\n\n作为参照，字节官方披露，截至11月底其整个大模型业务的ARR突破500亿元人民币。晚点称，火山引擎的AI服务销售额有一大半来自Seedance。\n\n晚点还提到，上半年AI漫剧公司签千万元年框都难拿到折扣，8、9月起火山销售开始主动谈Seedance 2.0的折扣。现在一些用不完年框额度的客户可以私下转售，火山不提供官方折扣。\n\n字节计划在2027年春节前后推出Seedance 3.0，参数规模在视频生成模型中前所未见。另外，字节还将重点强化Agent功能。",
+  "reply": 2,
+  "like": 13,
+  "rt": 0,
+  "view": 4167,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HaxcfxIbYAA3--4.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138185684384944630",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138183324581679613",
   "time": "Wed Dec 30 08:00:04 +0000 2026",
   "user": "fxtrader",
@@ -8153,56 +8205,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124882526934282404",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124877907130794493",
-  "time": "Mon Nov 23 14:49:06 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "Anthropic 已转跌。 $ANT",
-  "reply": 0,
-  "like": 12,
-  "rt": 1,
-  "view": 3880,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX0VHb1aMAEFhmE.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124877907130794493",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124875989369176515",
-  "time": "Mon Nov 23 14:41:28 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#观察 黄仁勋回归一事，英伟达董事会无疑是受到美国政府的压力与授意。除了特朗普多次公开表达对老黄的支持，贝森特也在周末的采访中说漏嘴，英伟达要找局外人，那老黄不就是局外人吗？",
-  "reply": 3,
-  "like": 11,
-  "rt": 0,
-  "view": 5549,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124875989369176515",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124874433605333184",
-  "time": "Mon Nov 23 14:35:17 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美股半导体板块全线反弹，费城半导体指数涨超14%，英伟达领涨，涨幅约30%，台积电涨17%，迈威尔科技、Arm涨18%，英特尔涨14%。\n$SOXQ $TSM $MRVL $ARM $INTC",
-  "reply": 1,
-  "like": 13,
-  "rt": 0,
-  "view": 7387,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX0RrElbQAAc-Gi.jpg?name=orig",
-   "https://pbs.twimg.com/media/HX0SARQboAI0vWD.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124874433605333184",
   "src": "fxtwitter-v2"
  }
 ]
