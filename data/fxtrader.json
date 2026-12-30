@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138307951207367011",
+  "time": "Wed Dec 30 16:15:18 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Anthropic因为被SpaceX蒸馏而封掉马斯克工程师的帐号？\n\n纽约时报报道称，Anthropic切断了马斯克旗下SpaceX与特斯拉对其AI的访问权限，原因是SpaceX工程师秘密地使用了Anthropic的AI来训练Grok。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": null,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HazLvIua8AAKsNy.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138307951207367011",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138290395935281364",
   "time": "Wed Dec 30 15:05:32 +0000 2026",
   "user": "fxtrader",
@@ -8198,21 +8215,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124887753645330774",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124886792281403453",
-  "time": "Mon Nov 23 15:24:24 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://x.com/fxtrader/status/2124886350935871518?a=hM_p0GEjXop77XuPowA&s=20",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 1635,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2124886792281403453",
   "src": "fxtwitter-v2"
  }
 ]
