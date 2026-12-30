@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138168217936056601",
+  "time": "Wed Dec 30 07:00:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "日本周一（12月28日）处决两名死刑犯，其中一人是36岁的植松圣。他于2016年在相模原市一间身心障碍者照护机构持刀行凶，造成19人死亡、26人受伤，是日本近年最严重的大规模杀人案之一。\n\n另一名被处决的死刑犯则是73岁的西山正三，他因1992年的抢劫杀人案被定罪。\n\n这是日本今年第二次执行死刑，累计已有三名死刑犯被处决，也是高市早苗内阁上台以来第二次执行死刑。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 381,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138163685403312128/vid/avc1/720x1280/A-BTItOagN7h0b_l.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138168217936056601",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138153374398697644",
   "time": "Wed Dec 30 06:01:04 +0000 2026",
   "user": "bbcchinese",
@@ -7914,23 +7931,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122268461891977688",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122253346425679927",
-  "time": "Mon Nov 16 09:00:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "一架英国航空客机于11月12日在英国伦敦希斯洛机场降落时，疑似以机尾擦撞跑道。\n\n这架编号BA431、从荷兰阿姆斯特丹飞往伦敦的班机，当时正进场降落，但机师在接近跑道时中止降落程序，并执行重飞。客机最终在第二次尝试时安全降落。",
-  "reply": 3,
-  "like": 1,
-  "rt": 1,
-  "view": 3050,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122191149628866560/vid/avc1/608x1080/J3wAzu3xY9yihPpH.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2122253346425679927",
   "src": "fxtwitter-v2"
  }
 ]
