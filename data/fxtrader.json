@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138697409140310344",
+  "time": "Thu Dec 31 18:02:52 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "优秀的创意，流畅的配合，营造出极佳的视觉效果。值得学习",
+  "reply": 3,
+  "like": 12,
+  "rt": 1,
+  "view": 4145,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138647174326128641/vid/avc1/1280x720/AP53FD3BgoX8g5iQ.mp4?tag=29"
+  ],
+  "url": "https://x.com/fxtrader/status/2138697409140310344",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138669183919669743",
   "time": "Thu Dec 31 16:10:42 +0000 2026",
   "user": "fxtrader",
@@ -8211,23 +8228,6 @@
    "https://pbs.twimg.com/media/HX31hNSbwAE5UWz.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2125124588267073698",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125101295539466261",
-  "time": "Tue Nov 24 05:36:45 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "黄仁勋接下来要接受两场国会听证。首先是12月1日（下周二）众议院三个委员会的闭门听证会，全程会有文字记录。随后是12月3日（下周四）参议院银行委员会公开听证会，重点关注美国芯片出口管制监管问题。",
-  "reply": 5,
-  "like": 15,
-  "rt": 0,
-  "view": 4440,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX3fkFlakAAnrJx.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2125101295539466261",
   "src": "fxtwitter-v2"
  }
 ]
