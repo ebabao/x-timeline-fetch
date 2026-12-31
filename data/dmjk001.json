@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138422306057965593",
+  "time": "Wed Dec 30 23:49:42 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "OpenAI 的芯片专家考虑走向“全垂直”\nHo 表示，在某个时候，他不会排除 OpenAI 建造自己的晶圆厂。“绝对不会排除这种可能。你知道，走向完全、完全、完全垂直整合，对吧？”",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 611,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha0zXmSbEAAnWWm.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138422306057965593",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138298367763677680",
   "time": "Wed Dec 30 15:37:13 +0000 2026",
   "user": "dmjk001",
@@ -8193,23 +8210,6 @@
    "https://pbs.twimg.com/media/HW4nmyYbwAA90Bv.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2120676033070522748",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120675956406780308",
-  "time": "Thu Nov 12 00:32:02 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：据一位知情人士透露， 英伟达公司董事会一直在与一家外部公司合作，物色首席执行官黄仁勋的潜在接替人选。",
-  "reply": 0,
-  "like": 4,
-  "rt": 1,
-  "view": 3576,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW4niEba4AAwCqs.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120675956406780308",
   "src": "fxtwitter-v2"
  }
 ]
