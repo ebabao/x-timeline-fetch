@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138518422699024817",
+  "time": "Thu Dec 31 06:11:38 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "在马斯克怒怼纽约时报为“屎报”后，有网友整理出纽时近年来针对马斯克、特斯拉与SpaceX的负面报道标题，其中一篇是《批评人士称美国正输掉重返月球的竞赛，矛头指向SpaceX》。\n\n对此，马斯克回应：“SpaceX将在月球上建立一个文明。”\n\n纽约时报在12月7日刚起诉SpaceX，指控Grok未经授权用它的文章训练，所以这轮口水战背后还有一场版权官司。",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 918,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha2J1_XaMAANcKe.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138518422699024817",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138471192348766443",
   "time": "Thu Dec 31 03:03:57 +0000 2026",
   "user": "fxtrader",
@@ -8206,21 +8223,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2125017786040914313",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125017397384114208",
-  "time": "Tue Nov 24 00:03:23 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "黄仁勋：这是我第一天上班。我还没有电脑，所以IT部门将会给我一台新的PC。\n\n黄仁勋没有穿皮衣，只是普通夹克。",
-  "reply": 3,
-  "like": 2,
-  "rt": 0,
-  "view": 1700,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125017397384114208",
   "src": "fxtwitter-v2"
  }
 ]
