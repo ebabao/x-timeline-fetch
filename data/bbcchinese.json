@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138485330265231760",
+  "time": "Thu Dec 31 04:00:08 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "尽管好莱坞电影《沙丘：第三部》在中国的首映礼及优先场放映被取消，但电影仍将按计划在中国上映。据报，放映活动被取消与电影服装设计师的言论有关。她表示，提莫西·查拉梅穿着的一套服装，其设计灵感来自西藏流亡精神领袖达赖喇嘛。https://bbc.in/4ARCPwa",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 2182,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138485330265231760",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138470407267025091",
   "time": "Thu Dec 31 03:00:50 +0000 2026",
   "user": "bbcchinese",
@@ -7920,21 +7935,6 @@
    "https://video.twimg.com/amplify_video/2122555013688172544/vid/avc1/1080x1920/_3pDQAGKGhwzarEX.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122557186354368716",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122539110451581375",
-  "time": "Tue Nov 17 03:55:33 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "当世界领导人本周齐聚深圳，他们将看到一座代表中国未来的科技之城：机器人、AI、摩天大楼，处处展现蓬勃的创新活力。\n\n但这很可能只是故事的一半：因为峰会停工的建筑工人、为生计奔波的零工群体，对未来有着不同的想象。https://bbc.in/4j2kyW9",
-  "reply": 5,
-  "like": 11,
-  "rt": 1,
-  "view": 4441,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122539110451581375",
   "src": "fxtwitter-v2"
  }
 ]
