@@ -1,5 +1,35 @@
 [
  {
+  "id": "2138432333166612793",
+  "time": "Thu Dec 31 00:29:33 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#后续 马斯克提出四点，回应纽约时报的报道，并解释Claude生成的token约占Grok训练数据的0.0001%，完全无关紧要，与真正“蒸馏”Anthropic相去甚远；是自己主动切断Claude的访问，报道本末倒置。\nhttps://x.com/fxtrader/status/2138431580347740564?LW=_LWZlO7_TrJTxQeC8jY&s=20",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 58,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2138432333166612793",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138431580347740564",
+  "time": "Thu Dec 31 00:26:33 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "马斯克进一步回应纽约时报的报道，解释SpaceX与Anthropic的争议。第一点，Grok训练中使用Claude的数据规模非常小。Grok的训练规模约为130万亿Tokens，而Anthropic提供的编程示例只是微不足道的一小部分，根本不重要。即使存在使用Claude生成内容的情况，也不足以对Grok的整体训练产生实质性影响。\n\n第二点，否认Anthropic切断了SpaceX的使用权限。马斯克将争议描述为一个关于数据污染的问题，是SpaceX主动切断了Claude的访问。\n\n第三点，强调AI服务商不能因为处理企业数据就获得数据所有权。SpaceX和Tesla使用Anthropic、OpenAI或者Google的AI工具处理内部数据，不意味着这些AI公司就能获得相关数据的所有权。\n如果AI服务商可以因为接触过企业数据，就主张拥有这些数据，那么随着AI工具越来越普及，所有数据最终都会受到所谓的AI污染，企业将无法正常使用任何AI工具。\n\n第四点，澄清双方关系已经恢复正常，自己在几天内恢复了Anthropic的使用权限。特斯拉与Anthropic的关系非常积极，上周已经与Anthropic签订长期使用协议。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 946,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2138431580347740564",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138413808720982437",
   "time": "Wed Dec 30 23:15:56 +0000 2026",
   "user": "fxtrader",
@@ -8183,40 +8213,6 @@
    "https://pbs.twimg.com/media/HX0gNiBaQAA6Uer.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2124891340765012409",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124889103108014087",
-  "time": "Mon Nov 23 15:33:35 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：我与习近平主席就黄仁勋进行了长时间的交谈。  习近平其实不太了解他。实际上，我很惊讶他对于黄仁勋了解得不多。",
-  "reply": 1,
-  "like": 29,
-  "rt": 4,
-  "view": 7035,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2124886017882619904/vid/avc1/1920x1080/SkTEIlV6irg811W1.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2124889103108014087",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124888558335095047",
-  "time": "Mon Nov 23 15:31:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "特朗普：更大的威胁将是失去像黄仁勋这样的人的智慧头脑。 那将是对我的威胁。",
-  "reply": 3,
-  "like": 28,
-  "rt": 1,
-  "view": 6176,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2124884536353845248/vid/avc1/1920x1080/D1-0jMJWDZtnUtAh.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2124888558335095047",
   "src": "fxtwitter-v2"
  }
 ]
