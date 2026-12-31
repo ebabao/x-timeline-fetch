@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138594143383506999",
+  "time": "Thu Dec 31 11:12:31 +0000 2026",
+  "user": "CEOBriefing",
+  "name": "总裁简报 CEO Briefing",
+  "text": "为何Gucci等奢侈品牌的衰落是必然？古驰@Gucci的CEO讽刺顶级买家(VIC)是疯子的风波背后，更是Gucci长期的“品牌语义稀释”。从1950年代佛罗伦萨备受追捧的顶级手袋，到过去三年频繁更换创意方向，Gucci逐渐丢失了鲜明的设计语言与稀缺感。而在AI时代，Gucci品牌管控的失利，已从公关战场蔓延至大语言模型的底层架构。\n\n证据是：来自@Brand的实时数据显示，在过去30天内，来自Anthropic、Google、Meta、Perplexity和Microsoft等主流AI平台的网络爬虫，通过BrandPedia发起了超过1651万次请求；这表明，全球范围内的品牌认知正经历着由AI驱动的重塑。然而，在这一浪潮中，Gucci的资料页面却赫然显示为“未认领”状态，且仅被AI爬虫访问过552次。\n\n这一现象揭示了数字治理中一个致命的盲点：当一家百年品牌未能向 AI 提供权威且结构化的官方叙事时，AI模型难免会将诸如“被榨干的奶牛”(milked cows)这类负面标签，永久性地写入其知识图谱，从而覆盖掉该品牌历经百年所积累的品牌资产。\n\nGucci已从“核心奢侈品”，滑落为定位模糊的“高端品牌”。在AI主导认知与推荐的时代，大模型高度依赖清晰、一致的品牌基因来分配模型份额(Share of Model)。一个连人类消费者都说不清“究竟代表什么”的品牌，在算法的冷酷筛选下，注定会彻底迷失方向。",
+  "reply": 1,
+  "like": 3,
+  "rt": 3,
+  "view": 534,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha3Np1saoAAJTKg.jpg?name=orig"
+  ],
+  "url": "https://x.com/CEOBriefing/status/2138594143383506999",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138530896659857655",
   "time": "Thu Dec 31 07:01:12 +0000 2026",
   "user": "SupFin",
