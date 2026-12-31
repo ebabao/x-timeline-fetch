@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138470407267025091",
+  "time": "Thu Dec 31 03:00:50 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "走过2026，有哪些振奋或悲剧瞬间让你最深刻？这一年，西藏泥石流与山西矿难带来沉重伤亡；宏福苑大火一周年后，人们在伤痕中持续寻找公义。与此同时，也有台股指数创高、港产太空人升空、徒手攀登台北101壮举，以及中国动画《牛来》意外爆红等时刻。",
+  "reply": 0,
+  "like": 10,
+  "rt": 3,
+  "view": 2854,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138470228933681152/vid/avc1/1080x1920/HxnsDON4nwWRyQSY.mp4?tag=16"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138470407267025091",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138432290455712199",
   "time": "Thu Dec 31 00:29:22 +0000 2026",
   "user": "bbcchinese",
@@ -7918,21 +7935,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122539110451581375",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122525146783080879",
-  "time": "Tue Nov 17 03:00:04 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "罗伯·派汀森（Robert Pattinson）早已在《暮光之城》系列、《蝙蝠侠》和《奥德赛》等电影，奠定了自己作为男主角、动作明星及演员的地位。如今，他接下詹姆士·庞德（James Bond；占士邦）一角，将使他的知名度更上一层楼。https://bbc.in/4iUWAw5",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 470,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122525146783080879",
   "src": "fxtwitter-v2"
  }
 ]

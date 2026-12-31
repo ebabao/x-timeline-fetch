@@ -1,5 +1,35 @@
 [
  {
+  "id": "2138470359821086833",
+  "time": "Thu Dec 31 03:00:39 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Chinese chipmakers are relying heavily on foreign machinery and technical expertise, corporate records show, exposing a vulnerability in Beijing's semiconductor self-sufficiency drive as sweeping new US export curbs loom. https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/?taid=6b35c557bf10a80001739c60&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 1,
+  "rt": 0,
+  "view": 476,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138470359821086833",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138462682009276594",
+  "time": "Thu Dec 31 02:30:08 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China accused Taiwan on Wednesday of betraying its own interests for a US export-control bill aimed at restricting Beijing's access to advanced AI chips, saying that the US move will \"inevitably\" impact Taiwan's semiconductor supply chain too. https://www.reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30/?taid=6b35be3005846800010ea9d2&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 2,
+  "rt": 1,
+  "view": 899,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138462682009276594",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138440055312077209",
   "time": "Thu Dec 31 01:00:14 +0000 2026",
   "user": "ReutersChina",
@@ -7467,36 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2120426397818651120",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120411327470415942",
-  "time": "Wed Nov 11 07:00:30 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "If you are looking for evidence of how enthusiastically China is adopting AI, look no further than the country's premier month-long Singles Day shopping festival. https://www.reuters.com/business/retail-consumer/chinas-singles-day-shopping-festival-puts-ai-selling-power-test-2026-11-11/?taid=6af4128e8a00c9000124a4c7&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 459,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120411327470415942",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120381049318379812",
-  "time": "Wed Nov 11 05:00:11 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Alice Huang built a career in Chinese finance before emerging in a very different arena: the global race for artificial-intelligence chips. https://www.reuters.com/business/finance/alice-huang-chinese-businesswoman-tied-nvidia-ceo-went-finance-chips-2026-11-10/?taid=6af3f65b22159d00010a096a&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 343,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120381049318379812",
   "src": "fxtwitter-v2"
  }
 ]
