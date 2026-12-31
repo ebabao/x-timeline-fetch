@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138577488045588892",
+  "time": "Thu Dec 31 10:06:20 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "因财报更新，上交所长江存储控股股份有限公司首次公开发行股票并在科创板上市IPO审核状态变更为中止。",
+  "reply": 0,
+  "like": 7,
+  "rt": 0,
+  "view": 6101,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha3A42abIAA6Dsx.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138577488045588892",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138521385702248585",
   "time": "Thu Dec 31 06:23:24 +0000 2026",
   "user": "dmjk001",
@@ -8197,23 +8214,6 @@
    "https://pbs.twimg.com/media/HW5yXk8bgAAvMQ6.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2120758319283585432",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120748245240680942",
-  "time": "Thu Nov 12 05:19:17 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "",
-  "reply": 0,
-  "like": 20,
-  "rt": 2,
-  "view": 16589,
-  "lang": null,
-  "media": [
-   "https://pbs.twimg.com/media/HW5pSElaMAATgsl.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120748245240680942",
   "src": "fxtwitter-v2"
  }
 ]
