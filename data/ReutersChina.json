@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138477878509457452",
+  "time": "Thu Dec 31 03:30:31 +0000 2026",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042, a White House official told Reuters https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/?taid=6b35cc570d961800018f7d25&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 1,
+  "rt": 0,
+  "view": 460,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138477878509457452",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138470359821086833",
   "time": "Thu Dec 31 03:00:39 +0000 2026",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2120433877462225347",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120426397818651120",
-  "time": "Wed Nov 11 08:00:23 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "The records highlight gaps in Washington's efforts to curb China's access to advanced technology. https://www.reuters.com/world/pla-linked-chinese-university-bought-nvidia-h200-chips-despite-us-blacklist-2026-11-11/?taid=6af42097d0eea10001e9b5ab&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 372,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120426397818651120",
   "src": "fxtwitter-v2"
  }
 ]
