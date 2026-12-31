@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138567244346995111",
+  "time": "Thu Dec 31 09:25:38 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。https://bbc.in/4ul94SS",
+  "reply": 5,
+  "like": 13,
+  "rt": 1,
+  "view": 3606,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138567244346995111",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138530605633863962",
   "time": "Thu Dec 31 07:00:03 +0000 2026",
   "user": "bbcchinese",
@@ -7914,23 +7929,6 @@
    "https://video.twimg.com/amplify_video/2122582526908854274/vid/avc1/1080x1920/OShsDfZYvLcJmHeV.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122600634570678523",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122585534254182488",
-  "time": "Tue Nov 17 07:00:01 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "特朗普、习近平和普京要见面了。\n\n这场首次由美中俄元首参与的三方会晤将在深圳举行。他们同时将出席亚太经济合作组织（APEC）峰会。特朗普启程时还表示，不排除与朝鲜领导人金正恩会面的可能性。\n\n那么，他们要聊什么？",
-  "reply": 6,
-  "like": 4,
-  "rt": 0,
-  "view": 4512,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122579191132749824/vid/avc1/1080x1920/hTFd5Y4C93gKVW7K.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2122585534254182488",
   "src": "fxtwitter-v2"
  }
 ]
