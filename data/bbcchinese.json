@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138530605633863962",
+  "time": "Thu Dec 31 07:00:03 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "法国奢侈品集团开云（Kering）执行长卢卡·德梅奥（Luca de Meo）周三（12月30日）公开道歉。此前，他将旗下品牌Gucci最富有的顾客形容为“疯子”，并称可以像“挤乳牛一样”从他们身上榨取金钱。\n\n开云正试图平息这场争议，以免影响德梅奥重振Gucci业绩的努力。",
+  "reply": 2,
+  "like": 3,
+  "rt": 1,
+  "view": 3025,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138520669294084096/vid/avc1/720x1280/9giV2GkWlixvJvEV.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138530605633863962",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138519190210322597",
   "time": "Thu Dec 31 06:14:41 +0000 2026",
   "user": "bbcchinese",
@@ -7914,23 +7931,6 @@
    "https://video.twimg.com/amplify_video/2122579191132749824/vid/avc1/1080x1920/hTFd5Y4C93gKVW7K.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122585534254182488",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122583229496734060",
-  "time": "Tue Nov 17 06:50:52 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "周一（11月16日）晚间，台北101外墙打灯声援辉达（Nvidia）创办人黄仁勋。此次点灯由台湾产业界重要成员共同发起，吸引不少民众驻足拍照。\n\n黄仁勋在台湾一直拥有极高人气，无论造访夜市、外出用餐、出席活动，都经常吸引大批民众围观。\n\n在风波爆发后，包括马斯克在内的一些科技界人士，皆传出希望黄仁勋能重新出任辉达执行长。美国总统特朗普则表示，他“不介意”看到黄仁勋重新出任辉达执行长。\n\n《金融时报》报导，黄仁勋正与相关人士讨论重返公司管理层的可能性。不过，BBC了解到，在公司内部调查仍持续进行的情况下，他短期内重掌辉达的机率并不高。",
-  "reply": 0,
-  "like": 3,
-  "rt": 2,
-  "view": 1710,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122554344130363392/vid/avc1/720x1280/yfIQvXLptTLEoPrY.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2122583229496734060",
   "src": "fxtwitter-v2"
  }
 ]
