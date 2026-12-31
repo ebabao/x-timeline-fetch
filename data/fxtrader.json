@@ -1,5 +1,42 @@
 [
  {
+  "id": "2138450456104042721",
+  "time": "Thu Dec 31 01:41:33 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "#数据 12月制造业PMI小幅回升主要靠生产，需求端仍在走弱。两项价格指数均创年内最低。\n\n从分项看，生产指数升至51.2；新订单指数降至49.3，新出口订单降至48.5。大型企业PMI升至50.8，中、小型企业分别降至48.1和47.0。价格端继续下行，主要原材料购进价格指数为47.1，出厂价格指数为45.2，两项均为年内最低。\n\n生产在扩张，新订单和出口订单却在下滑，可能意味着补库或赶工，后续需求跟不上的话，生产也会回落。\n\n价格指数显著回落，12月PPI的降幅可能扩大，通缩压力仍在。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1080,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha1M1k3bAAArLlK.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha1M3enaoAAyChe.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138450456104042721",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138449006640697430",
+  "time": "Thu Dec 31 01:35:48 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "中国12月官方制造业PMI为49.5，预期49.5，前值49.4；\n（连续三个月处于荣枯线下方）\n非制造业PMI为50，前值49.7；\n综合PMI为50.4，前值50.0。\n\n从全年看，2026年制造业PMI只有3月、4月、6月和9月高于荣枯线，5月持平，其余7个月都在收缩区间。投入成本偏高和内需疲软仍在拖累工厂。",
+  "reply": 3,
+  "like": 7,
+  "rt": 1,
+  "view": 3171,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha1LtoTboAEwktf.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha1Lvv_boAAmbjO.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha1LxcBaEAEmd9U.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138449006640697430",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138432333166612793",
   "time": "Thu Dec 31 00:29:33 +0000 2026",
   "user": "fxtrader",
@@ -8178,41 +8215,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2124896233009586480",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124893251807445429",
-  "time": "Mon Nov 23 15:50:04 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "纽约时报：耶鲁教授认为，重新启用黄仁勋作为CEO可能会带来长期的问题，“比如员工可能流失，同时还会面临更多的政治审查压力。”\n\n企业治理领域专家“对英伟达董事会决定重新任命黄仁勋感到困惑。”“我真的不知道该说什么好了。”",
-  "reply": 12,
-  "like": 38,
-  "rt": 3,
-  "view": 11727,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX0iYjUawAAyaxb.jpg?name=orig",
-   "https://pbs.twimg.com/media/HX0iddabsAAyOpa.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124893251807445429",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2124891340765012409",
-  "time": "Mon Nov 23 15:42:28 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "媒体Semafor披露，就在黄仁勋回归前的几个小时前，特朗普曾致电英伟达的董事会，争取让黄仁勋重返英伟达。\n\n知情人士表示，反对黄仁勋回归的人受到打击，因为得知ARM的CEO哈斯（接替黄仁勋的外部热门人选），确认与ARM的合同延长至2033年。",
-  "reply": 0,
-  "like": 4,
-  "rt": 1,
-  "view": 2272,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX0gNiBaQAA6Uer.jpg?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2124891340765012409",
   "src": "fxtwitter-v2"
  }
 ]
