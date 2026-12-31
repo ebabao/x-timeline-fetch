@@ -1,5 +1,40 @@
 [
  {
+  "id": "2138548095529201816",
+  "time": "Thu Dec 31 08:09:32 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "今日，全国人大常委会第二十六次会议表决通过《金融法》，4月1日起施行。\n\n在新的《金融法》将所有金融活动纳入监管，通过行政许可实施严格准入。\n\n法律明确，境外机构和个人未经批准，不得在境内提供金融产品和服务。也就是说，境外的外汇、期货、美港股、保险、理财等机构的推广招揽会被严格管控。",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 992,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha2kN2Ma4AAcM7P.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha2l_i3bMAAUx6y.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138548095529201816",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138543235299738039",
+  "time": "Thu Dec 31 07:50:14 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "美AI头部企业被曝，破坏性采购图书训练封闭模型。中国外交部回应：AI红利应由全人类共享\n在例行记者会上，有提问问到，近期美国AI头部企业却曝出通过批量采购图书和破坏性扫描训练自身大模型，但限制外部用户使用大模型，这一做法在国际上遭致大量批评和抵制，发言人有何评论？\n\n外交部发言人毛宁表示，人工智能发展得越快，越需要解决好如何发展、如何治理的问题。中方一贯主张人工智能应当以人为本、向上向善，始终受控于人，造福于民。人工智能不是少数国家和企业的专属，人工智能的红利应由全人类共享，构筑排他性壁垒，谋求技术垄断，只会限制创新空间，加剧数字鸿沟。各方应当在联合国和世界人工智能合作组织的框架下，加强对话合作，共同探索公正合理的治理体系，确保人工智能普惠包容、安全有序地发展。",
+  "reply": 2,
+  "like": 9,
+  "rt": 1,
+  "view": 3590,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha2hiW-bQAACa-L.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138543235299738039",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138518422699024817",
   "time": "Thu Dec 31 06:11:38 +0000 2026",
   "user": "fxtrader",
@@ -8193,36 +8228,6 @@
    "https://pbs.twimg.com/media/HX2rHamaAAAIO24.jpg?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2125042757207212324",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125021752157962347",
-  "time": "Tue Nov 24 00:20:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 日经225指数涨幅扩大至3%。",
-  "reply": 1,
-  "like": 0,
-  "rt": 1,
-  "view": 2430,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125021752157962347",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125017786040914313",
-  "time": "Tue Nov 24 00:04:55 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#行情 韩国股市高开，KOSPI指数盘初涨幅迅速扩大至6%。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 1113,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125017786040914313",
   "src": "fxtwitter-v2"
  }
 ]
