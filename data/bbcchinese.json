@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138606189373960404",
+  "time": "Thu Dec 31 12:00:23 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经济和交通基础设施的袭击已日益成为战争的显著特征，对平民造成严重影响。https://bbc.in/3YW4xuo",
+  "reply": 1,
+  "like": 3,
+  "rt": 1,
+  "view": 2478,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138606189373960404",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138575899071279438",
   "time": "Thu Dec 31 10:00:01 +0000 2026",
   "user": "bbcchinese",
@@ -7912,23 +7927,6 @@
    "https://video.twimg.com/amplify_video/2122585746125291520/vid/avc1/720x1280/k8Sc3iEqJ_TJS-Mu.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122630837426409743",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122615740348178918",
-  "time": "Tue Nov 17 09:00:03 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "你吃过无人机送的外卖吗？在深圳，这已成为许多上班族的日常。\n\n深圳是中国最具未来感的城市之一。本周，中国国家主席习近平将在此地接待包括美国总统特朗普和俄罗斯总统普京在内的多国领导人，向他们展示这座中国的“AI奇幻之城”。",
-  "reply": 2,
-  "like": 3,
-  "rt": 0,
-  "view": 1891,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122580050621198336/vid/avc1/1080x1920/U4LkLXCiL99iWNg3.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2122615740348178918",
   "src": "fxtwitter-v2"
  }
 ]
