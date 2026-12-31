@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138680195590836373",
+  "time": "Thu Dec 31 16:54:28 +0000 2026",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 480,
+  "lang": null,
+  "media": [
+   "https://pbs.twimg.com/media/Ha4eQX5agAA3eF4.png?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2138680195590836373",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138577488045588892",
   "time": "Thu Dec 31 10:06:20 +0000 2026",
   "user": "dmjk001",
@@ -8197,23 +8214,6 @@
    "https://pbs.twimg.com/media/HW54E-8bAAAd21Y.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2120764512714305612",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120758319283585432",
-  "time": "Thu Nov 12 05:59:19 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "路透：中国 AI 企业争相锁定英伟达芯片算力，间谍风波引发美国收紧限制担忧\n消息人士称，中国 AI 企业寻求海外英伟达云算力\n他们担心黄仁勋间谍风波可能促使美国限制远程芯片访问\n美国拟议法案将堵住中国公司利用的云计算出口管制漏洞\n因担心出口管制执法收紧，中国灰市买家也在囤积芯片",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 5945,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW5yXk8bgAAvMQ6.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120758319283585432",
   "src": "fxtwitter-v2"
  }
 ]
