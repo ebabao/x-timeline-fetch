@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138500430703284423",
+  "time": "Thu Dec 31 05:00:08 +0000 2026",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "Gucci高层公开称VIP客户“疯狂”，可像挤乳牛般挤取他们的钱，引发争议后公开道歉。母公司集团股价一度下跌，业界指道歉可能难挽回顶级客户信任。https://bbc.in/4au6dha",
+  "reply": 0,
+  "like": 2,
+  "rt": 0,
+  "view": 3183,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138500430703284423",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138485330265231760",
   "time": "Thu Dec 31 04:00:08 +0000 2026",
   "user": "bbcchinese",
@@ -7918,23 +7933,6 @@
    "https://video.twimg.com/amplify_video/2122554344130363392/vid/avc1/720x1280/yfIQvXLptTLEoPrY.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122570437024678229",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122557186354368716",
-  "time": "Tue Nov 17 05:07:23 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "“我觉得（特朗普）应该会说‘Amazing’吧。”\n\n亚太经济合作组织（APEC）峰会周三将在深圳登场，中美俄领导人也将在峰会期间举行历史性三方会晤。\n\nBBC实地探访，随处可见这座中国南方科技之都为此展开大规模准备。许多市民前往会议场馆附近拍照打卡，当局部署了大量警察和志愿者维持秩序。\n\n但也有人认为这场峰会过度打扰了生活。因为当局要求许多建筑工地停工，街头小摊贩也被要求临时歇业。",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 2233,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122555013688172544/vid/avc1/1080x1920/_3pDQAGKGhwzarEX.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2122557186354368716",
   "src": "fxtwitter-v2"
  }
 ]
