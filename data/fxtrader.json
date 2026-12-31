@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138669183919669743",
+  "time": "Thu Dec 31 16:10:42 +0000 2026",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Happy New Year！🎇\nTap the Like button and enjoy the 2027 New Year's fireworks go off.",
+  "reply": 1,
+  "like": 69,
+  "rt": 0,
+  "view": 2268,
+  "lang": "en",
+  "media": [
+   "https://pbs.twimg.com/media/Ha4UQTRacAEwdpy.png?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138669183919669743",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138666493139202179",
   "time": "Thu Dec 31 16:00:01 +0000 2026",
   "user": "fxtrader",
@@ -8211,21 +8228,6 @@
    "https://pbs.twimg.com/media/HX3fkFlakAAnrJx.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2125101295539466261",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125060191049978314",
-  "time": "Tue Nov 24 02:53:25 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#数据 工信部：截至9月底，中国智能算力规模达2592 EFLOPS，同比增长146%，",
-  "reply": 0,
-  "like": 3,
-  "rt": 0,
-  "view": 1918,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125060191049978314",
   "src": "fxtwitter-v2"
  }
 ]
