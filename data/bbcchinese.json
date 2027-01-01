@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138838717217357869",
+  "time": "Fri Jan 01 03:24:22 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "据报导，印控克什米尔一条偏远村庄近日遭遇大规模雪崩，造成至少60人死亡。道路已被封闭，大雪令直升机无法降落。\nhttps://bbc.in/4uIV45P",
+  "reply": 1,
+  "like": 6,
+  "rt": 2,
+  "view": 3106,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138838717217357869",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138803936567988698",
   "time": "Fri Jan 01 01:06:10 +0000 2027",
   "user": "bbcchinese",
@@ -7910,21 +7925,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122653185584078882",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122647313135071361",
-  "time": "Tue Nov 17 11:05:30 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "离开深圳充满科技感的天际线后，你将会看到习近平治下中国所面临的种种挑战。这是中国发展进程中截然不同的两面：一面是AI所承诺的耀眼前景；另一面则是工人的焦虑，他们担心自己是否还能在这个AI创造的未来中找到位置。\nhttps://www.bbc.com/zhongwen/articles/crgj360lnqv6o/simp",
-  "reply": 5,
-  "like": 4,
-  "rt": 1,
-  "view": 3122,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122647313135071361",
   "src": "fxtwitter-v2"
  }
 ]
