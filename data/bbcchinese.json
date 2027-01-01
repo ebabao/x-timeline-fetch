@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138803936567988698",
+  "time": "Fri Jan 01 01:06:10 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "习近平在新年贺词中谈过去一年中国在国际外交上的“积极作用”；对台论述不再称“统一大势不可阻挡”，而是希望台湾同胞一同参与“和平发展大业”。https://bbc.in/4g2ifSi",
+  "reply": 8,
+  "like": 3,
+  "rt": 0,
+  "view": 4117,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138803936567988698",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138649676408832484",
   "time": "Thu Dec 31 14:53:11 +0000 2026",
   "user": "bbcchinese",
@@ -7910,21 +7925,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122647313135071361",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122646633599123897",
-  "time": "Tue Nov 17 11:02:48 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "当世界领导人本周齐聚深圳，他们将看到一座代表中国未来的科技之城：机器人、AI、摩天大楼，处处展现蓬勃的创新活力。\n\n但这很可能只是故事的一半：因为峰会停工的建筑工人、为生计奔波的零工群体，对未来有着不同的想象。https://www.bbc.com/zhongwen/articles/c893rg46x0ygo/simp",
-  "reply": 3,
-  "like": 7,
-  "rt": 1,
-  "view": 3409,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122646633599123897",
   "src": "fxtwitter-v2"
  }
 ]
