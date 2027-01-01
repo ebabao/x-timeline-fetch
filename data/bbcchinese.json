@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138858209037476221",
+  "time": "Fri Jan 01 04:41:49 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国官方媒体周四播出了习近平的2027年新年贺词。他呼吁台湾民众“参与到两岸和平发展和祖国统一大业中来”，并称“中华儿女无论身在何方，血脉始终相连”。\n\n谈及中国经济时，习近平表示，尽管面临“风浪”，中国经济仍持续成长，彰显出强大活力和韧性。他还称，自己一直“惦念”民众就业、看病和养老等问题。",
+  "reply": 2,
+  "like": 3,
+  "rt": 0,
+  "view": 1155,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138850735483977728/vid/avc1/1080x1920/WHoerMCQhCTJoM7i.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138858209037476221",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138838717217357869",
   "time": "Fri Jan 01 03:24:22 +0000 2027",
   "user": "bbcchinese",
@@ -7910,21 +7927,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122661064718381347",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122653185584078882",
-  "time": "Tue Nov 17 11:28:51 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "多位科技业领袖表态支持让黄仁勋重掌英伟达CEO职位的行动，但这家AI晶片巨头的董事会无意让黄仁勋复职。https://bbc.in/4zQAS3D",
-  "reply": 3,
-  "like": 8,
-  "rt": 0,
-  "view": 4010,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122653185584078882",
   "src": "fxtwitter-v2"
  }
 ]
