@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138953409302507677",
+  "time": "Fri Jan 01 11:00:07 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "开云集团行政总裁卢卡·德梅奥形容Gucci客户是“疯子”的言论引起公愤。这宗事件突显企业高层的一时失言，可能引发反弹、损害品牌声誉，在某些情况下更可能令企业产生巨额损失。https://bbc.in/4kGoVHt",
+  "reply": 1,
+  "like": 2,
+  "rt": 0,
+  "view": 2892,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138953409302507677",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138938308759601618",
   "time": "Fri Jan 01 10:00:07 +0000 2027",
   "user": "bbcchinese",
@@ -7914,21 +7929,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122739099945541834",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122691247303188789",
-  "time": "Tue Nov 17 14:00:05 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "英国首相在伦敦金融城市长晚宴上向与会人士表示，“我们得到的脱欧结果并没有奏效”。https://bbc.in/4jmlu99",
-  "reply": 0,
-  "like": 1,
-  "rt": 0,
-  "view": 3579,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122691247303188789",
   "src": "fxtwitter-v2"
  }
 ]
