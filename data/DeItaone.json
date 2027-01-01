@@ -1,5 +1,20 @@
 [
  {
+  "id": "2139002800201781622",
+  "time": "Fri Jan 01 14:16:22 +0000 2027",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "$ANT - ANTHROPIC LAUNCHES PRIVACY AUDIT AFTER USER DATA SHARED WITH THIRD PARTY\n\nAnthropic is auditing its data practices and vendor relationships following two privacy incidents, Reuters reports.\n\nThe Claude developer disclosed that chat, project and artifact titles were inadvertently shared with Sift, a third-party fraud prevention provider.\n\nSome users’ mobile location data may also have been collected, although Anthropic says full conversations were not shared.\n\nThe company is working to delete the affected data, reduce unnecessary collection and strengthen privacy safeguards.\n\nCTO Rahul Patil pledged increased investment in security and a public review of vendor practices.",
+  "reply": 1,
+  "like": 13,
+  "rt": 1,
+  "view": 21405,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2139002800201781622",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138773064150311311",
   "time": "Thu Dec 31 23:03:29 +0000 2026",
   "user": "DeItaone",
