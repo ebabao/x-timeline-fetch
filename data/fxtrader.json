@@ -1,5 +1,42 @@
 [
  {
+  "id": "2138815483658854674",
+  "time": "Fri Jan 01 01:52:03 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "恒大地产从受理破产清算到被宣告破产，只用了4个多月。据管理人披露，账上的货币资金只剩3.8亿元，而债权人申报的债务总额约1.2万亿元。\n\n恒大地产是中国恒大在境内房地产业务的总部平台。今年8月20日，深圳中院一审判处许家印无期徒刑，对恒大地产判处罚金70亿元。第二天，广州农商银行华夏支行申请对恒大地产破产清算，法院当日受理。\n\n在12月8日的第一次债权人会议上，管理人提请宣告破产。会议文件显示，恒大地产对外债权共3707.6亿元，其中非关联方债权只有67.2亿元；已确定的债权约2394亿元，另有约7357亿元暂缓确定。据21世纪经济报道，保交楼任务已大部分完成，化解近万亿元的预售购房款债务。",
+  "reply": 1,
+  "like": 4,
+  "rt": 1,
+  "view": 1677,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha6ZR82aMAAAFFj.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138815483658854674",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138812361507295689",
+  "time": "Fri Jan 01 01:39:38 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "马斯克的SpaceXSI推出Grok 5测试版，在第三方评测机构Artificial Analysis的综合智能指数上拿到60分，比上一代Grok4.7的34分高出26分，排到全球第三。只落后于Claude Opus 5.6（65分）和GPT-6.3 Astra（61分）。目前只对部分受邀用户和企业开放，普通用户还不能直接用。\n\nAPI价格每百万输入token 2美元，输出6美元，缓存输入0.2美元，和Grok 4.7的基础价一样。测试期打五折，使用额度也更高。目前支持50万上下文，官方称测试结束后开放100万。\n\n之前火爆全网的GPT-6.3 Astra的碎纸还原能力，Grok 5也在展示中秀了一把。\n\n官方还放出了几个演示，其中一个是用照片、激光雷达和城市数据重建曼哈顿4.5万多栋建筑，带能坐的地铁和遵守信号灯的车流，单次会话跑了2.9万个智能体，写了450万行代码。安全方面，官方称长对话越狱的有害配合率从Grok 4.7的0.65%降到0，并针对网络攻击类滥用加了专门防护，完整的模型卡还没发布。\n\n工程和编程方面，特斯拉工程测试TeslaBench 85.3%，高于Opus 5.6的82.7%和GPT-6.3 Astra的82.0%；长任务编程测试SWE-Marathon 85.0%，高于GPT-6.3 Astra的81.7%。但终端操作测试Terminal-Bench 4.1为67.7%，低于Opus 5.6的73.7%；编程测试CodeBench 4.1为67.5%，和GPT-6.3 Astra的67.7%基本持平。\n\n知识工作方面，Artificial Analysis的AA-Briefcase（AI智能体办公任务）得分1822，排第一；OfficeQA Pro V2为78.9%，和Gemini 4 Neon并列最高。\n\n金融能力方面，DAYJOB: Finance为51.7%，和Opus 5.6的51.2%接近；但DeepFinance为63.1%，明显低于Opus 5.6的77.6%。\n\n推理测试方面，高难度推理测试HLE-Diamond只有60.2%，比Opus 5.6的75.9%低15.7个百分点，是它差距最大的一项。\n\n网络安全能力，漏洞测试DeepCVE为58.1%，高于Gemini 4 Neon的50.5%。\n\n从公布的成绩看，Grok 5在“动手干活”的任务上已经追到最前面，在纯推理和专业金融分析上展示还稍落后于Claude。",
+  "reply": 3,
+  "like": 8,
+  "rt": 1,
+  "view": 2461,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha6TOorbkAAQhr2.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha6WdSSaMAAqmjk.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha6WezzboAAXWjQ.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha6Wf9yaIAA5yDd.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2138812361507295689",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138792665194123775",
   "time": "Fri Jan 01 00:21:22 +0000 2027",
   "user": "fxtrader",
@@ -8192,40 +8229,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2125143350416388122",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125142595848540390",
-  "time": "Tue Nov 24 08:20:52 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国商务部将Megaspeed及其母公司Swiftdata、关联公司Speedmatrix在内的7家新马泰公司拉进实体清单，理由是这些实体存在参与将先进计算产品转移至未经授权的最终用途或最终用户的重大风险。\n\n清单内的企业，涉及受EAR管辖的所有物项，出口、再出口及境内转移均须申请许可，原则上会被拒绝。\n\n阿里巴巴旗下的新加坡企业Apex Enterprise Solutions也在清单中。\n\n阿里巴巴发言人回应：“将Apex Enterprise Solutions列入实体清单是错误的。Apex从未转移任何受美国出口管制的先进计算芯片。我们将通过一切法律途径，维护公司的合法权益和声誉。”",
-  "reply": 1,
-  "like": 2,
-  "rt": 0,
-  "view": 2535,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX4FW55aIAAmDtL.jpg?name=orig",
-   "https://pbs.twimg.com/media/HX4FYToa8AAUzZD.jpg?name=orig",
-   "https://pbs.twimg.com/media/HX4FuEabEAA6WYR.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2125142595848540390",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125136760380473551",
-  "time": "Tue Nov 24 07:57:41 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "俄罗斯外交部指控身为北约与欧盟成员国的爱沙尼亚进行了一系列“濒临引发公开战争”的敌对行动。\n\n此前爱沙尼亚宣布计划从12月1日起关闭与俄罗斯的边境口岸，为期至少六个月。\n\n爱沙尼亚指责俄罗斯安全部门策划一起针对该国国防企业的纵火未遂袭击事件，俄罗斯否认涉案。",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1427,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125136760380473551",
   "src": "fxtwitter-v2"
  }
 ]
