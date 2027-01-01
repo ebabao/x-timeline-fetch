@@ -1,5 +1,35 @@
 [
  {
+  "id": "2139099887488618951",
+  "time": "Fri Jan 01 20:42:10 +0000 2027",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "TRUMP SAYS IRAN NEEDS TO BE PUNISHED, AXIOS REPORTER\n\nDuring a Thursday call with Qatar’s emir, President Trump reportedly spoke harshly about Iran, emphasizing that Tehran needs to be punished for its behavior, according to a source briefed on the call.",
+  "reply": 13,
+  "like": 59,
+  "rt": 13,
+  "view": 30827,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2139099887488618951",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2139099364383412364",
+  "time": "Fri Jan 01 20:40:05 +0000 2027",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "ANTHROPIC APOLOGIZES FOR SHARING USER DATA WITH THIRD-PARTY VENDOR\n\nAnthropic disclosed that it shared chat, project and artifact titles, as well as some mobile location data, with fraud prevention vendor Sift.\n\nThe disclosure affected web and desktop users across all subscription plans between June 2024 and December 2026.\n\nAnthropic confirmed that full conversations were not shared and pledged to audit vendor relationships, strengthen privacy practices and expand its privacy team.",
+  "reply": 20,
+  "like": 50,
+  "rt": 11,
+  "view": 31725,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2139099364383412364",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139061184003219920",
   "time": "Fri Jan 01 18:08:22 +0000 2027",
   "user": "DeItaone",
@@ -7480,20 +7510,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/DeItaone/status/1909253537944461750",
-  "src": "guest-gql"
- },
- {
-  "id": "1909251526024904891",
-  "time": "Mon Apr 07 14:26:50 +0000 2025",
-  "user": "DeItaone",
-  "name": "*Walter Bloomberg",
-  "text": "wtf\n\n🚨 *CNBC: NO ONE AT WHITE HOUSE IS AWARE OF 90 DAY PAUSE https://t.co/qllyzCnpzq",
-  "reply": 688,
-  "like": 11209,
-  "rt": 1373,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/DeItaone/status/1909251526024904891",
   "src": "guest-gql"
  }
 ]
