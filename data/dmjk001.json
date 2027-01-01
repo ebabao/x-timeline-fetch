@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139003001356582983",
+  "time": "Fri Jan 01 14:17:10 +0000 2027",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "The Information预测2027：英伟达丑闻可能引发特朗普第三次弹劾",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 1143,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha9D1GLbMAILh5U.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2139003001356582983",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138808120478781819",
   "time": "Fri Jan 01 01:22:47 +0000 2027",
   "user": "dmjk001",
@@ -8197,23 +8214,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/dmjk001/status/2120832346836607168",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120805119663165730",
-  "time": "Thu Nov 12 09:05:17 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "路透：英伟达亚洲供应链为“后黄仁勋时代”做准备\n从存储芯片强国韩国到先进芯片制造重镇台湾，正在重新制定计划，以防首席执行官黄仁勋因被曝两段婚外情而去职。\n一位知情人士向路透社透露，英伟达（NVDA.O）董事会将于周三晚些时候召开会议 ，决定黄仁勋的去留。这与周日董事会表态信任黄仁勋及其领导团队的做法相比，策略发生了急剧转变。",
-  "reply": 0,
-  "like": 5,
-  "rt": 0,
-  "view": 6560,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW6dAhqbUAASDga.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120805119663165730",
   "src": "fxtwitter-v2"
  }
 ]
