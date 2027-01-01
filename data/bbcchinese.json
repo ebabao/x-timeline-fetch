@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138885367285891364",
+  "time": "Fri Jan 01 06:29:44 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "一名在美国出生的11岁男童在乌兰巴托甘丹寺进行坐床仪式，成为蒙古地位最高的佛教领袖。\n\n他被称为第十世哲布尊丹巴呼图克图，也被称为博格多格根。此前获达赖喇嘛认定为该职位的转世灵童。\n\n这项认定激怒了北京。中国外交部敦促蒙古尊重中国的立场，并“抵制干涉”。",
+  "reply": 7,
+  "like": 15,
+  "rt": 3,
+  "view": 3866,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138884298963111936/vid/avc1/1080x1920/PAEuHinmWt9ZJdOH.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138885367285891364",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138876086280769878",
   "time": "Fri Jan 01 05:52:52 +0000 2027",
   "user": "bbcchinese",
@@ -7912,21 +7929,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122676150111469625",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122666399831335400",
-  "time": "Tue Nov 17 12:21:21 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "台湾试图以企业家身份与科技优势扩大能见度，中国则以原则框架维持主导权。APEC作为平台，或许能让双方同时在场，但仍难以消弭两岸在全球外交参与的既有分歧。\nhttps://www.bbc.com/zhongwen/articles/ck5y1g89jnnxo/simp",
-  "reply": 1,
-  "like": 3,
-  "rt": 0,
-  "view": 3701,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122666399831335400",
   "src": "fxtwitter-v2"
  }
 ]
