@@ -1,5 +1,20 @@
 [
  {
+  "id": "2138905301889790038",
+  "time": "Fri Jan 01 07:48:57 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "中国广东法院宣告“恒大地产集团”破产。这是恒大集团旗下地产业务子公司之一。https://bbc.in/4mes3wn",
+  "reply": 3,
+  "like": 15,
+  "rt": 0,
+  "view": 5027,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2138905301889790038",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138885367285891364",
   "time": "Fri Jan 01 06:29:44 +0000 2027",
   "user": "bbcchinese",
@@ -7914,21 +7929,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122678823498219582",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122676150111469625",
-  "time": "Tue Nov 17 13:00:06 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "新竹市是民众党此前唯一赢得执政权的县市，现任市长高虹安寻求连任，她这次虽已退出民众党、改以无党籍身分参选，但学者指出其选情不仅将影响双方未来合作模式能否延续，也可能牵动2028年全国大选的政治布局。https://bbc.in/4iSX7OV",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 2862,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122676150111469625",
   "src": "fxtwitter-v2"
  }
 ]
