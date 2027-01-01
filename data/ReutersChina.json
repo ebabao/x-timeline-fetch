@@ -1,5 +1,35 @@
 [
  {
+  "id": "2138832745581211840",
+  "time": "Fri Jan 01 03:00:38 +0000 2027",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "China court declares Evergrande's main property unit bankrupt https://www.reuters.com/legal/litigation/china-court-declares-evergrandes-main-property-unit-bankrupt-2027-01-01/?taid=6b3716d6a19a870001ed696b&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 2,
+  "rt": 1,
+  "view": 446,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138832745581211840",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2138825129303912818",
+  "time": "Fri Jan 01 02:30:22 +0000 2027",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Taiwan President Lai Ching-te rejected U.S. President Donald Trump's characterisation of Taiwan and its semiconductor industry on Friday, saying it was \"basically not factual\". https://www.reuters.com/world/china/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-2027-01-01/?taid=6b370fbe0d9618000110eb44&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 1,
+  "view": 815,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2138825129303912818",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138802622123450562",
   "time": "Fri Jan 01 01:00:56 +0000 2027",
   "user": "ReutersChina",
@@ -7467,36 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2120788778834907621",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120773622037938258",
-  "time": "Thu Nov 12 07:00:08 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "The outcome of the US midterms is unlikely to soften Washington's protectionist trade stance and may instead increase uncertainty around tariffs, warned Gabriel Felbermayr, a member of the influential German Council of Economic Experts. https://www.reuters.com/world/china/german-economic-adviser-sees-higher-us-tariff-risks-after-midterms-2026-11-11/?taid=6af563f8c6e52100014d9550&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 0,
-  "like": 3,
-  "rt": 1,
-  "view": 1703,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120773622037938258",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120743548177805571",
-  "time": "Thu Nov 12 05:00:38 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Taiwan is participating in this year's APEC leaders' summit in China on the principle of interaction on an \"equal basis\", President Lai Ching-te said on Thursday, after his government called for a written guarantee from Beijing for that to happen. https://www.reuters.com/world/china/taiwan-is-taking-part-apec-china-summit-an-equal-basis-president-says-2026-11-12/?taid=6af547f5191e680001acf6ec&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 11,
-  "like": 22,
-  "rt": 4,
-  "view": 6974,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2120743548177805571",
   "src": "fxtwitter-v2"
  }
 ]
