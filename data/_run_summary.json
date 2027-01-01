@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-01T21:17:58Z",
+ "ran_at": "2027-01-01T21:47:54Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -12,17 +12,16 @@
   },
   {
    "handle": "dmjk001",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
-   "total": 500,
-   "cn": 433,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "baoshu88",
    "ok": true,
-   "src": "fxtwitter-v2",
+   "src": "guest-gql",
    "new": 0,
    "total": 856,
    "cn": 853,
@@ -309,7 +308,7 @@
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 0,
    "cn_new": 0
