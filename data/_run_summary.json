@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-01T05:17:51Z",
+ "ran_at": "2027-01-01T05:47:51Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -49,7 +49,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -103,10 +103,10 @@
    "handle": "qinbafrank",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 301,
    "cn": 297,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "tychozzz",
