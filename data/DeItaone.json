@@ -1,5 +1,35 @@
 [
  {
+  "id": "2139126954921955649",
+  "time": "Fri Jan 01 22:29:43 +0000 2027",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "THREE EXPLOSIONS HEARD IN IRAN'S NORTHEASTERN CITY OF MASHHAD, LOCATION AND NATURE NOT CLEAR - FARS NEWS AGENCY",
+  "reply": 18,
+  "like": 275,
+  "rt": 23,
+  "view": 54937,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2139126954921955649",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2139126872109695227",
+  "time": "Fri Jan 01 22:29:24 +0000 2027",
+  "user": "DeItaone",
+  "name": "*Walter Bloomberg",
+  "text": "TRUMP MEETS NATIONAL SECURITY TEAM ON IRAN AS POTENTIAL STRIKES LOOM - WSJ",
+  "reply": 17,
+  "like": 198,
+  "rt": 25,
+  "view": 48231,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/DeItaone/status/2139126872109695227",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139123250085212374",
   "time": "Fri Jan 01 22:15:00 +0000 2027",
   "user": "DeItaone",
@@ -7485,34 +7515,6 @@
   "view": null,
   "lang": "en",
   "url": "https://x.com/DeItaone/status/1910749757477392486",
-  "src": "guest-gql"
- },
- {
-  "id": "1910372484177920482",
-  "time": "Thu Apr 10 16:41:07 +0000 2025",
-  "user": "DeItaone",
-  "name": "*Walter Bloomberg",
-  "text": "EU AND CHINA START NEGOTIATIONS TO ABOLISH EU TARIFFS ON CHINESE ELECTRIC VEHICLES - HANDELSBLATT",
-  "reply": 607,
-  "like": 12463,
-  "rt": 1103,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/DeItaone/status/1910372484177920482",
-  "src": "guest-gql"
- },
- {
-  "id": "1910024804083654959",
-  "time": "Wed Apr 09 17:39:34 +0000 2025",
-  "user": "DeItaone",
-  "name": "*Walter Bloomberg",
-  "text": "🚨 BESSENT: COUNTRIES WHO DID NOT RETALIATE WILL BE REWARDED",
-  "reply": 182,
-  "like": 4387,
-  "rt": 311,
-  "view": null,
-  "lang": "en",
-  "url": "https://x.com/DeItaone/status/1910024804083654959",
   "src": "guest-gql"
  }
 ]
