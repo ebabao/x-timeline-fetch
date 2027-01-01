@@ -1,5 +1,22 @@
 [
  {
+  "id": "2138916599469896145",
+  "time": "Fri Jan 01 08:33:51 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "随着新西兰奥克兰天空塔的烟火绽放，全球各地接力迎接2027年的到来。🎉🎆\n\n这是全球多座城市的跨年画面集锦。一起来看看世界各地的人民是如何告别2026，迎接新的一年。",
+  "reply": 0,
+  "like": 12,
+  "rt": 0,
+  "view": 2426,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2138915650936451072/vid/avc1/1080x1920/KPdbxyAUrKIw_gSe.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2138916599469896145",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138905301889790038",
   "time": "Fri Jan 01 07:48:57 +0000 2027",
   "user": "bbcchinese",
@@ -7914,21 +7931,6 @@
    "https://video.twimg.com/amplify_video/2122685310203207680/vid/avc1/1280x720/hoYWQ6JF-26YCzjt.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2122685482836652071",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122678823498219582",
-  "time": "Tue Nov 17 13:10:43 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "深圳被誉为中国最具未来感的城市之一。在本周的APEC峰会，中国国家主席习近平将在这里，接待包括美国总统特朗普和俄罗斯总统普京在内的多国领袖，向他们展示这座中国的人工智能之都。\n\n但这座城市还有另一面，是领袖们看不到的。BBC记者实地采访，听听赶上AI潮流的年轻人，以及传统产业的工人们怎么说。https://www.youtube.com/watch?v=n6EGnueJmt4",
-  "reply": 0,
-  "like": 2,
-  "rt": 0,
-  "view": 2324,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122678823498219582",
   "src": "fxtwitter-v2"
  }
 ]
