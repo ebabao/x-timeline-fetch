@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T09:49:33Z",
+ "ran_at": "2027-01-02T10:19:46Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -12,11 +12,12 @@
   },
   {
    "handle": "dmjk001",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 500,
+   "cn": 433,
+   "cn_new": 0
   },
   {
    "handle": "baoshu88",
@@ -40,10 +41,10 @@
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 344,
    "cn": 299,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "ReutersChina",
@@ -227,10 +228,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 334,
    "cn": 333,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
@@ -255,8 +256,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 415,
-   "cn": 390,
+   "total": 416,
+   "cn": 391,
    "cn_new": 1
   },
   {
@@ -359,7 +360,7 @@
   {
    "handle": "fx678",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
