@@ -1,5 +1,20 @@
 [
  {
+  "id": "2139164962232680546",
+  "time": "Sat Jan 02 01:00:45 +0000 2027",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "The Chinese lawyer reportedly at the center of a US Justice Department espionage investigation on Thursday denied being a spy and said she never betrayed clients or colleagues while employed at the Beijing office of the US-based law firm WilmerHale. https://www.reuters.com/legal/legalindustry/ex-wilmerhale-lawyer-denies-spying-china-2027-01-02/?taid=6b384c3dbf10a8000173aec2&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 0,
+  "rt": 1,
+  "view": 548,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2139164962232680546",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139013826355896617",
   "time": "Fri Jan 01 15:00:11 +0000 2027",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2121083165485752521",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121075708386550166",
-  "time": "Fri Nov 13 03:00:31 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "US Attorney General Todd Blanche said on Thursday that the Justice Department has not yet reached a conclusion on whether Alice Huang, the Chinese businesswoman who had an affair with former Nvidia CEO Jensen Huang, was a Chinese spy. https://www.reuters.com/world/china/us-justice-department-has-not-concluded-alice-huang-was-chinese-spy-blanche-says-2026-11-12/?taid=6af67d4f22159d0001dbc6e0&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 2,
-  "like": 7,
-  "rt": 1,
-  "view": 2521,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2121075708386550166",
   "src": "fxtwitter-v2"
  }
 ]
