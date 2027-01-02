@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139314654841385294",
+  "time": "Sat Jan 02 10:55:34 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "以色列第12频道援引消息人士称，伊朗最高领袖穆杰塔巴在袭击中身亡。伊朗革命卫队指挥官艾哈迈德·瓦希迪极有可能也在袭击中丧生。\n\n以色列和伊朗依然在各说各话",
+  "reply": 3,
+  "like": 14,
+  "rt": 2,
+  "view": 4948,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HbBeyezaUAAOB_E.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2139314654841385294",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139311912190177456",
   "time": "Sat Jan 02 10:44:41 +0000 2027",
   "user": "fxtrader",
@@ -8230,24 +8247,6 @@
   "lang": null,
   "media": [],
   "url": "https://x.com/fxtrader/status/2125581083681099855",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125581003930603652",
-  "time": "Wed Nov 25 13:22:57 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "#新闻 特朗普政府准备对中国和另外十几个贸易伙伴加征新一轮关税，其中中国的拟议税率最高，为20%。美国高级官员说，如果两国之间正在进行的谈判和已达成的协议等因素不再起作用，税率可能升到40%。\n\n关税最早明年1月生效。在那之前，美国政府还要走完公开征求意见程序，并举行听证会。\n\n能源、美国难以种植的食品、部分半导体芯片和药品都有大范围豁免。汽车、钢铁、铝这类已经有关税的产品，新关税不会再叠加。\n\n美国最高法院今年早些时候推翻了特朗普的全球关税，特朗普打算动用这一轮最新的关税措施来重启自己的贸易议程。依据是美国贸易代表办公室做了几个月的调查，认定外国政府通过补贴、优惠贷款等手段刺激过剩产能，再以人为压低的价格倾销，冲击美国企业。\n\n美国官员认为各方报复会比较有限，因为相关伙伴事先已经收到通知。",
-  "reply": 2,
-  "like": 6,
-  "rt": 0,
-  "view": 5586,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HX-T3KfbAAAX33N.png?name=orig",
-   "https://pbs.twimg.com/media/HX-T-SsbwAAfve1.png?name=orig"
-  ],
-  "url": "https://x.com/fxtrader/status/2125581003930603652",
   "src": "fxtwitter-v2"
  }
 ]

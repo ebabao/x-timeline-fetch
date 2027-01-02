@@ -1,14 +1,14 @@
 {
- "ran_at": "2027-01-02T10:49:04Z",
+ "ran_at": "2027-01-02T11:18:24Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 2,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 490,
-   "cn_new": 2
+   "cn_new": 34
   },
   {
    "handle": "dmjk001",
@@ -217,20 +217,21 @@
   },
   {
    "handle": "LucyBuilding",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication 解析为空",
+   "ok": true,
+   "src": "fxtwitter-v2",
    "new": 0,
-   "total": 0,
-   "cn": 0
+   "total": 46,
+   "cn": 46,
+   "cn_new": 0
   },
   {
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 334,
-   "cn": 333,
-   "cn_new": 0
+   "new": 1,
+   "total": 335,
+   "cn": 334,
+   "cn_new": 1
   },
   {
    "handle": "yijiangren",
@@ -308,7 +309,7 @@
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 0,
    "cn_new": 0
