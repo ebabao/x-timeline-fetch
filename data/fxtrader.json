@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139258941964165479",
+  "time": "Sat Jan 02 07:14:11 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "Netblocks数据显示， 伊朗的互联网连接进一步下降，部分剩余的网络也被当局关闭。",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 536,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HbAskPuagAAYvXV.jpg?name=orig"
+  ],
+  "url": "https://x.com/fxtrader/status/2139258941964165479",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139216607096479847",
   "time": "Sat Jan 02 04:25:58 +0000 2027",
   "user": "fxtrader",
@@ -8222,23 +8239,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2125498770226077964",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125482389535334428",
-  "time": "Wed Nov 25 06:51:05 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "神舟二十四号航天员乘组顺利进驻中国空间站，中外航天员实现首次“太空握手”。",
-  "reply": 1,
-  "like": 11,
-  "rt": 2,
-  "view": 4649,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2125481801925976064/vid/avc1/1920x1080/nD0DrcotjCuCLYnm.mp4?tag=29"
-  ],
-  "url": "https://x.com/fxtrader/status/2125482389535334428",
   "src": "fxtwitter-v2"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T06:48:09Z",
+ "ran_at": "2027-01-02T07:17:40Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -13,7 +13,7 @@
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
+   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication 解析为空",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -30,20 +30,20 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "guest-gql",
-   "new": 40,
+   "src": "fxtwitter-v2",
+   "new": 1,
    "total": 500,
    "cn": 490,
-   "cn_new": 36
+   "cn_new": 1
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 341,
-   "cn": 296,
-   "cn_new": 0
+   "new": 1,
+   "total": 342,
+   "cn": 297,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
@@ -58,10 +58,10 @@
    "handle": "nytchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 381,
-   "cn": 381,
-   "cn_new": 0
+   "new": 1,
+   "total": 382,
+   "cn": 382,
+   "cn_new": 1
   },
   {
    "handle": "bbcchinese",
@@ -85,10 +85,10 @@
    "handle": "artinmemes",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 129,
    "cn": 129,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "TJ_Research",
@@ -254,10 +254,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 412,
    "cn": 387,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "SupFin",
