@@ -1,5 +1,35 @@
 [
  {
+  "id": "2139348000585785354",
+  "time": "Sat Jan 02 13:08:05 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "截至目前，今日伤亡人数：\n\n伊朗：97人死亡，389人受伤\n伊拉克：42人死亡，165人受伤\n沙特阿拉伯：12人死亡，13人受伤\n科威特：3人死亡，3人受伤\n阿联酋：1人死亡，20人受伤\n以色列：108人受伤\n\n总计：155人死亡，698人受伤",
+  "reply": 0,
+  "like": 6,
+  "rt": 0,
+  "view": 2301,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2139348000585785354",
+  "src": "fxtwitter-v2"
+ },
+ {
+  "id": "2139344100390482295",
+  "time": "Sat Jan 02 12:52:35 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "以色列官方仍然没有确认伊朗最高领袖的死讯。\n\n以色列国家安全发言人表示，目前很难确定伊朗最高领袖穆杰塔巴·哈梅内伊是生是死。",
+  "reply": 2,
+  "like": 7,
+  "rt": 0,
+  "view": 5412,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2139344100390482295",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139314654841385294",
   "time": "Sat Jan 02 10:55:34 +0000 2027",
   "user": "fxtrader",
@@ -8217,36 +8247,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/fxtrader/status/2125616511767425440",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125595345354932445",
-  "time": "Wed Nov 25 14:19:56 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "彭博苹果知名记者Mark Gurman在最新的一期播客中透露，苹果内部已经拥有运行macOS的iPad，而且“已经有一段时间”，但他目前还没有将macOS移植到iPad上的消费者落地计划。\n\n苹果的路线依旧是持续零散迭代iPadOS，一点点补齐功能、拉近和Mac的能力差距，而不是两套系统完全合并。",
-  "reply": 0,
-  "like": 6,
-  "rt": 0,
-  "view": 3773,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125595345354932445",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125581083681099855",
-  "time": "Wed Nov 25 13:23:16 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "https://x.com/fxtrader/status/2125581003930603652",
-  "reply": 1,
-  "like": 1,
-  "rt": 0,
-  "view": 2253,
-  "lang": null,
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125581083681099855",
   "src": "fxtwitter-v2"
  }
 ]
