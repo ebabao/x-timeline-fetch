@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139207218813612133",
+  "time": "Sat Jan 02 03:48:40 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国和以色列对伊朗发动新一轮大规模军事攻击，伊朗首都德黑兰、马什哈德和伊斯法罕等多座城市传出爆炸声。\n\n攻击目标包括伊朗军方指挥官及导弹发射设施。美国在行动中投下俗称“炸弹之母”的巨型炸弹。伊朗最高领袖穆杰塔巴·哈梅内伊也是其中一个攻击目标，但他目前的情况仍未明。\n\n伊朗领导层誓言将以“毁灭性”军事行动回应。中东多地陆续传出伊朗报复性攻击，包括阿联酋、卡塔尔、巴林、沙特阿拉伯及以色列均传出爆炸声。约旦和科威特等国则表示，正应对导弹威胁。\n\n美国总统特朗普表示，军事行动将持续多日，美方将不惜一切代价摧毁伊朗的军事基础设施，攻击“远未结束”。",
+  "reply": 2,
+  "like": 19,
+  "rt": 4,
+  "view": 4991,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2139206593711628288/vid/avc1/1080x1920/TXkaiQarBdD4-bkU.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2139207218813612133",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139199389692297666",
   "time": "Sat Jan 02 03:17:33 +0000 2027",
   "user": "bbcchinese",
@@ -7914,21 +7931,6 @@
    "https://video.twimg.com/amplify_video/2123009945662865408/vid/avc1/720x1280/ix765co5wq7LaE_K.mp4?tag=29"
   ],
   "url": "https://x.com/bbcchinese/status/2123010086188818882",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122993272226226658",
-  "time": "Wed Nov 18 10:00:14 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "美国时隔26年失去麻疹消除状态，今年病例达5400例、死亡10人，创1990年代以来新高。“疫苗怀疑论”持续遭到质疑。https://bbc.in/4jn1xiy",
-  "reply": 1,
-  "like": 2,
-  "rt": 0,
-  "view": 2884,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/bbcchinese/status/2122993272226226658",
   "src": "fxtwitter-v2"
  }
 ]
