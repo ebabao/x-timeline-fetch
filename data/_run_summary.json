@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T08:17:35Z",
+ "ran_at": "2027-01-02T08:48:14Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -13,7 +13,7 @@
   {
    "handle": "dmjk001",
    "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication 解析为空",
+   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
    "total": 0,
    "cn": 0
@@ -30,20 +30,20 @@
   {
    "handle": "fxtrader",
    "ok": true,
-   "src": "fxtwitter-v2",
-   "new": 1,
+   "src": "guest-gql",
+   "new": 40,
    "total": 500,
    "cn": 490,
-   "cn_new": 1
+   "cn_new": 36
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 342,
-   "cn": 297,
-   "cn_new": 0
+   "new": 1,
+   "total": 343,
+   "cn": 298,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
@@ -254,10 +254,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 413,
-   "cn": 388,
-   "cn_new": 0
+   "new": 1,
+   "total": 414,
+   "cn": 389,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
