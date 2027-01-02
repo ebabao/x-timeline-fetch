@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139388688933290237",
+  "time": "Sat Jan 02 15:49:46 +0000 2027",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "FT：特朗普重新点燃了让他失去国会控制权的战争\n美国总统无视公众对冲突的反对，在民主党人即将掌控国会前几天发动大规模新攻势",
+  "reply": 0,
+  "like": 3,
+  "rt": 0,
+  "view": 3652,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/HbCiifxaYAE4UNe.jpg?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2139388688933290237",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139375355974865250",
   "time": "Sat Jan 02 14:56:47 +0000 2027",
   "user": "dmjk001",
@@ -8199,23 +8216,6 @@
    "https://pbs.twimg.com/media/HW7wPMgbgAAJ5gZ.jpg?name=orig"
   ],
   "url": "https://x.com/dmjk001/status/2120896629238816972",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120887468723679712",
-  "time": "Thu Nov 12 14:32:31 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "彭博：中国是黄仁勋失势的最大输家\n这场愈演愈烈的危机，远不止是据称与中国间谍及一名直接下属有染这一令人痛心且震惊的丑闻。华盛顿将要求他就他和公司对其产品被用于中国的情况知情多少作出交代。",
-  "reply": 0,
-  "like": 32,
-  "rt": 8,
-  "view": 17478,
-  "lang": "zh",
-  "media": [
-   "https://pbs.twimg.com/media/HW7nuLqaAAEAQHT.jpg?name=orig"
-  ],
-  "url": "https://x.com/dmjk001/status/2120887468723679712",
   "src": "fxtwitter-v2"
  }
 ]
