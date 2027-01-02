@@ -1,5 +1,20 @@
 [
  {
+  "id": "2139311912190177456",
+  "time": "Sat Jan 02 10:44:41 +0000 2027",
+  "user": "fxtrader",
+  "name": "外汇交易员",
+  "text": "据英国《卫报》报道称，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡。报道未提供更多细节。",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 549,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/fxtrader/status/2139311912190177456",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139281310388719916",
   "time": "Sat Jan 02 08:43:04 +0000 2027",
   "user": "fxtrader",
@@ -8233,21 +8248,6 @@
    "https://pbs.twimg.com/media/HX-T-SsbwAAfve1.png?name=orig"
   ],
   "url": "https://x.com/fxtrader/status/2125581003930603652",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2125579122445557821",
-  "time": "Wed Nov 25 13:15:28 +0000 2026",
-  "user": "fxtrader",
-  "name": "外汇交易员",
-  "text": "美国高级官员表示，将提议对中国征收20%的关税税率。若无美中协议，税率将为40%。",
-  "reply": 10,
-  "like": 11,
-  "rt": 1,
-  "view": 7300,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/fxtrader/status/2125579122445557821",
   "src": "fxtwitter-v2"
  }
 ]
