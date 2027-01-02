@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T09:18:41Z",
+ "ran_at": "2027-01-02T09:49:33Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -31,19 +31,19 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 3,
+   "new": 0,
    "total": 500,
    "cn": 490,
-   "cn_new": 3
+   "cn_new": 0
   },
   {
    "handle": "CrushTheShorts",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 343,
-   "cn": 298,
-   "cn_new": 0
+   "new": 1,
+   "total": 344,
+   "cn": 299,
+   "cn_new": 1
   },
   {
    "handle": "ReutersChina",
@@ -228,8 +228,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 333,
-   "cn": 332,
+   "total": 334,
+   "cn": 333,
    "cn_new": 1
   },
   {
@@ -254,10 +254,10 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 414,
-   "cn": 389,
-   "cn_new": 0
+   "new": 1,
+   "total": 415,
+   "cn": 390,
+   "cn_new": 1
   },
   {
    "handle": "SupFin",
@@ -342,21 +342,19 @@
   },
   {
    "handle": "WallstreetCN",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 168,
-   "cn": 168,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "investingcn",
-   "ok": true,
-   "src": "fxtwitter-v2",
+   "ok": false,
+   "src": "fxtwitter-v2: HTTP 500 / code 500 | guest-gql: None | syndication: syndication HTTP 429",
    "new": 0,
-   "total": 20,
-   "cn": 20,
-   "cn_new": 0
+   "total": 0,
+   "cn": 0
   },
   {
    "handle": "fx678",
