@@ -1,5 +1,5 @@
 {
- "ran_at": "2027-01-02T03:04:05Z",
+ "ran_at": "2027-01-02T03:33:29Z",
  "summary": [
   {
    "handle": "cnfinancewatch",
@@ -12,11 +12,12 @@
   },
   {
    "handle": "dmjk001",
-   "ok": false,
-   "src": "fxtwitter-v2: HTTP 404 / code 404 | guest-gql: None | syndication: syndication HTTP 429",
-   "new": 0,
-   "total": 0,
-   "cn": 0
+   "ok": true,
+   "src": "fxtwitter-v2",
+   "new": 1,
+   "total": 500,
+   "cn": 433,
+   "cn_new": 1
   },
   {
    "handle": "baoshu88",
@@ -31,10 +32,10 @@
    "handle": "fxtrader",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 10,
+   "new": 3,
    "total": 500,
    "cn": 490,
-   "cn_new": 10
+   "cn_new": 3
   },
   {
    "handle": "CrushTheShorts",
@@ -49,7 +50,7 @@
    "handle": "ReutersChina",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 500,
    "cn": 0,
    "cn_new": 0
@@ -67,10 +68,10 @@
    "handle": "bbcchinese",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
+   "new": 1,
    "total": 500,
    "cn": 498,
-   "cn_new": 0
+   "cn_new": 1
   },
   {
    "handle": "xiaomustock",
@@ -104,8 +105,8 @@
    "ok": true,
    "src": "fxtwitter-v2",
    "new": 1,
-   "total": 306,
-   "cn": 302,
+   "total": 307,
+   "cn": 303,
    "cn_new": 1
   },
   {
@@ -121,10 +122,10 @@
    "handle": "TheMarketMemo",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 0,
    "total": 202,
    "cn": 183,
-   "cn_new": 1
+   "cn_new": 0
   },
   {
    "handle": "Kay2289123",
@@ -227,10 +228,10 @@
    "handle": "traders18",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 2,
+   "new": 0,
    "total": 330,
    "cn": 329,
-   "cn_new": 2
+   "cn_new": 0
   },
   {
    "handle": "yijiangren",
@@ -254,15 +255,15 @@
    "handle": "hanking66",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
-   "total": 406,
-   "cn": 381,
-   "cn_new": 1
+   "new": 2,
+   "total": 408,
+   "cn": 383,
+   "cn_new": 2
   },
   {
    "handle": "SupFin",
    "ok": true,
-   "src": "guest-gql",
+   "src": "fxtwitter-v2",
    "new": 0,
    "total": 232,
    "cn": 208,
@@ -290,10 +291,10 @@
    "handle": "xingpt",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 0,
-   "total": 192,
-   "cn": 184,
-   "cn_new": 0
+   "new": 1,
+   "total": 193,
+   "cn": 185,
+   "cn_new": 1
   },
   {
    "handle": "brantchinesefn",
@@ -308,7 +309,7 @@
    "handle": "DeItaone",
    "ok": true,
    "src": "fxtwitter-v2",
-   "new": 1,
+   "new": 3,
    "total": 500,
    "cn": 0,
    "cn_new": 0

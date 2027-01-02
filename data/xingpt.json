@@ -1,5 +1,25 @@
 [
  {
+  "id": "2139198866830528558",
+  "time": "Sat Jan 02 03:15:28 +0000 2027",
+  "user": "xingpt",
+  "name": "XinGPT🐶",
+  "text": "Grok 上桌了，马斯克把 Grok 带到了大模型第一梯队，大模型的竞争更加激烈\n\n1/ Grok 5 最亮的地方，是它已经从追赶者变成了能和最强模型正面比较的选手。\n它比上一代进步很大，速度明显更快，游戏、3D 和前端这类要把东西真正做出来的任务，最受认可。综合排名还没有全面超过 Anthropic 和 OpenAI，但已经进入第一梯队。\n2/ 好在哪里，先看进步幅度。\n\nSemiAnalysis 的 GDPx 上，Grok 4.7 只有 3.9%，Grok 5 到了 29.9%，排第三，只落后于 Claude Opus 5.6 的 33.7% 和 GPT-Ada 的 33.6%。\nArtificial Analysis 的综合智能指数给了 60 分，比 Grok 4.7 高 25 分，与 Gemini 4 Neon 相当，仅次于 Anthropic 和 OpenAI 的模型。\nMercor 的 APEX-Agents 1.1 上，它从 70.0% 升到 84.0%，只比第一名低 0.2 个百分点。\n3/ 另一处突破是速度和落地能力。\nEpic Games 的 Tim Sweeney 试用后说，它的智力水平可与 Opus 5.6 和 Astra 6.3 相比，速度大约是两者的 3 倍，而且比 Neon 可靠得多。\nVercel 的 Guillermo Rauch 认为这是 SpaceXSI 迄今最好的模型，有审美，擅长前端、动画、WebGPU、数据分析，以及数学和物理模拟，快到可以当主力模型。\n游戏创作者也特别认可它的视觉审美，以及用代码生成 3D 模型、特效和关卡的能力。\n4/\n如果去掉受安全过滤影响的网络安全、生物和对齐领域，SemiAnalysis 认为它会从第三降到第四。\n\n更难的任务上，它也没有全面领先，比如 APEX-Agents Pro 上排第 8。\n有人做多轮盲测后认为，它和 Opus 5.6、Astra 6.3 处在同一水平，但创意写作仍明显输给 Opus。\n\n产品侧的抱怨更多：内测名额开放得不够，额度偏紧，服务条款对用户输入的使用许可也引发了争议。\n\n5/ 整体看，Grok 5 的突破不在于每一项都拿第一，而在于它用很短时间把差距大幅缩小，并且在速度、游戏、3D 和前端上形成了自己的长处。它已经值得和最强的几个模型放在一起比较。",
+  "reply": 1,
+  "like": 1,
+  "rt": 0,
+  "view": 417,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha_2BUfaIAA40U-.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha_2BUiagAAEVo4.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha_2BUeaEAA7nAi.jpg?name=orig",
+   "https://pbs.twimg.com/media/Ha_2BUbbEAEA3n1.jpg?name=orig"
+  ],
+  "url": "https://x.com/xingpt/status/2139198866830528558",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2138537684889137373",
   "time": "Thu Dec 31 07:28:10 +0000 2026",
   "user": "xingpt",

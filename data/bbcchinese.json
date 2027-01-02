@@ -1,5 +1,20 @@
 [
  {
+  "id": "2139199389692297666",
+  "time": "Sat Jan 02 03:17:33 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "美国和以色列对伊朗发动新一轮大规模军事攻击，特朗普称军事行动远未结束。伊朗已展开反击，多个中东国家受到波及。\nhttps://bbc.in/4g6tXvg",
+  "reply": 3,
+  "like": 12,
+  "rt": 0,
+  "view": 3574,
+  "lang": "zh",
+  "media": [],
+  "url": "https://x.com/bbcchinese/status/2139199389692297666",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139024542379221347",
   "time": "Fri Jan 01 15:42:46 +0000 2027",
   "user": "bbcchinese",
@@ -7914,23 +7929,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/bbcchinese/status/2122993272226226658",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2122978127433633945",
-  "time": "Wed Nov 18 09:00:03 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "黄仁勋辞去辉达（NVIDIA）执行长职务后，周二（11月17日）首度公开发声，表示若未来有机会再次领导公司，将会是他的“荣幸”。\n\n不过，几个小时后，辉达董事长哈维·琼斯公开表态，称董事会目前无意让黄仁勋重返执行长职位。\n\n此前，美国总统特朗普曾表示，不反对黄仁勋复职，并称许多人希望看到他回归。\n\n随着美中领导人即将在深圳举行的亚太经合组织（APEC）峰会期间会面，这场围绕黄仁勋的风波，是否会为“特习会”增添新的变数？",
-  "reply": 4,
-  "like": 8,
-  "rt": 1,
-  "view": 4968,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2122945730600218624/vid/avc1/720x1280/Dv_BoAjCxijazoAK.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2122978127433633945",
   "src": "fxtwitter-v2"
  }
 ]

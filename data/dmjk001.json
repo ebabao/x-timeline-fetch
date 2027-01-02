@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139177274297716780",
+  "time": "Sat Jan 02 01:49:40 +0000 2027",
+  "user": "dmjk001",
+  "name": "大猫调研信息",
+  "text": "特朗普：明天上午 9 点将在海湖庄园举行新闻发布会，参谋长联席会议主席凯恩将军、战争部长皮特·赫格塞思、中央情报局局长约翰·拉特克利夫和国家情报总监杰伊·克莱顿将在会上讨论并记录迄今为止对世界恐怖主义国家赞助者——伊朗伊斯兰共和国——非常成功的打击。我也将出席",
+  "reply": 0,
+  "like": 1,
+  "rt": 0,
+  "view": 2410,
+  "lang": "zh",
+  "media": [
+   "https://pbs.twimg.com/media/Ha_iT9QagAA-OR5.png?name=orig"
+  ],
+  "url": "https://x.com/dmjk001/status/2139177274297716780",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139151053216219638",
   "time": "Sat Jan 02 00:05:29 +0000 2027",
   "user": "dmjk001",
@@ -8201,21 +8218,6 @@
   "lang": "zh",
   "media": [],
   "url": "https://x.com/dmjk001/status/2120877776878403617",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2120838291511795852",
-  "time": "Thu Nov 12 11:17:06 +0000 2026",
-  "user": "dmjk001",
-  "name": "大猫调研信息",
-  "text": "今日一些热点11.12\nhttps://mp.weixin.qq.com/s/DD3VdLdVAn_Hg86ybTkV-Q",
-  "reply": 0,
-  "like": 0,
-  "rt": 0,
-  "view": 1272,
-  "lang": "zh",
-  "media": [],
-  "url": "https://x.com/dmjk001/status/2120838291511795852",
   "src": "fxtwitter-v2"
  }
 ]
