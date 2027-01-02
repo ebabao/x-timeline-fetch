@@ -1,5 +1,22 @@
 [
  {
+  "id": "2139389371363328134",
+  "time": "Sat Jan 02 15:52:28 +0000 2027",
+  "user": "bbcchinese",
+  "name": "BBC News 中文",
+  "text": "英国唐卡斯特一个家庭在家中恶劣的环境下饲养了84只狗和两只猫，现已被裁定禁止饲养动物。\n\n负责救援的英国皇家防止虐待动物协会（RSPCA）人员形容，屋内环境简直“有如恐怖电影中的场景”。\n\n曾任儿童社工的父亲大卫·帕克斯被判入狱26星期，缓刑两年。他的妻子德尔芬·帕克斯则被判入狱16周，同样缓刑两年。两人的28岁儿子森·帕克斯被判接受为期12个月的社区矫正令。\n\n2025年4月，RSPCA人员联同当地警方，将屋内的动物全部带走。当时，一张拍到多只狗挤在楼梯上的照片迅速在全球网上疯传。",
+  "reply": 0,
+  "like": 8,
+  "rt": 1,
+  "view": 4740,
+  "lang": "zh",
+  "media": [
+   "https://video.twimg.com/amplify_video/2139389273162055695/vid/avc1/608x1080/5umwCunU4WriDj7N.mp4?tag=29"
+  ],
+  "url": "https://x.com/bbcchinese/status/2139389371363328134",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139232742697017705",
   "time": "Sat Jan 02 05:30:05 +0000 2027",
   "user": "bbcchinese",
@@ -7910,23 +7927,6 @@
    "https://video.twimg.com/ext_tw_video/2123038708798468096/pu/vid/avc1/720x1280/XmvmIugIbIXBczip.mp4?tag=12"
   ],
   "url": "https://x.com/bbcchinese/status/2123038830424916044",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2123023423144174035",
-  "time": "Wed Nov 18 12:00:02 +0000 2026",
-  "user": "bbcchinese",
-  "name": "BBC News 中文",
-  "text": "在苦等13年后，《GTA 6》（侠盗猎车手6）引发全球玩家和游戏网红的高度关注。\n\n与此同时，一些内容创作者也开始将旧版《GTA》中动作僵硬、风格独特的角色带到现实世界，相关影片在社群媒体上累积数亿次观看。\n\n对来自加纳的阿瓦尔．穆罕默德（Awal Mohammed）和印度的拉克希塔．杰塔瓦特（Lakshita Jetawat）而言，这股热潮不仅唤起他们对童年游戏时光的怀念，也帮助他们吸引新的观众，进一步扩大社群影响力。",
-  "reply": 3,
-  "like": 6,
-  "rt": 3,
-  "view": 4248,
-  "lang": "zh",
-  "media": [
-   "https://video.twimg.com/amplify_video/2123008437789585408/vid/avc1/1080x1920/q5muS-kQpChSW6HW.mp4?tag=29"
-  ],
-  "url": "https://x.com/bbcchinese/status/2123023423144174035",
   "src": "fxtwitter-v2"
  }
 ]
