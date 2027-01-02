@@ -1,5 +1,20 @@
 [
  {
+  "id": "2139391421308096861",
+  "time": "Sat Jan 02 16:00:37 +0000 2027",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "Tesla reported its first annual rise in deliveries since 2023. https://www.reuters.com/business/media-telecom/tesla-beats-quarterly-delivery-estimates-2027-01-02/?taid=6b391f25ee45b30001f91ae2&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 3,
+  "like": 1,
+  "rt": 0,
+  "view": 921,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2139391421308096861",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139210198522695865",
   "time": "Sat Jan 02 04:00:30 +0000 2027",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2121105927164059863",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121098257283649739",
-  "time": "Fri Nov 13 04:30:07 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "China's Premier Li Qiang called for improvements in the country's social security system to make it fair and sustainable while broadening its coverage, state media reported on Thursday, citing a study session of the country's cabinet. https://www.reuters.com/world/china/chinas-premier-calls-broader-fairer-more-sustainable-social-security-coverage-2026-11-12/?taid=6af6924f22159d0001dbc751&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 1,
-  "like": 2,
-  "rt": 1,
-  "view": 1466,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2121098257283649739",
   "src": "fxtwitter-v2"
  }
 ]
