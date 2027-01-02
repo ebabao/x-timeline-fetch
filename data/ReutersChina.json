@@ -1,5 +1,20 @@
 [
  {
+  "id": "2139195110810124541",
+  "time": "Sat Jan 02 03:00:33 +0000 2027",
+  "user": "ReutersChina",
+  "name": "Reuters China",
+  "text": "North Korean economy supported by Russia and China ties, but gains are uneven https://www.reuters.com/markets/europe/north-korean-economy-supported-by-russia-china-ties-gains-are-uneven-2027-01-02/?taid=6b3868512716c6000118f213&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+  "reply": 0,
+  "like": 0,
+  "rt": 0,
+  "view": 95,
+  "lang": "en",
+  "media": [],
+  "url": "https://x.com/ReutersChina/status/2139195110810124541",
+  "src": "fxtwitter-v2"
+ },
+ {
   "id": "2139164962232680546",
   "time": "Sat Jan 02 01:00:45 +0000 2027",
   "user": "ReutersChina",
@@ -7482,21 +7497,6 @@
   "lang": "en",
   "media": [],
   "url": "https://x.com/ReutersChina/status/2121090858476884072",
-  "src": "fxtwitter-v2"
- },
- {
-  "id": "2121083165485752521",
-  "time": "Fri Nov 13 03:30:09 +0000 2026",
-  "user": "ReutersChina",
-  "name": "Reuters China",
-  "text": "Senior White House officials are discussing whether Commerce Secretary Howard Lutnick should be pushed out amid a spy scandal surrounding Nvidia's now-former CEO Jensen Huang, two people familiar with the situation said on Thursday. https://www.reuters.com/world/china/republican-senator-urges-ban-chinese-chipmaker-cxmt-us-market-2026-11-12/?taid=6af68441d0eea100019ade40&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
-  "reply": 1,
-  "like": 3,
-  "rt": 3,
-  "view": 2023,
-  "lang": "en",
-  "media": [],
-  "url": "https://x.com/ReutersChina/status/2121083165485752521",
   "src": "fxtwitter-v2"
  }
 ]
